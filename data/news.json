@@ -1,6 +1,196 @@
 {
- "updated": "2026-11-28T22:50:06+00:00",
+ "updated": "2026-11-29T22:53:48+00:00",
  "items": [
+  {
+   "id": "N20261130-eed8f4",
+   "unit": "每日美國新聞",
+   "date": "2026-11-30",
+   "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+   "en": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction. Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+   "zh": "馬斯克旗下的 SpaceX 否認了伊朗利用星鏈對抗美軍的報道，並要求撤回該報道。隨著對其合約的審查日益嚴格，馬斯克 (Elon Musk) 旗下的 SpaceX 要求《華盛頓郵報》撤回有關伊朗涉嫌使用星鏈對抗美軍的報道。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "retraction",
+     "撤回"
+    ],
+    [
+     "demanding",
+     "要求嚴格"
+    ],
+    [
+     "contracts",
+     "合約"
+    ]
+   ]
+  },
+  {
+   "id": "N20261130-9c5f3d",
+   "unit": "每日美國新聞",
+   "date": "2026-11-30",
+   "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+   "en": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?. “My wife stopped working outside the home in 1970.”",
+   "zh": "我已經結婚 58 年了。這是「我們的」錢，而不是「他的」和「她的」。為什麼這麼多夫婦會將財務分開？“我的妻子 1970 年不再外出工作。”",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20261130-608a9c",
+   "unit": "每日美國新聞",
+   "date": "2026-11-30",
+   "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+   "en": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?. “Given my age, I never make a major new purchase without thinking about the future.”",
+   "zh": "我已經 70 多歲了，買了一輛新的 BMW X1。我應該把我唯一的兒子放在頭銜上嗎？“考慮到我的年齡，我從來不會在不考慮未來的情況下進行重大的新購買。”",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20261130-fb4818",
+   "unit": "每日美國新聞",
+   "date": "2026-11-30",
+   "title": "What's behind the recent stock market swings, and what's coming next?",
+   "level": "NPR Economy",
+   "source": "NPR Economy",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6054115/whats-behind-the-recent-stock-market-swings-and-whats-coming-next",
+   "en": "What's behind the recent stock market swings, and what's coming next?. NPR's Emily Feng speaks with Joseph Adinolfi of Marketwatch about the recent ups and downs in the stock market and what could be ahead for investors.",
+   "zh": "最近股市波動的背後是什麼，接下來會發生什麼事？NPR 的 Emily Feng 與 Marketwatch 的 Joseph Adinolfi 談論了近期股市的起伏以及投資者的未來。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "investors",
+     "投資人"
+    ]
+   ]
+  },
+  {
+   "id": "N20261130-f5bf64",
+   "unit": "每日美國新聞",
+   "date": "2026-11-30",
+   "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+   "en": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year. Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+   "zh": "Thriftmas：今年假日購物者選擇二手商店來省錢。許多購物者在這個假期期間透過在舊貨店購物來對抗高價。 NPR 的 Emily Feng 與《華盛頓郵報》記者 Maggie Penman 一起參觀 Fia Thomas 位於華府的舊貨店。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "holiday season",
+     "假期購物季"
+    ],
+    [
+     "shopper",
+     "購物者"
+    ],
+    [
+     "second-hand",
+     "二手"
+    ]
+   ]
+  },
+  {
+   "id": "N20261130-aaeea0",
+   "unit": "每日美國新聞",
+   "date": "2026-11-30",
+   "title": "Why the US government is increasingly acquiring stakes in private companies",
+   "level": "NPR Economy",
+   "source": "NPR Economy",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6054064/why-the-us-government-is-increasingly-acquiring-stakes-in-private-companies",
+   "en": "Why the US government is increasingly acquiring stakes in private companies. NPR's Emily Feng talks with Scott Lincicome of the Cato Institute about the US government's growing number of deals to acquire ownership stakes in private companies.",
+   "zh": "為什麼美國政府越來越多收購私人公司的股份。美國國家公共廣播電台 (NPR) 的艾米麗馮 (Emily Feng) 與卡托研究所 (Cato Institute) 的 Scott Lincicome 討論了美國政府收購私營公司所有權股份的交易數量不斷增加的情況。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "acquire",
+     "收購"
+    ],
+    [
+     "stake",
+     "持股"
+    ],
+    [
+     "increasingly",
+     "日益"
+    ],
+    [
+     "ownership",
+     "所有權"
+    ]
+   ]
+  },
+  {
+   "id": "N20261130-2cd651",
+   "unit": "每日美國新聞",
+   "date": "2026-11-30",
+   "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+   "en": "Netflix's gaming strategy is maturing. Will it pay off?. Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+   "zh": "Netflix 的遊戲策略日趨成熟。會得到回報嗎？Netflix 已將遊戲業務範圍縮小到四個領域，以尋求更強的參與度、留存率和更清晰的遊戲回報。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "pay off",
+     "還清；有回報"
+    ],
+    [
+     "engagement",
+     "訂婚"
+    ],
+    [
+     "retention",
+     "保留"
+    ]
+   ]
+  },
+  {
+   "id": "N20261130-439306",
+   "unit": "每日美國新聞",
+   "date": "2026-11-30",
+   "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+   "en": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics. The Dallas-based billionaire’s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.",
+   "zh": "「我不是末日之徒」：馬克‧庫班談醫療保健、人工智慧與德州政治。這位總部位於達拉斯的億萬富翁的最新事業旨在降低藥品成本，他願意與共和黨、民主黨和人工智慧合作來完成這一目標。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "artificial intelligence",
+     "人工智慧"
+    ],
+    [
+     "billionaire",
+     "億萬富翁"
+    ]
+   ]
+  },
   {
    "id": "N20261129-901109",
    "unit": "每日美國新聞",
@@ -1420,226 +1610,6 @@
     [
      "competition",
      "競爭者"
-    ]
-   ]
-  },
-  {
-   "id": "N20261122-b0b235",
-   "unit": "每日美國新聞",
-   "date": "2026-11-22",
-   "title": "What's next after a brutal stock plunge we might have seen coming",
-   "level": "NPR Economy",
-   "source": "NPR Economy",
-   "link": "https://www.npr.org/2026/11/21/nx-s1-6049146/whats-next-after-a-brutal-stock-plunge-we-might-have-seen-coming",
-   "en": "What's next after a brutal stock plunge we might have seen coming. Stocks tanked this week as investors grew wary of tech investments that have seen years of growth. NPR's Rob Schmitz speaks with Katie Martin of the Financial Times about the global ripple effects.",
-   "zh": "在我們可能已經預見的股市暴跌之後，接下來會發生什麼事。由於投資人對多年來成長的科技投資越來越謹慎，股市本週暴跌。 NPR 的 Rob Schmitz 與英國《金融時報》的凱蒂馬丁 (Katie Martin) 談論了全球連鎖反應。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "investors",
-     "投資人"
-    ],
-    [
-     "plunge",
-     "暴跌"
-    ],
-    [
-     "investments",
-     "投資"
-    ]
-   ]
-  },
-  {
-   "id": "N20261122-359a25",
-   "unit": "每日美國新聞",
-   "date": "2026-11-22",
-   "title": "‘It’s downright dirty’: My brother moved in with our ailing mother and closed her bank account. What can I do?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/it-is-heartbreaking-exhausting-and-downright-dirty-my-brother-took-over-our-ailing-mothers-life-and-finances-what-can-i-do-b4d48817?mod=mw_rss_topstories",
-   "en": "‘It’s downright dirty’: My brother moved in with our ailing mother and closed her bank account. What can I do?. “It is devastating when the people you should be able to trust become the very people you have to protect yourself from.”",
-   "zh": "「這真是太髒了」：我哥哥搬去和生病的母親住在一起，並關閉了她的銀行帳戶。我能做些什麼？ 。“當你應該信任的人變成了你必須保護自己免受傷害的人時，這是毀滅性的。”",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "devastating",
-     "毀滅性的"
-    ],
-    [
-     "downright",
-     "徹頭徹尾"
-    ]
-   ]
-  },
-  {
-   "id": "N20261122-805b66",
-   "unit": "每日美國新聞",
-   "date": "2026-11-22",
-   "title": "Nvidia Said to Face S.E.C. Probe Into Its Accounting Practices",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/11/20/business/nvidia-sec-accounting.html",
-   "en": "Nvidia Said to Face S.E.C. Probe Into Its Accounting Practices. Questions around the company’s accounting had surfaced amid revelations about its questionable chip sales in Asia.",
-   "zh": "Nvidia 稱將面臨 S.E.C.對其會計實務的探討。隨著該公司在亞洲晶片銷售問題的曝光，圍繞該公司會計的問題浮出水面。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "probe",
-     "調查"
-    ],
-    [
-     "amid",
-     "在……之際"
-    ],
-    [
-     "questionable",
-     "有問題的"
-    ],
-    [
-     "revelations",
-     "啟示錄"
-    ]
-   ]
-  },
-  {
-   "id": "N20261122-290203",
-   "unit": "每日美國新聞",
-   "date": "2026-11-22",
-   "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-   "en": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?. “Our financial and healthcare situation has become increasingly concerning.”",
-   "zh": "「我一直是全職媽媽」：我今年 50 歲，患有慢性病。我先生失業了。他应该突袭他的 401(k) 吗？“我們的財務和醫療保健狀況變得越來越令人擔憂。”",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "chronic",
-     "長期的"
-    ],
-    [
-     "stay-at-home",
-     "待在家裡"
-    ],
-    [
-     "increasingly",
-     "日益"
-    ],
-    [
-     "healthcare",
-     "衛生保健"
-    ]
-   ]
-  },
-  {
-   "id": "N20261122-47d95d",
-   "unit": "每日美國新聞",
-   "date": "2026-11-22",
-   "title": "Why Nostalgia for Tamagotchis, the Virtual Pets, Won’t Die",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/11/21/arts/tamagotchis-comeback.html",
-   "en": "Why Nostalgia for Tamagotchis, the Virtual Pets, Won’t Die. Millennials are answering the beeping call of the pocket-size game that caused a sensation 30 years ago. But analog-craving Gen Zers are, too.",
-   "zh": "為什麼對虛擬寵物「電子雞」的懷舊情懷不會消逝。千禧世代正在響應 30 年前引起轟動的袖珍遊戲的召喚。但 Z 世代也渴望模擬。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "analog-craving",
-     "模擬渴望"
-    ],
-    [
-     "pocket-size",
-     "袖珍"
-    ],
-    [
-     "answering",
-     "回答"
-    ],
-    [
-     "sensation",
-     "感覺"
-    ]
-   ]
-  },
-  {
-   "id": "N20261122-0a4131",
-   "unit": "每日美國新聞",
-   "date": "2026-11-22",
-   "title": "Trump says there could be a 'positive spin' from the latest FBI database hack",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/11/21/trump-fbi-database-hack.html",
-   "en": "Trump says there could be a 'positive spin' from the latest FBI database hack. This would make the second recent intrusion into the FBI system.",
-   "zh": "川普表示，最新的聯邦調查局資料庫駭客事件可能會帶來「正面的影響」。這將是近期對聯邦調查局系統的第二次入侵。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "intrusion",
-     "入侵"
-    ]
-   ]
-  },
-  {
-   "id": "N20261122-71445d",
-   "unit": "每日美國新聞",
-   "date": "2026-11-22",
-   "title": "Anthropic’s record IPO collides with tech’s worst week on Wall Street since 2020",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html",
-   "en": "Anthropic’s record IPO collides with tech’s worst week on Wall Street since 2020. Anthropic held its historic Nasdaq debut a day before Nvidia's stock closed out its longest weekly losing streak since 2008.",
-   "zh": "Anthropic 創紀錄的 IPO 與華爾街科技股自 2020 年以來最糟糕的一周相撞。在輝達股票結束自 2008 年以來最長的周線下跌前一天，Anthropic 歷史性地在那斯達克首次亮相。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "losing streak",
-     "連跌"
-    ]
-   ]
-  },
-  {
-   "id": "N20261122-c7a701",
-   "unit": "每日美國新聞",
-   "date": "2026-11-22",
-   "title": "International first class is over for U.S. airlines. Enter the mega business-class cabin",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/21/us-airlines-first-class-business-class.html",
-   "en": "International first class is over for U.S. airlines. Enter the mega business-class cabin. Airlines are opting to build giant business-class cabins with ever-more luxurious suites.",
-   "zh": "美國航空的國際頭等艙已經結束。進入大型商務艙。航空公司選擇建造巨型商務艙和更豪華的套房。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "airlines",
-     "航空公司"
-    ],
-    [
-     "business-class",
-     "商務艙"
-    ],
-    [
-     "ever-more",
-     "永遠更多"
-    ],
-    [
-     "luxurious",
-     "豪華"
     ]
    ]
   }

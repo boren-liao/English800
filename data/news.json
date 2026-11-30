@@ -1,6 +1,226 @@
 {
- "updated": "2026-11-29T22:53:48+00:00",
+ "updated": "2026-11-30T23:18:01+00:00",
  "items": [
+  {
+   "id": "N20261201-393053",
+   "unit": "每日美國新聞",
+   "date": "2026-12-01",
+   "title": "A White House Ally Could Soon Assume Watchdog Role",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
+   "en": "A White House Ally Could Soon Assume Watchdog Role. If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.",
+   "zh": "白宮盟友很快就會承擔監督者的角色。如果得到確認，埃里克尤蘭將獲得 15 年任期，領導一個最近發現了白宮違規行為的監督機構。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "violations",
+     "違規行為"
+    ],
+    [
+     "confirmed",
+     "確認的"
+    ],
+    [
+     "oversight",
+     "監督"
+    ],
+    [
+     "uncovered",
+     "裸露"
+    ]
+   ]
+  },
+  {
+   "id": "N20261201-feee76",
+   "unit": "每日美國新聞",
+   "date": "2026-12-01",
+   "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+   "en": "Democrats slam House intelligence panel leadership's exclusion from Huang interview. Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+   "zh": "民主黨人抨擊眾議院情報小組領導層不接受黃的採訪。輝達執行長黃仁勳和公司總法律顧問蒂姆·泰特將於本週在眾議院小組會議上接受轉錄採訪。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "intelligence",
+     "智力"
+    ],
+    [
+     "transcribed",
+     "轉錄的"
+    ],
+    [
+     "leadership",
+     "領導"
+    ],
+    [
+     "interviews",
+     "訪談"
+    ]
+   ]
+  },
+  {
+   "id": "N20261201-9a5203",
+   "unit": "每日美國新聞",
+   "date": "2026-12-01",
+   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+   "en": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?. “His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+   "zh": "我丈夫承擔他父親的住宿費用，而他姐姐則免費住在那裡。他們的父親過世後我們可以驅逐她嗎？“他 50 歲的姐姐仍然住在家裡，從未支付過房租、水電費或雜貨費。”",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "housing",
+     "住房"
+    ],
+    [
+     "rent-free",
+     "免租"
+    ],
+    [
+     "utilities",
+     "公用事業"
+    ],
+    [
+     "groceries",
+     "雜貨"
+    ]
+   ]
+  },
+  {
+   "id": "N20261201-bc2eb6",
+   "unit": "每日美國新聞",
+   "date": "2026-12-01",
+   "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+   "en": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq. December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
+   "zh": "12月股市會上漲嗎？道瓊指數、標普 500 指數和那斯達克指數的歷史表現如何。12 月通常是股市的好月份，但標普 500 指數在過去兩年 12 月一直在下跌——它已經連續三年沒有在這個月下跌了。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "typically",
+     "通常"
+    ]
+   ]
+  },
+  {
+   "id": "N20261201-2673ee",
+   "unit": "每日美國新聞",
+   "date": "2026-12-01",
+   "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+   "en": "College Board Says Hackers Used A.I. Tool to Access Student Accounts. The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
+   "zh": "大學理事會稱駭客使用人工智慧存取學生帳戶的工具。管理 SAT 和先修課程考試的非營利組織表示，此次洩漏涉及學生用來註冊考試和尋求經濟援助的系統。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "administers",
+     "管理"
+    ],
+    [
+     "nonprofit",
+     "非營利組織"
+    ],
+    [
+     "financial",
+     "金融的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261201-33792d",
+   "unit": "每日美國新聞",
+   "date": "2026-12-01",
+   "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+   "en": "U.S. warns new Chinese rules pose 'heightened risks' for businesses. The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
+   "zh": "美國警告中國新規定為企業帶來「更大風險」。這項警告是在輝達執行長黃仁勳按計畫作證的前一天發出的，黃仁勳最近的動盪引發了人們對美國人工智慧晶片轉移到中國的擔憂。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "heightened",
+     "提高的"
+    ],
+    [
+     "businesses",
+     "企業"
+    ],
+    [
+     "scheduled",
+     "預定的"
+    ],
+    [
+     "testimony",
+     "見證"
+    ]
+   ]
+  },
+  {
+   "id": "N20261201-a8d737",
+   "unit": "每日美國新聞",
+   "date": "2026-12-01",
+   "title": "Netflix taps seasoned WBD execs for new film label",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+   "en": "Netflix taps seasoned WBD execs for new film label. A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
+   "zh": "Netflix 聘請經驗豐富的 WBD 高層打造新電影品牌。華納兄弟探索頻道與 Skydance 合併後離開一個月，帕姆·阿布迪和邁克·德·盧卡已加盟 Netflix。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "merger",
+     "合併"
+    ],
+    [
+     "departing",
+     "出發"
+    ]
+   ]
+  },
+  {
+   "id": "N20261201-330054",
+   "unit": "每日美國新聞",
+   "date": "2026-12-01",
+   "title": "Holiday season spending expected to break records",
+   "level": "NPR Economy",
+   "source": "NPR Economy",
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6057153/holiday-season-spending-expected-to-break-records",
+   "en": "Holiday season spending expected to break records. Thanksgiving weekend shopping data shows that the holiday season is on track to break spending records.",
+   "zh": "假日季支出預計將打破紀錄。感恩節週末購物數據顯示，假期季節可望打破消費記錄。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "holiday season",
+     "假期購物季"
+    ]
+   ]
+  },
   {
    "id": "N20261130-eed8f4",
    "unit": "每日美國新聞",
@@ -1394,222 +1614,6 @@
     [
      "competitor",
      "競爭對手"
-    ]
-   ]
-  },
-  {
-   "id": "N20261123-50b21a",
-   "unit": "每日美國新聞",
-   "date": "2026-11-23",
-   "title": "Rising costs leave consumers looking for Thanksgiving bargains",
-   "level": "NPR Economy",
-   "source": "NPR Economy",
-   "link": "https://www.npr.org/2026/11/22/nx-s1-6048751/rising-costs-leave-consumers-looking-for-thanksgiving-bargains",
-   "en": "Rising costs leave consumers looking for Thanksgiving bargains. It's Thanksgiving week and you may have seen that turkey and gravy are more expensive. NPR's Rob Schmitz speaks with Heather Long, chief economist at Navy Federal Credit Union, about why costs are up.",
-   "zh": "成本上漲導致消費者尋找感恩節特惠。現在是感恩節週，您可能已經注意到火雞和肉汁的價格上漲了。美國國家公共廣播電台 (NPR) 的羅伯·施密茲 (Rob Schmitz) 與海軍聯邦信用合作社 (Navy Federal Credit Union) 的首席經濟學家海瑟·隆 (Heather Long) 探討了成本上漲的原因。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "economist",
-     "經濟學家"
-    ],
-    [
-     "consumers",
-     "進行銷售"
-    ],
-    [
-     "expensive",
-     "貴"
-    ]
-   ]
-  },
-  {
-   "id": "N20261123-ad3594",
-   "unit": "每日美國新聞",
-   "date": "2026-11-23",
-   "title": "Corporate America hunts for ‘generational’ growth in AI, trading cards and the L.A. airport",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/corporate-america-hunts-for-generational-growth-in-ai-trading-cards-and-the-l-a-airport-3072eb1a?mod=mw_rss_topstories",
-   "en": "Corporate America hunts for ‘generational’ growth in AI, trading cards and the L.A. airport. There’s been no shortage of trends deemed once-in-a-generation by executives on earnings calls.",
-   "zh": "美國企業界正尋求在人工智慧、交易卡與洛杉磯機場等領域實現「世代性」成長。在財報電話會議上，高階主管認為是百年一遇的趨勢比比皆是。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "corporate america",
-     "美國企業界"
-    ],
-    [
-     "generational",
-     "世代的"
-    ],
-    [
-     "earnings",
-     "獲利；財報"
-    ],
-    [
-     "shortage",
-     "短缺"
-    ]
-   ]
-  },
-  {
-   "id": "N20261123-1c23dc",
-   "unit": "每日美國新聞",
-   "date": "2026-11-23",
-   "title": "Ron Johnson’s Social Security gaffe buried important news",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/ron-johnsons-social-security-gaffe-buried-important-news-b96e0ce8?mod=mw_rss_topstories",
-   "en": "Ron Johnson’s Social Security gaffe buried important news. The Wisconsin Republican’s remarks overshadowed what might have been a useful Senate committee hearing about fixing Social Security.",
-   "zh": "朗·強森 (Ron Johnson) 的社安失言掩蓋了重要新聞。這位威斯康辛州共和黨議員的言論，讓本來可能對修訂社會安全制度有幫助的參議院委員會聽證會黯然失色。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "overshadowed",
-     "被比下去"
-    ],
-    [
-     "committee",
-     "執行委員會"
-    ]
-   ]
-  },
-  {
-   "id": "N20261123-6bdcc8",
-   "unit": "每日美國新聞",
-   "date": "2026-11-23",
-   "title": "How the U.S. Economy Is Tied to A.I.",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/video/business/100000011293737/how-the-us-economy-is-tied-to-ai.html",
-   "en": "How the U.S. Economy Is Tied to A.I. Artificial intelligence has become a huge piece of the U.S. economy. Ben Casselman, the chief economics correspondent for The New York Times, explains why that is and how it might be risky.",
-   "zh": "美國經濟如何與人工智慧息息相關人工智慧已成為美國經濟的重要組成部分。《紐約時報》首席經濟記者 Ben Casselman 解釋了箇中原因，以及這可能存在的風險。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "artificial intelligence",
-     "人工智慧"
-    ],
-    [
-     "correspondent",
-     "通訊員"
-    ],
-    [
-     "economics",
-     "經濟指標"
-    ]
-   ]
-  },
-  {
-   "id": "N20261123-043379",
-   "unit": "每日美國新聞",
-   "date": "2026-11-23",
-   "title": "Employees at Eric Trump-backed robot startup lose health benefits as company's cash crunch deepens",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html",
-   "en": "Employees at Eric Trump-backed robot startup lose health benefits as company's cash crunch deepens. Foundation is pursuing an emergency bridge loan and has been in talks with VC firms as it waits for a $150 million investment from South Korea's Base Group.",
-   "zh": "隨著公司現金短缺問題加劇，艾瑞克·川普 (Eric Trump) 支援的機器人新創公司員工失去了健康保險福利。Foundation 正在尋求緊急過渡貸款，並一直在與創投公司洽談，同時等待來自韓國 Base Group 的 1.5 億美元投資。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "startup",
-     "新創公司"
-    ],
-    [
-     "loan",
-     "貸款"
-    ],
-    [
-     "investment",
-     "投资"
-    ],
-    [
-     "emergency",
-     "緊急"
-    ]
-   ]
-  },
-  {
-   "id": "N20261123-82860e",
-   "unit": "每日美國新聞",
-   "date": "2026-11-23",
-   "title": "Rather Than Sell Their House, They Became Landlords Instead",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/11/22/business/mortgage-rates-housing-landlords.html",
-   "en": "Rather Than Sell Their House, They Became Landlords Instead. Homeowners say the rental income helps them cover their mortgage payments, but they must also learn to handle needed repairs and confront bad tenants.",
-   "zh": "他們沒有賣掉房子，反而成了房東。屋主表示，租金收入有助於支付房貸，但他們也必須學會處理必要的修繕工作，並應對不良房客。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "mortgage",
-     "房貸"
-    ]
-   ]
-  },
-  {
-   "id": "N20261123-c29579",
-   "unit": "每日美國新聞",
-   "date": "2026-11-23",
-   "title": "Director of National Intelligence Jay Clayton warns Americans of 'bumps in the road' after tech outages",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/11/22/jay-clayton-tech-outages-faa-microsoft-thanksgiving.html",
-   "en": "Director of National Intelligence Jay Clayton warns Americans of 'bumps in the road' after tech outages. Clayton’s warning comes ahead of Thanksgiving travel, after separate outages disrupted air travel, Microsoft 365 and some bank transactions.",
-   "zh": "國家情報總監傑伊·克萊頓 (Jay Clayton) 在技術中斷後警告美國人可能會遇到「阻礙」。克萊頓 (Clayton) 的警告是在感恩節假期前夕發出的，在此之前，多起斷電事件分別導致航空運輸、Microsoft 365 和部分銀行交易中斷。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "outage",
-     "服務中斷"
-    ],
-    [
-     "transactions",
-     "交易"
-    ],
-    [
-     "disrupted",
-     "中斷"
-    ]
-   ]
-  },
-  {
-   "id": "N20261123-dbaa17",
-   "unit": "每日美國新聞",
-   "date": "2026-11-23",
-   "title": "Pizza chains are under pressure. GLP-1 use is only one part of the problem",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/22/pizza-chains-sales-glp-1-demand.html",
-   "en": "Pizza chains are under pressure. GLP-1 use is only one part of the problem. Domino's, Papa Johns and Pizza Hut face weaker demand, more delivery competition and changing eating habits, including GLP-1 use.",
-   "zh": "披薩連鎖店面臨壓力。GLP-1 的使用只是問題的一部分。達美樂 (Domino's)、棒約翰 (Papa Johns) 和必勝客 (Pizza Hut) 面臨需求疲軟、外送競爭加劇以及飲食習慣的變化，包括 GLP-1 的使用。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "under pressure",
-     "承受壓力"
-    ],
-    [
-     "competition",
-     "競爭者"
     ]
    ]
   }

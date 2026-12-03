@@ -1,6 +1,214 @@
 {
- "updated": "2026-12-02T00:06:24+00:00",
+ "updated": "2026-12-03T00:00:26+00:00",
  "items": [
+  {
+   "id": "N20261203-be394c",
+   "unit": "每日美國新聞",
+   "date": "2026-12-03",
+   "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+   "en": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’. Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
+   "zh": "盧特尼克表示，他同意 12 月 17 日舉行參議院公開聽證會：「我沒有什麼好隱瞞的」。商務部長霍華德·盧特尼克 (Howard Lutnick) 定於 12 月 17 日出席參議院銀行委員會會議，討論 Nvidia 晶片出口和可能轉移到中國的問題。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "exports",
+     "出口"
+    ],
+    [
+     "scheduled",
+     "預定的"
+    ],
+    [
+     "committee",
+     "委員會"
+    ],
+    [
+     "potential",
+     "潛在的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261203-19839a",
+   "unit": "每日美國新聞",
+   "date": "2026-12-03",
+   "title": "Lutnick Plans to Testify on Nvidia as Trump Expresses His Support",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+   "en": "Lutnick Plans to Testify on Nvidia as Trump Expresses His Support. Commerce Secretary Howard Lutnick is set to testify before a Senate committee under oath but behind closed doors on Dec. 17, reversing an earlier refusal.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "committee",
+     "委員會"
+    ],
+    [
+     "reversing",
+     "倒車"
+    ]
+   ]
+  },
+  {
+   "id": "N20261203-99bdb8",
+   "unit": "每日美國新聞",
+   "date": "2026-12-03",
+   "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+   "en": "Salesforce stock sinks 10% on weak earnings and revenue forecast. Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "earnings",
+     "獲利；財報"
+    ],
+    [
+     "forecast",
+     "預測"
+    ],
+    [
+     "revenue",
+     "營收"
+    ]
+   ]
+  },
+  {
+   "id": "N20261203-96e9f2",
+   "unit": "每日美國新聞",
+   "date": "2026-12-03",
+   "title": "Millions of Trump Accounts for Children Are Unclaimed, but Are Already Collecting Money",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html",
+   "en": "Millions of Trump Accounts for Children Are Unclaimed, but Are Already Collecting Money. Also known as 530A accounts, the savings vehicles for children have accumulated a total of $9 billion, according to the Trump administration.",
+   "zh": "數以百萬計的川普兒童帳戶無人認領，但已經在籌集資金。據川普政府稱，兒童儲蓄工具也稱為 530A 帳戶，已累計累積 90 億美元。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "administration",
+     "政府（行政團隊）"
+    ],
+    [
+     "accumulated",
+     "累積"
+    ]
+   ]
+  },
+  {
+   "id": "N20261203-3d720b",
+   "unit": "每日美國新聞",
+   "date": "2026-12-03",
+   "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+   "en": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died. Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "investors",
+     "投資人"
+    ],
+    [
+     "conglomerate",
+     "聯合企業"
+    ],
+    [
+     "speculating",
+     "推測"
+    ]
+   ]
+  },
+  {
+   "id": "N20261203-dfbf67",
+   "unit": "每日美國新聞",
+   "date": "2026-12-03",
+   "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
+   "en": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’. Buffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.",
+   "zh": "華倫·巴菲特希望最富有的美國人繳更多稅。 “他改變了談話內容，但他沒有改變稅法。”巴菲特的名字仍然出現在一項對百萬富翁增稅的提案上。这还没有发生。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "conversation",
+     "對話"
+    ],
+    [
+     "millionaires",
+     "百萬富翁"
+    ]
+   ]
+  },
+  {
+   "id": "N20261203-11105f",
+   "unit": "每日美國新聞",
+   "date": "2026-12-03",
+   "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+   "en": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules. HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "administration",
+     "政府（行政團隊）"
+    ],
+    [
+     "ultraprocessed",
+     "超加工的"
+    ],
+    [
+     "definition",
+     "定義"
+    ]
+   ]
+  },
+  {
+   "id": "N20261203-76c471",
+   "unit": "每日美國新聞",
+   "date": "2026-12-03",
+   "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
+   "en": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet. Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "in-flight",
+     "飛行中"
+    ]
+   ]
+  },
   {
    "id": "N20261202-7e997d",
    "unit": "每日美國新聞",
@@ -10,7 +218,7 @@
    "source": "NYT Business",
    "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
    "en": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96. One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
-   "zh": "",
+   "zh": "伯克希爾哈撒韋公司億萬富翁投資者沃倫巴菲特去世，享年 96 歲。巴菲特先生是世界上最富有的人之一，因其金融頭腦和務實的投資理念而受到大街和華爾街的欽佩。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
@@ -1389,230 +1597,6 @@
     [
      "rebound",
      "反彈"
-    ]
-   ]
-  },
-  {
-   "id": "N20261125-3f30ad",
-   "unit": "每日美國新聞",
-   "date": "2026-11-25",
-   "title": "DealBook Summit 2026: After the Upheaval From the Midterm Elections, Who Has the Edge in 2028?",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/11/24/business/dealbook/midterm-elections-task-force.html",
-   "en": "DealBook Summit 2026: After the Upheaval From the Midterm Elections, Who Has the Edge in 2028?. Are the Democrats’ gains in the midterm elections lasting? Or just another swing of the political pendulum?",
-   "zh": "2026 年 DealBook 峰會：在中期選舉的動盪之後，誰在 2028 年佔有優勢？民主黨在中期選舉中取得的勝利是否能持續下去？還是只是政治擺盪的又一次擺動？",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "midterm election",
-     "期中選舉"
-    ],
-    [
-     "elections",
-     "選舉"
-    ]
-   ]
-  },
-  {
-   "id": "N20261125-04a1d5",
-   "unit": "每日美國新聞",
-   "date": "2026-11-25",
-   "title": "DealBook Summit 2026: Rein in A.I., but Don’t Pause It",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/11/24/business/dealbook/ai-task-force.html",
-   "en": "DealBook Summit 2026: Rein in A.I., but Don’t Pause It. A panel of experts said protections on artificial intelligence could be adopted without stifling the technology’s development.",
-   "zh": "2026 年 DealBook 峰會：控制人工智慧，但不要暫停它。一個專家小組表示，可以在不扼殺該技術發展的情況下，採用對人工智慧的保護措施。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "artificial intelligence",
-     "人工智慧"
-    ],
-    [
-     "protections",
-     "保障"
-    ],
-    [
-     "development",
-     "發展"
-    ],
-    [
-     "technology",
-     "科技"
-    ]
-   ]
-  },
-  {
-   "id": "N20261125-a72374",
-   "unit": "每日美國新聞",
-   "date": "2026-11-25",
-   "title": "Many families are cutting corners at the grocery store to pay their other bills",
-   "level": "NPR Economy",
-   "source": "NPR Economy",
-   "link": "https://www.npr.org/2026/11/24/nx-s1-6047499/many-families-are-cutting-corners-at-the-grocery-store-to-pay-their-other-bills",
-   "en": "Many families are cutting corners at the grocery store to pay their other bills. Cash-strapped consumers are changing they way they spend money. As essentials like rent and utility bills gobble up more of their budget, some families are dialing back on groceries or eating out.",
-   "zh": "許多家庭為了支付其他帳單，在購買生鮮雜貨時會斤斤計較。手頭拮据的消費者正在改變他們的消費方式。隨著房租和水電費等必需品佔據了更多預算，一些家庭開始減少購買生鮮雜貨或外出用餐。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "budget",
-     "預算"
-    ],
-    [
-     "essentials",
-     "工具包"
-    ],
-    [
-     "consumers",
-     "進行銷售"
-    ],
-    [
-     "groceries",
-     "生鮮雜貨"
-    ]
-   ]
-  },
-  {
-   "id": "N20261125-d4b0a6",
-   "unit": "每日美國新聞",
-   "date": "2026-11-25",
-   "title": "Micron boosted CEO Sanjay Mehrotra’s security budget by 2,000%, new filing shows",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/micron-boosted-ceo-sanjay-mehrotras-security-budget-by-2-000-new-filing-shows-d6202acc?mod=mw_rss_topstories",
-   "en": "Micron boosted CEO Sanjay Mehrotra’s security budget by 2,000%, new filing shows. Steeply higher security expenses of $764,748 for Mehrotra were part of a $39.7 million total compensation package in the latest fiscal year.",
-   "zh": "最新申報文件顯示，美光將執行長 Sanjay Mehrotra 的安保預算提高了 2,000%。Mehrotra 的安保費用大幅增加至 764,748 美元，這是他在最新會計年度 3,970 萬美元總薪酬的一部分。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "budget",
-     "預算"
-    ],
-    [
-     "compensation",
-     "補償"
-    ]
-   ]
-  },
-  {
-   "id": "N20261125-379caa",
-   "unit": "每日美國新聞",
-   "date": "2026-11-25",
-   "title": "Dell earnings beat on AI strength, company authorizes $25 billion buyback",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html",
-   "en": "Dell earnings beat on AI strength, company authorizes $25 billion buyback. The company's overall sales more than doubled on an annual basis during the third quarter, driven by AI server demand.",
-   "zh": "Dell 的獲利受惠於 AI 的強勁表現，公司授權 250 億美元的庫藏股。受惠於 AI 伺服器需求，該公司第三季的整體銷售額較去年同期成長超過一倍。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "earnings",
-     "獲利；財報"
-    ],
-    [
-     "buyback",
-     "庫藏股"
-    ],
-    [
-     "authorizes",
-     "特此授權"
-    ]
-   ]
-  },
-  {
-   "id": "N20261125-44db95",
-   "unit": "每日美國新聞",
-   "date": "2026-11-25",
-   "title": "Saudi national charged in OpenAI bugging to be released on $1 million bond",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/11/24/openai-bugging-aflozan-release-saudi.html",
-   "en": "Saudi national charged in OpenAI bugging to be released on $1 million bond. Abdulrahman Alfozan is accused of planting a recording device in an executive conference room at OpenAI's headquarters.",
-   "zh": "涉嫌竊聽 OpenAI 的沙烏地阿拉伯國民將以 100 萬美元的保釋金獲釋。阿卜杜勒拉赫曼·阿爾福贊 (Abdulrahman Alfozan) 被指控在 OpenAI 總部的行政會議室安裝錄音設備。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "bond",
-     "債券"
-    ],
-    [
-     "headquarters",
-     "總公司"
-    ],
-    [
-     "conference",
-     "會議"
-    ],
-    [
-     "recording",
-     "記錄"
-    ]
-   ]
-  },
-  {
-   "id": "N20261125-49dd8a",
-   "unit": "每日美國新聞",
-   "date": "2026-11-25",
-   "title": "12 days of sardines and Croc charms: Are Advent calendars getting out of control?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/12-days-of-sardines-and-croc-charms-are-advent-calendars-getting-out-of-control-81f24548?mod=mw_rss_topstories",
-   "en": "12 days of sardines and Croc charms: Are Advent calendars getting out of control?. Luxury Advent calendars in particular — which can run hundreds of dollars — have seen a spike in sales. Here’s why.",
-   "zh": "12 天的沙丁魚和鱷魚符：降臨節日曆是否失控？尤其是售價可能高達數百美元的豪華版倒數月曆，其銷售額大幅飆升。以下是原因分析。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "particular",
-     "限制結果集"
-    ],
-    [
-     "calendars",
-     "行事曆"
-    ]
-   ]
-  },
-  {
-   "id": "N20261125-7d7468",
-   "unit": "每日美國新聞",
-   "date": "2026-11-25",
-   "title": "Retail turnarounds are taking hold just in time for the holiday season",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/24/retail-turnarounds-holiday-season.html",
-   "en": "Retail turnarounds are taking hold just in time for the holiday season. Retail earnings reports on Tuesday pointed to a mix of factors behind the strong results, including a resilient consumer and stronger execution.",
-   "zh": "零售業的復甦正趕上節慶假期。週二的零售收益報告指出了強勁業績背後的多種因素，包括堅韌的消費者和更強的執行力。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "earnings report",
-     "財報"
-    ],
-    [
-     "holiday season",
-     "假期購物季"
-    ],
-    [
-     "retail",
-     "零售"
     ]
    ]
   }

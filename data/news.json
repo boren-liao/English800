@@ -1,6 +1,218 @@
 {
- "updated": "2026-12-03T00:00:26+00:00",
+ "updated": "2026-12-03T23:54:15+00:00",
  "items": [
+  {
+   "id": "N20261204-f43eb4",
+   "unit": "每日美國新聞",
+   "date": "2026-12-04",
+   "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+   "en": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'. Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+   "zh": "人工智慧正在助長網路攻擊的爆發。密碼學的發現是一場「大地震」。由於 Anthropic 的研究增加了後量子遷移的緊迫性，網路安全團隊面臨越來越多的人工智慧輔助攻擊",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "cybersecurity",
+     "資安"
+    ],
+    [
+     "cryptography",
+     "密碼學"
+    ],
+    [
+     "post-quantum",
+     "後量子"
+    ],
+    [
+     "cyberattack",
+     "網路攻擊"
+    ]
+   ]
+  },
+  {
+   "id": "N20261204-b0c0c3",
+   "unit": "每日美國新聞",
+   "date": "2026-12-04",
+   "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
+   "en": "Tesla’s annual meeting covers everything under the sun — except what investors care about most. Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.",
+   "zh": "特斯拉的年會涵蓋了陽光下的一切——除了投資者最關心的事情。馬斯克 (Elon Musk) 討論了機器人手、「魔貓」和 Cyber​​cab，但該公司並未透露有關 SpaceX 合併前景的太多新細節。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "investors",
+     "投資人"
+    ],
+    [
+     "merger",
+     "合併"
+    ],
+    [
+     "discusses",
+     "討論"
+    ],
+    [
+     "prospects",
+     "前景"
+    ]
+   ]
+  },
+  {
+   "id": "N20261204-9cefc5",
+   "unit": "每日美國新聞",
+   "date": "2026-12-04",
+   "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
+   "en": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington. A man who once lectured lawmakers about export controls was reduced to begging for just a few more words.",
+   "zh": "我坐在黃仁勳後面。今天，他是華盛頓最孤獨的人。一個曾經向立法者講授出口管制問題的人現在只能乞求他再多說幾句話。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "export controls",
+     "出口管制"
+    ],
+    [
+     "lawmaker",
+     "議員"
+    ],
+    [
+     "loneliest",
+     "最孤獨的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261204-3010f8",
+   "unit": "每日美國新聞",
+   "date": "2026-12-04",
+   "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
+   "en": "YouTube to pay $415 million to air the Oscars in a multiyear deal. YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the awards show media rights.",
+   "zh": "YouTube 將支付 4.15 億美元，透過多年協議轉播奧斯卡頒獎典禮。YouTube 將向美國電影藝術與科學學院支付的年平均費用低於迪士尼目前為頒獎典禮媒體版權支付的費用。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "multiyear",
+     "多年"
+    ]
+   ]
+  },
+  {
+   "id": "N20261204-80bf89",
+   "unit": "每日美國新聞",
+   "date": "2026-12-04",
+   "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
+   "en": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO. For about three hours, the questioning of the Nvidia chief executive was fierce. “You don’t have credibility here,” one senator told him.",
+   "zh": "輝達執行長黃仁勳在有爭議的參議院聽證會上得出的結論。在大約三個小時的時間裡，輝達執行長的質詢非常激烈。 「你在這裡沒有信譽，」一位參議員告訴他。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "chief executive",
+     "執行長"
+    ],
+    [
+     "questioning",
+     "質疑"
+    ],
+    [
+     "credibility",
+     "可信度"
+    ]
+   ]
+  },
+  {
+   "id": "N20261204-0f90c0",
+   "unit": "每日美國新聞",
+   "date": "2026-12-04",
+   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+   "en": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?. “The paucity of her personal details makes it impossible to stand in judgment.”",
+   "zh": "「我很震驚」：為什麼人們對這位名下只有 500 美元的 66 歲護士如此刻薄？“她的個人資訊很少，因此無法做出判斷。”",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "impossible",
+     "不可能的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261204-d555e1",
+   "unit": "每日美國新聞",
+   "date": "2026-12-04",
+   "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+   "en": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan. Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+   "zh": "機器人新創公司 Foundation 執行長因 460 萬美元貸款糾紛而解雇了聯合創始人 Mike LeBlanc。消息人士告訴 CNBC，在 LeBlanc 敦促基金會執行長 Sankaet Pathak 償還該新創公司向 Pathak 提供的 460 萬美元貸款後，該基金會執行長 Sankaet Pathak 解雇了聯合創始人 Mike LeBlanc。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "co-founder",
+     "共同創辦人"
+    ],
+    [
+     "startup",
+     "新創公司"
+    ],
+    [
+     "loan",
+     "貸款"
+    ]
+   ]
+  },
+  {
+   "id": "N20261204-b9a9f4",
+   "unit": "每日美國新聞",
+   "date": "2026-12-04",
+   "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+   "en": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training. The orders are a windfall for sellers, but some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
+   "zh": "不尋常的訂單幫助二手書商維持生計，引發了人工智慧的問題模型訓練。這些訂單對賣家來說是一筆意外之財，但有些人懷疑他們的書被用來訓練人工智慧模型，他們認為這對他們的生計構成了威脅。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "artificial intelligence",
+     "人工智慧"
+    ],
+    [
+     "livelihoods",
+     "生計"
+    ]
+   ]
+  },
   {
    "id": "N20261203-be394c",
    "unit": "每日美國新聞",
@@ -42,7 +254,7 @@
    "source": "NYT Business",
    "link": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
    "en": "Lutnick Plans to Testify on Nvidia as Trump Expresses His Support. Commerce Secretary Howard Lutnick is set to testify before a Senate committee under oath but behind closed doors on Dec. 17, reversing an earlier refusal.",
-   "zh": "",
+   "zh": "在川普表達支援的同時，盧特尼克計劃就 Nvidia 一事作證。商務部長霍華德·盧特尼克將於 12 月 17 日在參議院委員會宣誓作證，但閉門作證，推翻了先前的拒絕。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
@@ -66,7 +278,7 @@
    "source": "CNBC Tech",
    "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
    "en": "Salesforce stock sinks 10% on weak earnings and revenue forecast. Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
-   "zh": "",
+   "zh": "由於獲利和營收預測疲軟，Salesforce 股價下跌 10%。Salesforce 的營收和利潤均表現出色，但對本季的預測令人失望。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
@@ -118,7 +330,7 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
    "en": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died. Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
-   "zh": "",
+   "zh": "為什麼華倫．巴菲特 (Warren Buffett) 認為自己過世後，波克夏·海瑟威 (Berkshire Hathaway) 的股價會上漲。巴菲特曾表示，他認為該股在他去世後將會上漲，因為投資者將開始猜測該集團將分拆。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
@@ -170,7 +382,7 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
    "en": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules. HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
-   "zh": "",
+   "zh": "川普政府提出了超加工食品的第一個定義和新的學校午餐規則。美國衛生與公眾服務部和美國農業部提出了第一個關於超加工食品的統一聯邦研究定義。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
@@ -198,7 +410,7 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
    "en": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet. Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.",
-   "zh": "",
+   "zh": "Allegiant Air 將安裝 Amazon Leo Wi-Fi，這是最後一家添加機上網路的美國主要航空公司。Allegiant Air 正在增加 Amazon Leo 機上 Wi-Fi，這是最後一家選擇網路供應商的美國主要航空公司。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
@@ -1389,214 +1601,6 @@
     [
      "broadcast",
      "pod送"
-    ]
-   ]
-  },
-  {
-   "id": "N20261126-54ab13",
-   "unit": "每日美國新聞",
-   "date": "2026-11-26",
-   "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-   "en": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?. Doing nothing and maintaining an even temperament is often the work of gods.",
-   "zh": "我討厭 Jensen Huang 回到 Nvidia，但我喜歡它為我的 401(k) 所做的一切。我是偽君子嗎？無所事事，保持性情平和，往往是神的工作。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "maintaining",
-     "維持"
-    ],
-    [
-     "temperament",
-     "氣質"
-    ],
-    [
-     "hypocrite",
-     "偽君子"
-    ]
-   ]
-  },
-  {
-   "id": "N20261126-63d8fb",
-   "unit": "每日美國新聞",
-   "date": "2026-11-26",
-   "title": "We are living in perilous times if Nvidia’s Jensen Huang dictates your 401(k) balance",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-   "en": "We are living in perilous times if Nvidia’s Jensen Huang dictates your 401(k) balance. Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
-   "zh": "如果 Nvidia 的黃仁勳決定你的 401(k) 餘額，我們就生活在一個危險的時代。為什麼像黃這樣具有先見之明的未來學家會創辦一家條條大路通往他的公司？",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "lead to",
-     "導致"
-    ],
-    [
-     "prescient",
-     "有先見之明"
-    ]
-   ]
-  },
-  {
-   "id": "N20261126-d8ac60",
-   "unit": "每日美國新聞",
-   "date": "2026-11-26",
-   "title": "Macy's postpones Thanksgiving Day Parade due to severe weather",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/25/macys-thanksgiving-day-parade-postponed.html",
-   "en": "Macy's postpones Thanksgiving Day Parade due to severe weather. Macy's announced Wednesday that its annual Thanksgiving Day Parade is being postponed to Saturday due to severe weather.",
-   "zh": "由於惡劣天氣，梅西百貨推遲了感恩節遊行。梅西百貨週三宣布，由於惡劣天氣，一年一度的感恩節遊行將推遲至週六。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "postpones",
-     "延遲"
-    ],
-    [
-     "postponed",
-     "延遲"
-    ]
-   ]
-  },
-  {
-   "id": "N20261126-29b3d5",
-   "unit": "每日美國新聞",
-   "date": "2026-11-26",
-   "title": "Lukoil to Sell Foreign Assets, but Not to Kushner and Witkoff Associates",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/11/25/us/politics/lukoil-deal.html",
-   "en": "Lukoil to Sell Foreign Assets, but Not to Kushner and Witkoff Associates. Valuable properties belonging to the Russian energy giant will be sold to an American-led consortium. But Middle Eastern business contacts of the two Trump envoys pulled out because of political winds.",
-   "zh": "盧克石油公司將出售海外資產，但不出售給庫許納和威特科夫合夥人。這家俄羅斯能源巨頭的寶貴財產將出售給以美國為首的財團。但兩位川普特使的中東商業往來卻因政治風向中斷。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "properties",
-     "特性"
-    ],
-    [
-     "consortium",
-     "財團"
-    ],
-    [
-     "belonging",
-     "歸屬感"
-    ]
-   ]
-  },
-  {
-   "id": "N20261126-787607",
-   "unit": "每日美國新聞",
-   "date": "2026-11-26",
-   "title": "Inflation is still hot, fueled in part by the AI boom",
-   "level": "NPR Economy",
-   "source": "NPR Economy",
-   "link": "https://www.npr.org/2026/11/25/nx-s1-6053958/inflation-is-still-hot-fueled-in-part-by-the-ai-boom",
-   "en": "Inflation is still hot, fueled in part by the AI boom. The U.S. economy grew at a rapid clip during the summer and early fall, due in part to the artificial intelligence boom. That boom is also fueling higher inflation and rattling the stock market.",
-   "zh": "通貨膨脹依然嚴重，部分原因是人工智慧的繁榮。美國經濟在夏季和初秋期間快速成長，部分原因是人工智慧的繁榮。這種繁榮也加劇了通貨膨脹並擾亂了股市。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "artificial intelligence",
-     "人工智慧"
-    ],
-    [
-     "inflation",
-     "通貨膨脹"
-    ],
-    [
-     "rattle",
-     "使不安"
-    ]
-   ]
-  },
-  {
-   "id": "N20261126-b58df6",
-   "unit": "每日美國新聞",
-   "date": "2026-11-26",
-   "title": "A Man in Denver Has Been Throwing Eggs at Waymo Vehicles",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html",
-   "en": "A Man in Denver Has Been Throwing Eggs at Waymo Vehicles. The man, who drove a Toyota Corolla from a fleet leased to Lyft drivers, used orange cones to trap the self-driving vehicles before pelting them with eggs, the police said. No charges have been filed.",
-   "zh": "丹佛有一名男子向 Waymo 的車輛砸雞蛋。警方稱，這名男子駕駛的是 Lyft 司機租用的豐田卡羅拉車隊，他用橙色錐體困住自動駕駛汽車，然後向它們投擲雞蛋。尚未提出任何指控。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "self-driving",
-     "自動駕駛"
-    ]
-   ]
-  },
-  {
-   "id": "N20261126-1f18a5",
-   "unit": "每日美國新聞",
-   "date": "2026-11-26",
-   "title": "Credit card perks are fueling airline profitability",
-   "level": "NPR Business",
-   "source": "NPR Business",
-   "link": "https://www.npr.org/2026/11/25/nx-s1-5860846/credit-card-perks-are-fueling-airline-profitability",
-   "en": "Credit card perks are fueling airline profitability. Flying during the holidays can be pricey. So, airlines are pitching more and more specialty brand credit cards on your flight.",
-   "zh": "信用卡福利正在推動航空公司的獲利能力。假期期間搭乘飛機可能會很貴。因此，航空公司在您的航班上投放越來越多的專業品牌信用卡。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "credit card",
-     "信用卡"
-    ],
-    [
-     "airlines",
-     "航空公司"
-    ],
-    [
-     "pitch",
-     "推銷；提案"
-    ]
-   ]
-  },
-  {
-   "id": "N20261126-cd95c4",
-   "unit": "每日美國新聞",
-   "date": "2026-11-26",
-   "title": "Tech stocks sink but close well off the lows, Anthropic struggles to rebound above IPO price",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html",
-   "en": "Tech stocks sink but close well off the lows, Anthropic struggles to rebound above IPO price. Nvidia and other AI-linked stocks fell as investors weighed AI spending, inflation and higher-rate risks.",
-   "zh": "科技股下挫，但收盤時遠高於低點，Anthropic 苦苦掙扎，試圖反彈至 IPO 價格之上。由於投資者權衡人工智慧支出、通膨和利率上升風險，輝達和其他人工智慧相關股票下跌。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "inflation",
-     "通貨膨脹"
-    ],
-    [
-     "investors",
-     "投資人"
-    ],
-    [
-     "rebound",
-     "反彈"
     ]
    ]
   }

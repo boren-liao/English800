@@ -1,6 +1,202 @@
 {
- "updated": "2026-12-03T23:54:15+00:00",
+ "updated": "2026-12-04T22:59:47+00:00",
  "items": [
+  {
+   "id": "N20261205-6951c7",
+   "unit": "每日美國新聞",
+   "date": "2026-12-05",
+   "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+   "en": "Jensen Huang testimony shows national security commitment, Nvidia says. Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
+   "zh": "輝達表示，黃仁勳的證詞體現了國家安全承諾。輝達表示，黃仁勳在參議院的證詞強調了該公司對國家安全和美國技術領先地位的承諾。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "national security",
+     "國家安全"
+    ],
+    [
+     "underscored",
+     "底線"
+    ],
+    [
+     "commitment",
+     "承諾"
+    ],
+    [
+     "technology",
+     "科技"
+    ]
+   ]
+  },
+  {
+   "id": "N20261205-3fd0fb",
+   "unit": "每日美國新聞",
+   "date": "2026-12-05",
+   "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+   "en": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer. Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
+   "zh": "Nvidia 延後 10-Q 報告發布時間，並調查前銷售主管與客戶的關係。輝達在一份文件中表示，它將無法按時向美國證券交易委員會提交季度收益報表。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "quarterly earnings",
+     "季度財報"
+    ],
+    [
+     "investigates",
+     "調查"
+    ],
+    [
+     "relationship",
+     "關係"
+    ]
+   ]
+  },
+  {
+   "id": "N20261205-0bdbbe",
+   "unit": "每日美國新聞",
+   "date": "2026-12-05",
+   "title": "U.S. job growth stalls in November with loss of 6,000 jobs",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
+   "en": "U.S. job growth stalls in November with loss of 6,000 jobs. The U.S. job market stalled last month. Employers cut 6,000 jobs in November and job gains for September and October were revised down.",
+   "zh": "美國 11 月就業成長停滯，失去 6,000 個工作機會。美國就業市場上個月陷入停滯。 11 月雇主削減了 6,000 個職位，並下調了 9 月和 10 月的就業增量。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "job market",
+     "就業市場"
+    ]
+   ]
+  },
+  {
+   "id": "N20261205-3cb195",
+   "unit": "每日美國新聞",
+   "date": "2026-12-05",
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "en": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable. The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "zh": "華倫巴菲特發現了 3 顆「魔豆」來增加您的財富。我發現它們非常寶貴。「奧馬哈先知」以喜愛速食聞名，但在理財方面卻採取緩慢的態度。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "invaluable",
+     "無價"
+    ]
+   ]
+  },
+  {
+   "id": "N20261205-1df98b",
+   "unit": "每日美國新聞",
+   "date": "2026-12-05",
+   "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+   "en": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols. The company says senior leaders “failed to set an appropriate tone.”",
+   "zh": "由於協議中的“重大缺陷”，輝達的 10 季報告被推遲，其股價進一步下跌。該公司表示，高層領導「未能設定適當的基調」。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "appropriate",
+     "合適的"
+    ],
+    [
+     "weaknesses",
+     "弱點"
+    ],
+    [
+     "protocols",
+     "協定"
+    ]
+   ]
+  },
+  {
+   "id": "N20261205-79aec5",
+   "unit": "每日美國新聞",
+   "date": "2026-12-05",
+   "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
+   "en": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring. Employers shed jobs in November while the unemployment rate sank, showing a tight supply of workers even with anemic job creation.",
+   "zh": "隨著勞動力萎縮和招聘人數減少，就業市場陷入困境。11 月份，雇主裁員，失業率下降，顯示儘管就業創造乏力，但工人供應仍然緊張。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "unemployment rate",
+     "失業率"
+    ],
+    [
+     "job market",
+     "就業市場"
+    ],
+    [
+     "hiring",
+     "招募"
+    ]
+   ]
+  },
+  {
+   "id": "N20261205-c9f409",
+   "unit": "每日美國新聞",
+   "date": "2026-12-05",
+   "title": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
+   "en": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return. The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.",
+   "zh": "你應該買輝達股票嗎？其他股票提供更穩定的回報。我們的專欄作家表示，像輝達這樣的「成長型」公司的吸引力已經減弱，而像寶潔公司這樣的 Steady Eddy 「價值型」股票卻一直在上漲。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "columnist",
+     "專欄作家"
+    ]
+   ]
+  },
+  {
+   "id": "N20261205-f05d60",
+   "unit": "每日美國新聞",
+   "date": "2026-12-05",
+   "title": "Potential government shutdown could derail holiday travel",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+   "en": "Potential government shutdown could derail holiday travel. Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+   "zh": "潛在的政府關門可能會破壞假日旅行。根據 Morning Consult 的一項調查，超過一半有假期旅行計畫的美國人表示，如果政府關門，他們將改變或取消這些計畫。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "government shutdown",
+     "政府停擺"
+    ]
+   ]
+  },
   {
    "id": "N20261204-f43eb4",
    "unit": "每日美國新聞",
@@ -1401,206 +1597,6 @@
     [
      "destination",
      "目的地"
-    ]
-   ]
-  },
-  {
-   "id": "N20261127-c55fea",
-   "unit": "每日美國新聞",
-   "date": "2026-11-27",
-   "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-   "en": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?. “We have a house worth $450,000. Our combined annual income is $125,000.”",
-   "zh": "我害怕市場崩潰。我應該將 100 萬美元退休儲蓄中的 40 萬美元存入年金嗎？“我們有一棟價值 45 萬美元的房子。我們的年收入總計為 125,000 美元。”",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "retirement",
-     "退休"
-    ],
-    [
-     "terrified",
-     "害怕"
-    ]
-   ]
-  },
-  {
-   "id": "N20261127-189c4e",
-   "unit": "每日美國新聞",
-   "date": "2026-11-27",
-   "title": "Jensen Huang Is Back, and So Is His Plaque at Denny’s",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/11/26/business/dennys-jensen-huang-nvidia-plaque.html",
-   "en": "Jensen Huang Is Back, and So Is His Plaque at Denny’s. The chain said it had restored a plaque honoring Mr. Huang above a booth in San Jose, Calif., after he was reinstated at Nvidia, the company he is said to have co-founded while eating there.",
-   "zh": "黃仁勳回來了，他在丹尼餐廳的牌匾也回來了。該連鎖店表示，黃先生在輝達公司復職後，在加州聖荷西的一個攤位上方恢復了一塊紀念黃先生的牌匾。據說，黃先生是在輝達用餐時與他人共同創立的。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "reinstated",
-     "恢復了"
-    ],
-    [
-     "co-founded",
-     "共同創立"
-    ]
-   ]
-  },
-  {
-   "id": "N20261127-54d3c9",
-   "unit": "每日美國新聞",
-   "date": "2026-11-27",
-   "title": "Dan Carney Has Died. He Co-Founded Pizza Hut and Then Made It Ubiquitous.",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/11/26/business/dan-carney-dead.html",
-   "en": "Dan Carney Has Died. He Co-Founded Pizza Hut and Then Made It Ubiquitous. The franchise with the iconic red roof began small, in a tiny brick hut in Kansas. Little more than a decade later, it was the world’s biggest pizza chain. He was 95.",
-   "zh": "丹·卡尼去世了。他與人共同創立了必勝客，然後使其無處不在。擁有標誌性紅色屋頂的特許經營店最初規模很小，位於堪薩斯州的一間小磚房裡。十多年後，它成為世界上最大的披薩連鎖店。他95歲了。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "franchise",
-     "特許經營權"
-    ]
-   ]
-  },
-  {
-   "id": "N20261127-5df2b6",
-   "unit": "每日美國新聞",
-   "date": "2026-11-27",
-   "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-   "en": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?. “Retirement is a financial status, not an age.”",
-   "zh": "一名 66 歲的護士僅存了 500 美元，即將退休。誰該受責備？“退休是一種經濟狀況，而不是年齡。”",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "retirement",
-     "退休"
-    ],
-    [
-     "financial",
-     "金融的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261127-44d053",
-   "unit": "每日美國新聞",
-   "date": "2026-11-27",
-   "title": "Microdrama apps chase profits as Hollywood moves into short-form, vertical video",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/26/micro-drama-apps-hollywood-vertical-video.html",
-   "en": "Microdrama apps chase profits as Hollywood moves into short-form, vertical video. The microdrama category has exploded at a time when traditional forms of media face waning interest and YouTube claims more viewing hours.",
-   "zh": "隨著好萊塢轉向短影片、垂直影片，微劇應用程式追逐利潤。在傳統媒體的興趣逐漸減弱、YouTube 聲稱觀看時間更長的情況下，微劇類別出現了爆炸性增長。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "profits",
-     "利潤"
-    ],
-    [
-     "traditional",
-     "傳統的"
-    ],
-    [
-     "short-form",
-     "簡短形式"
-    ],
-    [
-     "microdrama",
-     "微劇"
-    ]
-   ]
-  },
-  {
-   "id": "N20261127-3dae40",
-   "unit": "每日美國新聞",
-   "date": "2026-11-27",
-   "title": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
-   "en": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say. A new BIS rule was intended to close \"loopholes,\" U.S. Trade Representative Jamieson Greer told CNBC's \"Squawk Box\" on Wednesday.",
-   "zh": "消息人士稱，輝達晶片買家被告知要排除中國租戶購買 GPU。美國貿易代表傑米森·格里爾 (Jamieson Greer) 週三在 CNBC 的“Squawk Box”節目中表示，國際清算銀行的新規則旨在堵住“漏洞”。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "rule out",
-     "排除"
-    ],
-    [
-     "loopholes",
-     "漏洞"
-    ]
-   ]
-  },
-  {
-   "id": "N20261127-18d4b1",
-   "unit": "每日美國新聞",
-   "date": "2026-11-27",
-   "title": "Global stocks rally as investors shrug off U.S. tariffs and AI jitters to 'fish for bargains'",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html",
-   "en": "Global stocks rally as investors shrug off U.S. tariffs and AI jitters to 'fish for bargains'. Investors appeared to have shrugged off a fresh set of tariffs unveiled by the White House on Wednesday, targeting more than a dozen major trading partners.",
-   "zh": "隨著投資者擺脫美國關稅和人工智慧的不安，“逢低買入”，全球股市上漲。投資者似乎對白宮週三公佈的針對十多個主要貿易夥伴的新關稅不以為然。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "investors",
-     "投資人"
-    ],
-    [
-     "tariffs",
-     "關稅"
-    ],
-    [
-     "rally",
-     "大漲；反彈"
-    ]
-   ]
-  },
-  {
-   "id": "N20261127-a8abec",
-   "unit": "每日美國新聞",
-   "date": "2026-11-27",
-   "title": "U.S. Judge rules FCC violated ABC's free speech rights to please Trump",
-   "level": "NPR Business",
-   "source": "NPR Business",
-   "link": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr",
-   "en": "U.S. Judge rules FCC violated ABC's free speech rights to please Trump. A federal judge has blocked the Trump administration from moving to review all local broadcast licenses held by ABC. The stations air in six of the largest U.S. markets.",
-   "zh": "美國法官裁定 FCC 侵犯了 ABC 的言論自由權以取悅川普。一名聯邦法官阻止川普政府審查美國廣播公司持有的所有當地廣播許可證。這些電台在美國六個最大的市場播出。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "administration",
-     "政府（行政團隊）"
-    ],
-    [
-     "broadcast",
-     "pod送"
     ]
    ]
   }

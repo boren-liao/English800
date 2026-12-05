@@ -1,6 +1,218 @@
 {
- "updated": "2026-12-04T22:59:47+00:00",
+ "updated": "2026-12-05T22:52:05+00:00",
  "items": [
+  {
+   "id": "N20261206-07289d",
+   "unit": "每日美國新聞",
+   "date": "2026-12-06",
+   "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+   "en": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan. Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
+   "zh": "叛亂分子在巴基斯坦採礦計畫襲擊中殺害 8 名人質​​。武裝分子在一個加拿大公司一半擁有的大型專案中劫持了大約二十多人作為人質。罹難者中有三名外國人。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "foreigners",
+     "外國人"
+    ]
+   ]
+  },
+  {
+   "id": "N20261206-dbd091",
+   "unit": "每日美國新聞",
+   "date": "2026-12-06",
+   "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+   "en": "Jensen Huang’s Senate performance was revealing — but not because of his answers. The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+   "zh": "黃仁勳在參議院的表現很能說明問題，但不是因為他的回答。這個曾經被視為人工智慧主腦的人看起來灰暗、平凡、謙虛。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "performance",
+     "表現"
+    ],
+    [
+     "revealing",
+     "揭示"
+    ]
+   ]
+  },
+  {
+   "id": "N20261206-d1c720",
+   "unit": "每日美國新聞",
+   "date": "2026-12-06",
+   "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+   "en": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony. Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+   "zh": "Nvidia 延遲提交 10-Q 表格，加深了投資人對黃仁勳作證的擔憂。投資人急於了解輝達執行長黃仁勳的國會證詞是否與官方會計相符。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "investors",
+     "投資人"
+    ],
+    [
+     "congressional",
+     "國會的"
+    ],
+    [
+     "accounting",
+     "會計"
+    ],
+    [
+     "testimony",
+     "見證"
+    ]
+   ]
+  },
+  {
+   "id": "N20261206-83b4d4",
+   "unit": "每日美國新聞",
+   "date": "2026-12-06",
+   "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+   "en": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets. The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.",
+   "zh": "胡塞武裝襲擊石油和金融目標，沙烏地阿拉伯為經濟而戰。沙烏地王國今年開始就對經濟的豐收和能源以外的多元化發展持樂觀態度。兩場戰爭反而帶來了經濟收縮和不確定性。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "uncertainty",
+     "不確定性"
+    ],
+    [
+     "diversify",
+     "分散"
+    ],
+    [
+     "contraction",
+     "收縮"
+    ],
+    [
+     "optimistic",
+     "樂觀的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261206-fbbec3",
+   "unit": "每日美國新聞",
+   "date": "2026-12-06",
+   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "en": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?. “I’ve read that this strategy is not always as successful as it sounds.”",
+   "zh": "我有一個 70 萬美元的投資帳戶。我的顧問希望我出售我的共同基金並開始徵收稅收損失。這明智嗎？“我讀到，這一策略並不總是像聽起來那麼成功。”",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "investment",
+     "投資"
+    ],
+    [
+     "harvesting",
+     "收穫"
+    ],
+    [
+     "successful",
+     "成功的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261206-a8aaa5",
+   "unit": "每日美國新聞",
+   "date": "2026-12-06",
+   "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+   "en": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears. Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
+   "zh": "比特幣交易價格低於 41,000 美元，因人工智慧加密擔憂而在一個月內下跌了一半。比特幣似乎正面臨著人工智慧破解其加密技術的威脅，而且這種危機在周末並沒有緩解。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "artificial intelligence",
+     "人工智慧"
+    ],
+    [
+     "bitcoin",
+     "比特幣"
+    ],
+    [
+     "existential",
+     "存在主義的"
+    ],
+    [
+     "encryption",
+     "加密"
+    ]
+   ]
+  },
+  {
+   "id": "N20261206-d0403c",
+   "unit": "每日美國新聞",
+   "date": "2026-12-06",
+   "title": "How Warren Buffett's fortune quietly fueled global family planning efforts",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
+   "en": "How Warren Buffett's fortune quietly fueled global family planning efforts. Warren Buffett, who died this week at 96, pledged nearly all his wealth to family foundations. One has quietly become a major backer of global family planning.",
+   "zh": "華倫‧巴菲特的財富如何悄悄推動全球計畫生育工作。華倫巴菲特本週去世，享年 96 歲，他將自己幾乎所有的財富都捐給了家族基金會。一個人已悄悄成為全球計劃生育的主要支援者。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "foundations",
+     "基礎"
+    ]
+   ]
+  },
+  {
+   "id": "N20261206-27ce33",
+   "unit": "每日美國新聞",
+   "date": "2026-12-06",
+   "title": "How confidence hurts you (in sports betting)",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+   "en": "How confidence hurts you (in sports betting). Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
+   "zh": "信心如何傷害你（在體育博彩中）。體育博彩玩家已經認為自己平均賺的錢比實際賺的還要多。但有研究顯示，這類投注的代價特別高昂。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "particularly",
+     "特別"
+    ],
+    [
+     "confidence",
+     "信心"
+    ]
+   ]
+  },
   {
    "id": "N20261205-6951c7",
    "unit": "每日美國新聞",
@@ -1382,221 +1594,6 @@
     [
      "roadblocks",
      "障礙"
-    ]
-   ]
-  },
-  {
-   "id": "N20261128-8e9954",
-   "unit": "每日美國新聞",
-   "date": "2026-11-28",
-   "title": "How to Live Calmly, Despite Stock Market Whiplash",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/11/27/business/nvidia-jensen-huang-trump-markets.html",
-   "en": "How to Live Calmly, Despite Stock Market Whiplash. Nvidia has been down, up, and down again, and the market has followed. But there’s no need for long-term, diversified investors to alter their course, our columnist says.",
-   "zh": "如何在股市波動中保持平靜。Nvidia 的股價先是下跌，接著上漲，然後又再次下跌，而市場也跟著波動。但我們的專欄作家表示，長期、多元化的投資者無須改變其投資方向。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "investors",
-     "投資人"
-    ],
-    [
-     "diversify",
-     "分散"
-    ],
-    [
-     "long-term",
-     "長期"
-    ],
-    [
-     "columnist",
-     "專欄作家"
-    ]
-   ]
-  },
-  {
-   "id": "N20261128-5805d7",
-   "unit": "每日美國新聞",
-   "date": "2026-11-28",
-   "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-   "en": "Inflation has shoppers hunting for value. That bodes well for Black Friday. Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
-   "zh": "通貨膨脹讓消費者開始尋找物超所值的商品。這對黑色星期五來說是個好兆頭。即使消費者面臨宏觀經濟的逆風，零售商仍預期在黑色星期五及之後的假期消費將會強勁。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "inflation",
-     "通貨膨脹"
-    ],
-    [
-     "retailers",
-     "零售商"
-    ],
-    [
-     "headwind",
-     "逆風；不利因素"
-    ],
-    [
-     "shopper",
-     "購物者"
-    ]
-   ]
-  },
-  {
-   "id": "N20261128-39f218",
-   "unit": "每日美國新聞",
-   "date": "2026-11-28",
-   "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-   "en": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia. Nvidia’s stock soared this week, but was still down nearly 28% for November and 21% for 2026.",
-   "zh": "在黃仁勳回歸輝達 (Nvidia) 的這段瘋狂一週中，這些股票的漲幅最大。Nvidia 的股價本週飆升，但 11 月份仍下跌近 28%，2026 年下跌 21%。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "soar",
-     "飆漲"
-    ],
-    [
-     "highlighted",
-     "高亮"
-    ]
-   ]
-  },
-  {
-   "id": "N20261128-16d05b",
-   "unit": "每日美國新聞",
-   "date": "2026-11-28",
-   "title": "Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/coming-next-year-medicare-advantage-plans-without-drug-coverage-for-almost-640-000-people-and-fewer-choices-for-the-rest-25242d69?mod=mw_rss_topstories",
-   "en": "Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest. Medicare Advantage is starting to lose its all-in-one benefit.",
-   "zh": "明年將推出：適用於近 64 萬人的 Medicare Advantage 計劃，不含藥物保險，其餘人則有更少的選擇。Medicare Advantage 開始失去其一站式福利的優勢。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "all-in-one",
-     "多合一"
-    ]
-   ]
-  },
-  {
-   "id": "N20261128-aaf385",
-   "unit": "每日美國新聞",
-   "date": "2026-11-28",
-   "title": "Photos: Macy’s Thanksgiving Day Parade History and Wacky Moments",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/11/26/nyregion/macys-thanksgiving-parade-history-timeline.html",
-   "en": "Photos: Macy’s Thanksgiving Day Parade History and Wacky Moments. It isn’t always easy to keep New York City’s Thanksgiving parade on track. Here’s a look back at notable moments and mishaps.",
-   "zh": "照片：梅西百貨感恩節遊行的歷史與奇趣時刻。要讓紐約市的感恩節遊行順利進行，並非總是那麼容易。讓我們一起回顧一些值得一提的精彩時刻和意外插曲。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": []
-  },
-  {
-   "id": "N20261128-f75746",
-   "unit": "每日美國新聞",
-   "date": "2026-11-28",
-   "title": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
-   "en": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy. Jensen Huang's return sparked a fleeting AI rally, but persistent market volatility gave us another opportunity to put cash to work.",
-   "zh": "黃仁勳的歸來幾乎無助於緩解對人工智慧的擔憂。我們趁著股價疲軟時買進。黃仁勳的歸來引發了短暫的人工智慧 (AI) 漲勢，但持續的市場波動為我們提供了另一個讓現金發揮作用的機會。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "volatility",
-     "波動"
-    ],
-    [
-     "rally",
-     "大漲；反彈"
-    ],
-    [
-     "opportunity",
-     "商機"
-    ],
-    [
-     "persistent",
-     "堅持不懈"
-    ]
-   ]
-  },
-  {
-   "id": "N20261128-4dca05",
-   "unit": "每日美國新聞",
-   "date": "2026-11-28",
-   "title": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-   "en": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations. SpaceX shares jumped in trading Friday after Elon Musk said on X that he would donate shares to American children every year.",
-   "zh": "在科技股反彈以及馬斯克表示將擴大川普帳戶的股份捐贈後，SpaceX 的股價上漲超過 4%。在伊隆·馬斯克 (Elon Musk) 於 X 上表示他每年都會向美國兒童捐贈股份後，SpaceX 的股價在週五的交易中飆升。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "expand",
-     "擴張"
-    ],
-    [
-     "rally",
-     "大漲；反彈"
-    ],
-    [
-     "amid",
-     "在……之際"
-    ]
-   ]
-  },
-  {
-   "id": "N20261128-29e7c4",
-   "unit": "每日美國新聞",
-   "date": "2026-11-28",
-   "title": "Can luxury save Macy's?",
-   "level": "NPR Business",
-   "source": "NPR Business",
-   "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-   "en": "Can luxury save Macy's?. This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end destination.",
-   "zh": "精品能拯救梅西百貨嗎？本週慶祝梅西百貨第 100 屆感恩節遊行，這家百貨公司正處於一個轉捩點。經過多年銷售額下滑後，這家零售商正在重新定位自己，成為一個更高端的購物目的地。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "retailer",
-     "零售商"
-    ],
-    [
-     "celebration",
-     "慶祝"
-    ],
-    [
-     "reimagining",
-     "重新構想"
-    ],
-    [
-     "destination",
-     "目的地"
     ]
    ]
   }

@@ -1,6 +1,182 @@
 {
- "updated": "2026-12-05T22:52:05+00:00",
+ "updated": "2026-12-06T22:53:09+00:00",
  "items": [
+  {
+   "id": "N20261207-00842d",
+   "unit": "每日美國新聞",
+   "date": "2026-12-07",
+   "title": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executive.html",
+   "en": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter. Michael Bender, the chief executive, has returned the department store to growth by tidying stores and getting back to basics.",
+   "zh": "經歷了混亂的四年後，科爾百貨終於收拾殘局。執行長邁克爾·本德(Michael Bender)透過整理商店和回歸基礎，使百貨公司恢復了成長。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "chief executive",
+     "執行長"
+    ]
+   ]
+  },
+  {
+   "id": "N20261207-e5fa80",
+   "unit": "每日美國新聞",
+   "date": "2026-12-07",
+   "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+   "en": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says. Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+   "zh": "司法部長托德布蘭奇表示，沒有證據顯示黃英偉犯下犯罪行為，但調查仍在進行中。布蘭奇表示，檢察官正在調查輝達，但迄今為止，這家晶片製造商一直是個良好的企業公民。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "investigation",
+     "調查"
+    ],
+    [
+     "chipmaker",
+     "晶片製造商"
+    ],
+    [
+     "investigating",
+     "調查"
+    ],
+    [
+     "committed",
+     "堅定的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261207-52a5b4",
+   "unit": "每日美國新聞",
+   "date": "2026-12-07",
+   "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+   "en": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine. A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
+   "zh": "一項新的研究表明，適量飲酒的人壽命更長。但它可能與財富的關係比與葡萄酒的關係更大。一項新研究發現，適度飲酒者死亡風險較低，但這並未結束關於酒精所謂健康益處的爭論。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "purported",
+     "據稱"
+    ]
+   ]
+  },
+  {
+   "id": "N20261207-844bcc",
+   "unit": "每日美國新聞",
+   "date": "2026-12-07",
+   "title": "Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html",
+   "en": "Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’. Fans waited more than a decade for the game, only to find that the consoles needed to play it are flying off shelves and selling for exorbitant sums online.",
+   "zh": "《俠盜獵車手 VI》讓 PlayStation 5 「到處都賣光了」。粉絲們為這款遊戲等待了十多年，卻發現玩這款遊戲所需的遊戲機已經被搶購一空，並在網路上以高昂的價格出售。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "exorbitant",
+     "高昂"
+    ]
+   ]
+  },
+  {
+   "id": "N20261207-ba3432",
+   "unit": "每日美國新聞",
+   "date": "2026-12-07",
+   "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+   "en": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda. Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
+   "zh": "美國首次提出了超加工食品的定義。它將大多數全麥麵包與蘇打水歸為同一類別。了解哪些食品經過高度加工可以幫助美國人做出更健康的選擇，但建議的政策還不夠",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "ultraprocessed",
+     "超加工的"
+    ],
+    [
+     "whole-grain",
+     "全麥"
+    ],
+    [
+     "definition",
+     "定義"
+    ],
+    [
+     "processed",
+     "加工過的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261207-ee10a8",
+   "unit": "每日美國新聞",
+   "date": "2026-12-07",
+   "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+   "en": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market. Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+   "zh": "美國證券交易所開始 23/5 交易，越來越接近連續性股票市場。那斯達克和紐約證券交易所 Arca 週日晚上 9 點開始 23/5 交易。隨著流動性競爭的加劇，增加了隔夜交易時段。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "competition",
+     "競賽"
+    ],
+    [
+     "continuous",
+     "連續的"
+    ],
+    [
+     "exchanges",
+     "交流"
+    ],
+    [
+     "overnight",
+     "過夜"
+    ]
+   ]
+  },
+  {
+   "id": "N20261207-350bc7",
+   "unit": "每日美國新聞",
+   "date": "2026-12-07",
+   "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+   "en": "It's called '23/5' -- and it marks a big change for stocks in the US. It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled.",
+   "zh": "這被稱為“23/5”——它標誌著美國股市的巨大變化。它被稱為 23/5——這意味著人們可以從週日晚上到週五晚上每天 23 小時交易股票。這可能會產生重大影響，但華爾街的許多人並不興奮。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "implications",
+     "影響"
+    ]
+   ]
+  },
   {
    "id": "N20261206-07289d",
    "unit": "每日美國新聞",
@@ -1447,153 +1623,6 @@
     [
      "billionaire",
      "億萬富翁"
-    ]
-   ]
-  },
-  {
-   "id": "N20261129-901109",
-   "unit": "每日美國新聞",
-   "date": "2026-11-29",
-   "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
-   "en": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets. Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
-   "zh": "儘管預算有限，黑色星期五的購物者仍大手筆購買科技產品。今年銷售額成長了 5.8%，線上與實體店面銷售均有成長。萬事達卡首席經濟學家表示：「消費者確實正在購物。」",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "economist",
-     "經濟學家"
-    ],
-    [
-     "shopper",
-     "購物者"
-    ],
-    [
-     "budget",
-     "預算"
-    ]
-   ]
-  },
-  {
-   "id": "N20261129-23d83b",
-   "unit": "每日美國新聞",
-   "date": "2026-11-29",
-   "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-   "en": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?. “We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
-   "zh": "我老公花 8 萬元買了一艘船，卻說我打算花 10 萬元開陶藝工作室是不負責任的行為。誰說得對？「我們的退休帳戶有 290 萬美元。這包括我們大約 10 年前繼承的一些錢。」",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "retirement",
-     "退休"
-    ],
-    [
-     "inherit",
-     "繼承"
-    ],
-    [
-     "irresponsible",
-     "犯罪"
-    ]
-   ]
-  },
-  {
-   "id": "N20261129-d9f03b",
-   "unit": "每日美國新聞",
-   "date": "2026-11-29",
-   "title": "It’s Boom Times for Old TV Shows. New TV, Not So Much.",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html",
-   "en": "It’s Boom Times for Old TV Shows. New TV, Not So Much. Fewer original series, decision fatigue and a desire for comfort have viewers escaping to the past.",
-   "zh": "現在是老電視劇的黃金時代。新影視作品則不然。由於原創影集較少、決策疲勞以及對舒適感的渴望，觀眾紛紛轉向過去的影視作品。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": []
-  },
-  {
-   "id": "N20261129-11d03a",
-   "unit": "每日美國新聞",
-   "date": "2026-11-29",
-   "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-   "en": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance. Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
-   "zh": "如果輝達 (Nvidia) 執行長黃仁勳決定您的 401(k) 退休帳戶餘額，那我們正處於危險的時代。為什麼一位擁有黃仁勳那樣先見之明的未來主義者會建立一家所有道路都通向他自己的公司？",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "lead to",
-     "導致"
-    ],
-    [
-     "prescient",
-     "先知先覺"
-    ]
-   ]
-  },
-  {
-   "id": "N20261129-c50888",
-   "unit": "每日美國新聞",
-   "date": "2026-11-29",
-   "title": "AI data center boom strains construction labor across the U.S.",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-   "en": "AI data center boom strains construction labor across the U.S. CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
-   "zh": "人工智慧資料中心蓬勃發展，導致全美建築勞動力緊張。CNBC 前往德州阿比林，瞭解 AI 資料中心建設熱潮對當地經濟的正面與負面影響。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "data center",
-     "資料中心"
-    ],
-    [
-     "construction",
-     "建造"
-    ],
-    [
-     "impacting",
-     "影響"
-    ]
-   ]
-  },
-  {
-   "id": "N20261129-0b49dd",
-   "unit": "每日美國新聞",
-   "date": "2026-11-29",
-   "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-   "en": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth. AI shopping agents from OpenAI, Meta, Google and Instinct promise to help users shop, but they're hitting roadblocks at Amazon and other retailers.",
-   "zh": "AI 購物助理正值發展高峰，但亞馬遜與越來越多的網站正威脅著它們的成長。來自 OpenAI、Meta、Google 和 Instinct 的 AI 購物助理承諾協助使用者購物，但它們在亞馬遜和其他零售商那裡遇到了阻礙。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "retailers",
-     "零售商"
-    ],
-    [
-     "roadblocks",
-     "障礙"
     ]
    ]
   }

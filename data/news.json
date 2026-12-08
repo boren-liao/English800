@@ -1,6 +1,230 @@
 {
- "updated": "2026-12-07T23:12:03+00:00",
+ "updated": "2026-12-08T23:06:08+00:00",
  "items": [
+  {
+   "id": "N20261209-546dd5",
+   "unit": "每日美國新聞",
+   "date": "2026-12-09",
+   "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+   "en": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China. An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
+   "zh": "美國指控一名高階主管協助 Megaspeed 將 Nvidia 晶片轉運至中國。自從揭露 Nvidia 執行長與疑似中國情報人員有染以來，這是首起刑事指控，一名高階主管被指控代表 Megaspeed 挪用 Nvidia 晶片。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "chief executive",
+     "執行長"
+    ],
+    [
+     "chips",
+     "晶片"
+    ],
+    [
+     "intelligence",
+     "情報"
+    ],
+    [
+     "revelations",
+     "啟示"
+    ]
+   ]
+  },
+  {
+   "id": "N20261209-07f0ea",
+   "unit": "每日美國新聞",
+   "date": "2026-12-09",
+   "title": "Lululemon says it will exit footwear category, reports declining sales",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+   "en": "Lululemon says it will exit footwear category, reports declining sales. Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+   "zh": "Lululemon 表示將退出鞋類市場，並報告銷售額下滑。露露樂蒙 (Lululemon) 在週二宣布將退出鞋類市場，並裁撤該業務部門的員工。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "declining",
+     "下降"
+    ],
+    [
+     "employees",
+     "員工"
+    ]
+   ]
+  },
+  {
+   "id": "N20261209-f0b101",
+   "unit": "每日美國新聞",
+   "date": "2026-12-09",
+   "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+   "en": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says. Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes.",
+   "zh": "分析師表示，美光正準備進行歷史性的股票回購行動，「但沒有人相信」。根據 Melius 分析師 Ben Reitzes 的說法，美光可能達到更高的估值，這可能導致其股價在未來兩年內上漲 80%。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "valuation",
+     "估值"
+    ],
+    [
+     "buyback",
+     "庫藏股"
+    ]
+   ]
+  },
+  {
+   "id": "N20261209-d95cf0",
+   "unit": "每日美國新聞",
+   "date": "2026-12-09",
+   "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
+   "en": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration. Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock’s decline may limit any selling, according to one analyst.",
+   "zh": "一批新的 SpaceX 股票即將上市。以下是關於下一次禁售期屆滿的相關資訊。據一位分析師表示，數億股 SpaceX 股票將於週二解禁並開放交易，但該股的下跌可能會限制賣壓。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "expiration",
+     "屆滿"
+    ]
+   ]
+  },
+  {
+   "id": "N20261209-a8364d",
+   "unit": "每日美國新聞",
+   "date": "2026-12-09",
+   "title": "Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
+   "en": "Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s. The rule clears a path for plan administrators to offer private credit, cryptocurrency and other alternative investments on menus for workplace retirement plans.",
+   "zh": "勞工部最終確定了允許在 401(k) 退休計畫中進行風險較高投資的規定。該規則為計畫管理員在工作場所退休計畫的選項中提供私人信貸、加密貨幣和其他另類投資鋪平了道路。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "retirement",
+     "退休"
+    ],
+    [
+     "administrators",
+     "僅限管理員"
+    ],
+    [
+     "cryptocurrency",
+     "加密貨幣"
+    ],
+    [
+     "alternative",
+     "另類"
+    ]
+   ]
+  },
+  {
+   "id": "N20261209-dedb05",
+   "unit": "每日美國新聞",
+   "date": "2026-12-09",
+   "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+   "en": "Anthropic restricts Claude AI models from being used to break cryptography. The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+   "zh": "Anthropic 禁止將 Claude AI 模型用於破解加密技術。AI 實驗室與 OpenAI 先前曾透露，他們的模型在保護網路安全的某些加密技術中發現了弱點。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "cryptography",
+     "加密"
+    ],
+    [
+     "weaknesses",
+     "弱點"
+    ],
+    [
+     "restricts",
+     "限制"
+    ],
+    [
+     "disclosed",
+     "披露型"
+    ]
+   ]
+  },
+  {
+   "id": "N20261209-5da136",
+   "unit": "每日美國新聞",
+   "date": "2026-12-09",
+   "title": "Amazon testing four-legged delivery robots in Austin",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+   "en": "Amazon testing four-legged delivery robots in Austin. Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
+   "zh": "亞馬遜在奧斯汀測試四足送貨機器人。亞馬遜表示，這些機器人旨在與外送司機一同作業，但也可以負責部分工作，例如在司機整理包裹時負責送遞商品。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "four-legged",
+     "四隻腳的"
+    ],
+    [
+     "alongside",
+     "並排"
+    ],
+    [
+     "organizes",
+     "组织"
+    ]
+   ]
+  },
+  {
+   "id": "N20261209-442f96",
+   "unit": "每日美國新聞",
+   "date": "2026-12-09",
+   "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
+   "en": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex. For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
+   "zh": "川普的平等就業機會委員會 (EEOC) 推翻了 1966 年的規定，該規定要求公司報告員工的種族和性別。六十年來，平等就業機會委員會一直使用雇主的人口統計資料來尋找就業歧視的跡象。現在，該委員會以 2 比 1 的票數決定終止資料收集。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "discrimination",
+     "歧視"
+    ],
+    [
+     "demographic",
+     "人口统计学"
+    ],
+    [
+     "commission",
+     "佣金"
+    ],
+    [
+     "collection",
+     "集合"
+    ]
+   ]
+  },
   {
    "id": "N20261208-4e951e",
    "unit": "每日美國新聞",
@@ -1425,226 +1649,6 @@
     [
      "discusses",
      "討論"
-    ]
-   ]
-  },
-  {
-   "id": "N20261201-393053",
-   "unit": "每日美國新聞",
-   "date": "2026-12-01",
-   "title": "A White House Ally Could Soon Assume Watchdog Role",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
-   "en": "A White House Ally Could Soon Assume Watchdog Role. If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.",
-   "zh": "白宮盟友很快就會承擔監督者的角色。如果得到確認，埃里克尤蘭將獲得 15 年任期，領導一個最近發現了白宮違規行為的監督機構。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "violations",
-     "違規行為"
-    ],
-    [
-     "confirmed",
-     "確認的"
-    ],
-    [
-     "oversight",
-     "監督"
-    ],
-    [
-     "uncovered",
-     "裸露"
-    ]
-   ]
-  },
-  {
-   "id": "N20261201-feee76",
-   "unit": "每日美國新聞",
-   "date": "2026-12-01",
-   "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-   "en": "Democrats slam House intelligence panel leadership's exclusion from Huang interview. Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
-   "zh": "民主黨人抨擊眾議院情報小組領導層不接受黃的採訪。輝達執行長黃仁勳和公司總法律顧問蒂姆·泰特將於本週在眾議院小組會議上接受轉錄採訪。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "intelligence",
-     "智力"
-    ],
-    [
-     "transcribed",
-     "轉錄的"
-    ],
-    [
-     "leadership",
-     "領導"
-    ],
-    [
-     "interviews",
-     "訪談"
-    ]
-   ]
-  },
-  {
-   "id": "N20261201-9a5203",
-   "unit": "每日美國新聞",
-   "date": "2026-12-01",
-   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-   "en": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?. “His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-   "zh": "我丈夫承擔他父親的住宿費用，而他姐姐則免費住在那裡。他們的父親過世後我們可以驅逐她嗎？“他 50 歲的姐姐仍然住在家裡，從未支付過房租、水電費或雜貨費。”",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "housing",
-     "住房"
-    ],
-    [
-     "rent-free",
-     "免租"
-    ],
-    [
-     "utilities",
-     "公用事業"
-    ],
-    [
-     "groceries",
-     "雜貨"
-    ]
-   ]
-  },
-  {
-   "id": "N20261201-bc2eb6",
-   "unit": "每日美國新聞",
-   "date": "2026-12-01",
-   "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-   "en": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq. December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
-   "zh": "12月股市會上漲嗎？道瓊指數、標普 500 指數和那斯達克指數的歷史表現如何。12 月通常是股市的好月份，但標普 500 指數在過去兩年 12 月一直在下跌——它已經連續三年沒有在這個月下跌了。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "typically",
-     "通常"
-    ]
-   ]
-  },
-  {
-   "id": "N20261201-2673ee",
-   "unit": "每日美國新聞",
-   "date": "2026-12-01",
-   "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-   "en": "College Board Says Hackers Used A.I. Tool to Access Student Accounts. The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
-   "zh": "大學理事會稱駭客使用人工智慧存取學生帳戶的工具。管理 SAT 和先修課程考試的非營利組織表示，此次洩漏涉及學生用來註冊考試和尋求經濟援助的系統。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "administers",
-     "管理"
-    ],
-    [
-     "nonprofit",
-     "非營利組織"
-    ],
-    [
-     "financial",
-     "金融的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261201-33792d",
-   "unit": "每日美國新聞",
-   "date": "2026-12-01",
-   "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
-   "en": "U.S. warns new Chinese rules pose 'heightened risks' for businesses. The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
-   "zh": "美國警告中國新規定為企業帶來「更大風險」。這項警告是在輝達執行長黃仁勳按計畫作證的前一天發出的，黃仁勳最近的動盪引發了人們對美國人工智慧晶片轉移到中國的擔憂。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "heightened",
-     "提高的"
-    ],
-    [
-     "businesses",
-     "企業"
-    ],
-    [
-     "scheduled",
-     "預定的"
-    ],
-    [
-     "testimony",
-     "見證"
-    ]
-   ]
-  },
-  {
-   "id": "N20261201-a8d737",
-   "unit": "每日美國新聞",
-   "date": "2026-12-01",
-   "title": "Netflix taps seasoned WBD execs for new film label",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
-   "en": "Netflix taps seasoned WBD execs for new film label. A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
-   "zh": "Netflix 聘請經驗豐富的 WBD 高層打造新電影品牌。華納兄弟探索頻道與 Skydance 合併後離開一個月，帕姆·阿布迪和邁克·德·盧卡已加盟 Netflix。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "merger",
-     "合併"
-    ],
-    [
-     "departing",
-     "出發"
-    ]
-   ]
-  },
-  {
-   "id": "N20261201-330054",
-   "unit": "每日美國新聞",
-   "date": "2026-12-01",
-   "title": "Holiday season spending expected to break records",
-   "level": "NPR Economy",
-   "source": "NPR Economy",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6057153/holiday-season-spending-expected-to-break-records",
-   "en": "Holiday season spending expected to break records. Thanksgiving weekend shopping data shows that the holiday season is on track to break spending records.",
-   "zh": "假日季支出預計將打破紀錄。感恩節週末購物數據顯示，假期季節可望打破消費記錄。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "holiday season",
-     "假期購物季"
     ]
    ]
   }

@@ -1,6 +1,198 @@
 {
- "updated": "2026-12-08T23:06:08+00:00",
+ "updated": "2026-12-10T10:21:38+00:00",
  "items": [
+  {
+   "id": "N20261210-6eb2d7",
+   "unit": "每日美國新聞",
+   "date": "2026-12-10",
+   "title": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "en": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?. “I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "debt",
+     "債務"
+    ]
+   ]
+  },
+  {
+   "id": "N20261210-986239",
+   "unit": "每日美國新聞",
+   "date": "2026-12-10",
+   "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+   "en": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference. Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "interest rates",
+     "利率"
+    ],
+    [
+     "wall street",
+     "華爾街"
+    ],
+    [
+     "rate hike",
+     "升息"
+    ],
+    [
+     "economists",
+     "經濟學家"
+    ]
+   ]
+  },
+  {
+   "id": "N20261210-076c73",
+   "unit": "每日美國新聞",
+   "date": "2026-12-10",
+   "title": "Tools to Measure the Economy Are Getting an Upgrade",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html",
+   "en": "Tools to Measure the Economy Are Getting an Upgrade. Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "upgrade",
+     "升級"
+    ]
+   ]
+  },
+  {
+   "id": "N20261210-321740",
+   "unit": "每日美國新聞",
+   "date": "2026-12-10",
+   "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+   "en": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China. Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "amid",
+     "在……之際"
+    ]
+   ]
+  },
+  {
+   "id": "N20261210-9becf4",
+   "unit": "每日美國新聞",
+   "date": "2026-12-10",
+   "title": "Labor Department to release cost-of-living report",
+   "level": "NPR Economy",
+   "source": "NPR Economy",
+   "link": "https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-to-release-cost-of-living-report",
+   "en": "Labor Department to release cost-of-living report. A cost-of-living report from the Labor Department Thursday is expected to show prices are still climbing faster than most would like, and the Federal Reserve is once again raising interest rates.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "cost of living",
+     "生活成本"
+    ],
+    [
+     "interest rates",
+     "利率"
+    ]
+   ]
+  },
+  {
+   "id": "N20261210-291992",
+   "unit": "每日美國新聞",
+   "date": "2026-12-10",
+   "title": "How the Fed's interest rate hike could affect consumer prices",
+   "level": "NPR Economy",
+   "source": "NPR Economy",
+   "link": "https://www.npr.org/2026/12/10/nx-s1-6070667/how-the-feds-interest-rate-hike-could-affect-consumer-prices",
+   "en": "How the Fed's interest rate hike could affect consumer prices. NPR's Steve Inskeep asks Claudia Sahm, chief economist at New Century Advisers, about consumer prices and the impact of the Federal Reserve's latest interest rate hike.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "consumer prices",
+     "消費者物價"
+    ],
+    [
+     "interest rate",
+     "利率"
+    ],
+    [
+     "rate hike",
+     "升息"
+    ],
+    [
+     "the fed",
+     "聯準會"
+    ],
+    [
+     "economist",
+     "經濟學家"
+    ]
+   ]
+  },
+  {
+   "id": "N20261210-b65b4c",
+   "unit": "每日美國新聞",
+   "date": "2026-12-10",
+   "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+   "en": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips. A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "chips",
+     "晶片"
+    ]
+   ]
+  },
+  {
+   "id": "N20261210-5faa94",
+   "unit": "每日美國新聞",
+   "date": "2026-12-10",
+   "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+   "en": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks. \"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Assistant Director Jason Bilnoski told CNBC.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "strike",
+     "罷工"
+    ]
+   ]
+  },
   {
    "id": "N20261209-546dd5",
    "unit": "每日美國新聞",
@@ -1438,217 +1630,6 @@
     [
      "in-flight",
      "飛行中"
-    ]
-   ]
-  },
-  {
-   "id": "N20261202-7e997d",
-   "unit": "每日美國新聞",
-   "date": "2026-12-02",
-   "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
-   "en": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96. One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
-   "zh": "伯克希爾哈撒韋公司億萬富翁投資者沃倫巴菲特去世，享年 96 歲。巴菲特先生是世界上最富有的人之一，因其金融頭腦和務實的投資理念而受到大街和華爾街的欽佩。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "investor",
-     "投資人"
-    ],
-    [
-     "philosophies",
-     "哲學"
-    ],
-    [
-     "investment",
-     "投資"
-    ],
-    [
-     "financial",
-     "金融的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261202-dcff5f",
-   "unit": "每日美國新聞",
-   "date": "2026-12-02",
-   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-   "en": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?. “Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
-   "zh": "我使用航空哩程為我和我的伴侶購買航班。他堅稱這是免費的錢。誰是對的？“由於我沒有在機票上花任何真錢，他說我應該與他按 50/50 分攤剩餘的旅行費用。”",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": []
-  },
-  {
-   "id": "N20261202-eb9454",
-   "unit": "每日美國新聞",
-   "date": "2026-12-02",
-   "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
-   "en": "Cerebras stock soars 17% on Nvidia AI inference partnership. Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
-   "zh": "由於與 Nvidia 人工智慧推理合作，Cerebras 股價飆升 17%。Cerebras 和 Nvidia 週二宣佈建立合作夥伴關係，透過 Nvidia 的 Dynamo 軟體系統整合兩家公司的硬體。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "partnership",
-     "合作關係"
-    ],
-    [
-     "soar",
-     "飆漲"
-    ],
-    [
-     "inference",
-     "推理"
-    ]
-   ]
-  },
-  {
-   "id": "N20261202-5defab",
-   "unit": "每日美國新聞",
-   "date": "2026-12-02",
-   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "en": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily. “She had unmonitored access to their entire estate but denied taking anything.”",
-   "zh": "「這是 8 年的折磨」：我姐姐掏空了我父母 180 萬美元的遺產。她就這麼輕鬆地做到了。“她可以在不受監控的情況下進入他們的整個莊園，但否認拿走了任何東西。”",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "estate",
-     "遺產；房地產"
-    ],
-    [
-     "unmonitored",
-     "不受監控的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261202-f4207e",
-   "unit": "每日美國新聞",
-   "date": "2026-12-02",
-   "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
-   "en": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans. Ukrainian-American groups are urging the FCC to deny a SpaceX plan to acquire valuable spectrum licenses for Starlink Mobile in the U.S.",
-   "zh": "馬斯克推動收購星鏈遷移頻譜的努力遭到了烏克蘭裔美國人的反對。烏克蘭裔美國團體敦促 FCC 否決 SpaceX 為美國 Starlink Mobile 獲取寶貴頻譜許可證的計劃。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "acquire",
-     "收購"
-    ],
-    [
-     "opposition",
-     "反對"
-    ]
-   ]
-  },
-  {
-   "id": "N20261202-8a2957",
-   "unit": "每日美國新聞",
-   "date": "2026-12-02",
-   "title": "Lengthy Outages Hit Insurers Allstate and Prudential",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/01/business/outages-allstate-prudential.html",
-   "en": "Lengthy Outages Hit Insurers Allstate and Prudential. The companies have not commented on the causes of disruptions affecting online access to pension accounts, life insurance policies and other critical financial systems.",
-   "zh": "長時間停電對保險公司 Allstate 和 Prudential 造成了打擊。兩家公司尚未對影響線上存取退休金帳戶、人壽保險保單和其他關鍵金融系統的中斷原因發表評論。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "pension",
-     "退休金"
-    ],
-    [
-     "outage",
-     "服務中斷"
-    ],
-    [
-     "disruptions",
-     "幹擾"
-    ],
-    [
-     "commented",
-     "評論了"
-    ]
-   ]
-  },
-  {
-   "id": "N20261202-62df8f",
-   "unit": "每日美國新聞",
-   "date": "2026-12-02",
-   "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-   "en": "Black Friday and Cyber Monday spending stays strong despite inflation. Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
-   "zh": "儘管存在通貨膨脹，黑色星期五和網路星期一的支出仍然強勁。儘管對經濟存在擔憂，消費者在今年黑色星期五至網路星期一的促銷期間仍繼續保持高水準消費。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "inflation",
-     "通貨膨脹"
-    ],
-    [
-     "promotional",
-     "促銷"
-    ],
-    [
-     "consumers",
-     "消費者"
-    ]
-   ]
-  },
-  {
-   "id": "N20261202-51b74a",
-   "unit": "每日美國新聞",
-   "date": "2026-12-02",
-   "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
-   "level": "NPR Business",
-   "source": "NPR Business",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
-   "en": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary. New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy.",
-   "zh": "為什麼史考特·貝森特被視為「變革型」財政部長。《紐約客》特約撰稿人賈森·曾格勒 (Jason Zengerle) 討論了他對貝森特 (Bessent) 的描述，貝森特在成為 MAGA 之前為億萬富翁喬治·索羅斯 (George Soros) 工作而發了財。他現在的任務是引導美國經濟。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "transformational",
-     "變革性的"
-    ],
-    [
-     "billionaire",
-     "億萬富翁"
-    ],
-    [
-     "discusses",
-     "討論"
     ]
    ]
   }

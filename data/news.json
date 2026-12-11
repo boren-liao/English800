@@ -1,6 +1,238 @@
 {
- "updated": "2026-12-10T10:21:38+00:00",
+ "updated": "2026-12-11T11:35:18+00:00",
  "items": [
+  {
+   "id": "N20261211-e311d3",
+   "unit": "每日美國新聞",
+   "date": "2026-12-11",
+   "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+   "en": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans. Principal Financial has disclosed a security incident that is disrupting access for a 401(k) holders at a growing list of companies.",
+   "zh": "隨著華爾街意識到網路事件導致數千名員工無法參與 401(k) 計劃，信安金融 (Principal Financial) 股價暴跌。信安金融揭露了一起安全事件，該事件正在中斷越來越多公司的 401(k) 持有人的訪問。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "tumble",
+     "下跌"
+    ],
+    [
+     "disrupting",
+     "擾亂"
+    ],
+    [
+     "employees",
+     "僱員"
+    ],
+    [
+     "disclosed",
+     "披露的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261211-0acfe4",
+   "unit": "每日美國新聞",
+   "date": "2026-12-11",
+   "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories",
+   "en": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow. Fundstrat’s Tom Lee says investors are wary of buying stocks due to worries about AI financing, a hawkish Federal Reserve, cyberattacks and parallels with 2018.",
+   "zh": "股票市場因「買家罷工」而下滑，歷史表明，95% 的勝率可能隨之而來。Fundstrat 的 Tom Lee 表示，由於擔心人工智慧融資、鷹派聯準會、網路攻擊以及與 2018 年的相似情況，投資者對購買股票持謹慎態度。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "investors",
+     "投資人"
+    ],
+    [
+     "strike",
+     "罷工"
+    ],
+    [
+     "cyberattacks",
+     "網路攻擊"
+    ],
+    [
+     "financing",
+     "融資"
+    ]
+   ]
+  },
+  {
+   "id": "N20261211-4d9bfa",
+   "unit": "每日美國新聞",
+   "date": "2026-12-11",
+   "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+   "en": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds. Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
+   "zh": "美國研究人員發現，邊境網路安全漏洞揭露了山姆·奧爾特曼、比爾·蓋茲和英國王室成員的護照資料。網路缺陷似乎使駭客能夠獲取數十名知名人士的護照掃描、生物識別數據和旅行記錄。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "cybersecurity",
+     "資安"
+    ],
+    [
+     "shortcomings",
+     "缺點"
+    ],
+    [
+     "high-profile",
+     "高調"
+    ],
+    [
+     "researcher",
+     "研究員"
+    ]
+   ]
+  },
+  {
+   "id": "N20261211-885537",
+   "unit": "每日美國新聞",
+   "date": "2026-12-11",
+   "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+   "en": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste. There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
+   "zh": "印度和英國在蘇格蘭威士忌問題上陷入僵局。這是一個味道。印度是世界上最大的威士忌市場之一，儘管與英國達成了廣泛的貿易協議，但印度在烈酒關稅方面仍存在頑固的爭議。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "trade deal",
+     "貿易協定"
+    ],
+    [
+     "tariffs",
+     "關稅"
+    ]
+   ]
+  },
+  {
+   "id": "N20261211-45f744",
+   "unit": "每日美國新聞",
+   "date": "2026-12-11",
+   "title": "Since 2009, Even Buffett Didn’t Beat the Stock Market",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/11/business/buffett-stock-market-dividends-index-funds.html",
+   "en": "Since 2009, Even Buffett Didn’t Beat the Stock Market. When you include dividends, Berkshire Hathaway’s returns lagged those of S&P 500 index funds. No wonder the great investor recommended them.",
+   "zh": "自2009年以來，即使是巴菲特也未能戰勝股市。如果算上股息，波克夏海瑟威的報酬率落後標普 500 指數基金。難怪偉大的投資者推薦他們。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "investor",
+     "投資人"
+    ],
+    [
+     "dividend",
+     "股利"
+    ],
+    [
+     "recommended",
+     "受到推崇的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261211-03f81f",
+   "unit": "每日美國新聞",
+   "date": "2026-12-11",
+   "title": "Can the lessons of 1929 help us avert another economic crisis?",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
+   "en": "Can the lessons of 1929 help us avert another economic crisis?. The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025.",
+   "zh": "1929 年的經驗教訓能否幫助我們避免再次發生經濟危機？《紐約時報》金融專欄作家安德魯·羅斯·索金 (Andrew Ross Sorkin) 將 1929 年的股市崩盤與當今的經濟不確定性進行了比較。最初於 2025 年 12 月 10 日播出。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "uncertainty",
+     "不確定性"
+    ],
+    [
+     "financial",
+     "金融的"
+    ],
+    [
+     "columnist",
+     "專欄作家"
+    ],
+    [
+     "parallels",
+     "相似之處"
+    ]
+   ]
+  },
+  {
+   "id": "N20261211-b9765c",
+   "unit": "每日美國新聞",
+   "date": "2026-12-11",
+   "title": "Federal THC ban is a buzzkill for customers and businesses",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+   "en": "Federal THC ban is a buzzkill for customers and businesses. A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles.",
+   "zh": "聯邦 THC 禁令對客戶和企業來說是一個打擊。一項針對含有大麻衍生 THC 的產品的新聯邦禁令正在生效，填補了一個漏洞，該漏洞創造了一個蓬勃發展的、多代人的大麻飲料和食品市場。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "generational",
+     "世代的"
+    ],
+    [
+     "hemp-derived",
+     "大麻衍生的"
+    ],
+    [
+     "businesses",
+     "企業"
+    ],
+    [
+     "containing",
+     "含有"
+    ]
+   ]
+  },
+  {
+   "id": "N20261211-cbdfdb",
+   "unit": "每日美國新聞",
+   "date": "2026-12-11",
+   "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+   "en": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks. The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
+   "zh": "日產汽車將投資 14 億美元在美國工廠生產新型混合動力 SUV 和卡車。該計畫向田納西州的兩家工廠撥款 7 億美元，並向日產位於密西西比州坎頓的組裝廠撥款 7 億美元。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "allocates",
+     "分配"
+    ]
+   ]
+  },
   {
    "id": "N20261210-6eb2d7",
    "unit": "每日美國新聞",
@@ -10,7 +242,7 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
    "en": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?. “I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-   "zh": "",
+   "zh": "「我全職工作」：我今年 69 歲，每月收入 4,000 美元，負債 146,000 美元。我該如何恢復？“我的房屋淨值為 164,000 美元，並擁有一塊價值 60,000 美元的土地。”",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
@@ -30,7 +262,7 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
    "en": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference. Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
-   "zh": "",
+   "zh": "再加息一次，兩次還是三次？在凱文沃什 (Kevin Warsh) 的聯準會新聞發布會後，華爾街經濟學家出現了分歧。週四，在聯準會升息並指出明年還會升息兩次後，華爾街主要經濟學家對於如何應對聯準會主席凱文沃什的新聞發布會存在分歧。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
@@ -62,7 +294,7 @@
    "source": "NYT Business",
    "link": "https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html",
    "en": "Tools to Measure the Economy Are Getting an Upgrade. Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.",
-   "zh": "",
+   "zh": "衡量經濟的工具正在升級。大多數經濟數據仍然是使用幾十年前開發的方法產生的，但新方法可以使統計數據更加可靠。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
@@ -82,7 +314,7 @@
    "source": "NYT Business",
    "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
    "en": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China. Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
-   "zh": "",
+   "zh": "Nvidia Saga 是歐洲與美國和中國關係的「遊戲規則改變者」。歐洲長期以來一直處於爭奪科技霸主地位的超級大國之中。現在，在美國鬆懈的證據加劇了人們的懷疑之際，它正在平衡自己的利益。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
@@ -102,7 +334,7 @@
    "source": "NPR Economy",
    "link": "https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-to-release-cost-of-living-report",
    "en": "Labor Department to release cost-of-living report. A cost-of-living report from the Labor Department Thursday is expected to show prices are still climbing faster than most would like, and the Federal Reserve is once again raising interest rates.",
-   "zh": "",
+   "zh": "勞工部將發布生活成本報告。勞工部週四發布的生活成本報告預計將顯示物價上漲速度仍快於大多數人的預期，聯準會將再次升息。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
@@ -126,7 +358,7 @@
    "source": "NPR Economy",
    "link": "https://www.npr.org/2026/12/10/nx-s1-6070667/how-the-feds-interest-rate-hike-could-affect-consumer-prices",
    "en": "How the Fed's interest rate hike could affect consumer prices. NPR's Steve Inskeep asks Claudia Sahm, chief economist at New Century Advisers, about consumer prices and the impact of the Federal Reserve's latest interest rate hike.",
-   "zh": "",
+   "zh": "聯準會升息如何影響消費者價格。NPR 的 Steve Inskeep 向新世紀顧問公司 (New Century Advisers) 首席經濟學家 Claudia Sahm 詢問消費者價格和聯準會最近升息的影響。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
@@ -162,7 +394,7 @@
    "source": "CNBC Tech",
    "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
    "en": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips. A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
-   "zh": "",
+   "zh": "前超微銷售總監提起訴訟，聲稱他因舉報涉及輝達晶片的中國交易而被解僱。一名前銷售總監起訴了 Supermicro 和執行長梁朝偉，聲稱他在舉報可能涉及 Nvidia 晶片的出口違規行為後被解僱。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
@@ -182,7 +414,7 @@
    "source": "CNBC Tech",
    "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
    "en": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks. \"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Assistant Director Jason Bilnoski told CNBC.",
-   "zh": "",
+   "zh": "「機器速度」防禦：聯邦調查局警告稱，隨著人工智慧加速攻擊，駭客可以在三小時內發動攻擊。FBI 網路部門助理主任 Jason Bilnoski 告訴 CNBC：“能夠以機器速度進行防禦極其重要。”",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
@@ -1422,214 +1654,6 @@
     [
      "livelihoods",
      "生計"
-    ]
-   ]
-  },
-  {
-   "id": "N20261203-be394c",
-   "unit": "每日美國新聞",
-   "date": "2026-12-03",
-   "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-   "en": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’. Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
-   "zh": "盧特尼克表示，他同意 12 月 17 日舉行參議院公開聽證會：「我沒有什麼好隱瞞的」。商務部長霍華德·盧特尼克 (Howard Lutnick) 定於 12 月 17 日出席參議院銀行委員會會議，討論 Nvidia 晶片出口和可能轉移到中國的問題。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "exports",
-     "出口"
-    ],
-    [
-     "scheduled",
-     "預定的"
-    ],
-    [
-     "committee",
-     "委員會"
-    ],
-    [
-     "potential",
-     "潛在的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261203-19839a",
-   "unit": "每日美國新聞",
-   "date": "2026-12-03",
-   "title": "Lutnick Plans to Testify on Nvidia as Trump Expresses His Support",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
-   "en": "Lutnick Plans to Testify on Nvidia as Trump Expresses His Support. Commerce Secretary Howard Lutnick is set to testify before a Senate committee under oath but behind closed doors on Dec. 17, reversing an earlier refusal.",
-   "zh": "在川普表達支援的同時，盧特尼克計劃就 Nvidia 一事作證。商務部長霍華德·盧特尼克將於 12 月 17 日在參議院委員會宣誓作證，但閉門作證，推翻了先前的拒絕。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "committee",
-     "委員會"
-    ],
-    [
-     "reversing",
-     "倒車"
-    ]
-   ]
-  },
-  {
-   "id": "N20261203-99bdb8",
-   "unit": "每日美國新聞",
-   "date": "2026-12-03",
-   "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-   "en": "Salesforce stock sinks 10% on weak earnings and revenue forecast. Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
-   "zh": "由於獲利和營收預測疲軟，Salesforce 股價下跌 10%。Salesforce 的營收和利潤均表現出色，但對本季的預測令人失望。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "earnings",
-     "獲利；財報"
-    ],
-    [
-     "forecast",
-     "預測"
-    ],
-    [
-     "revenue",
-     "營收"
-    ]
-   ]
-  },
-  {
-   "id": "N20261203-96e9f2",
-   "unit": "每日美國新聞",
-   "date": "2026-12-03",
-   "title": "Millions of Trump Accounts for Children Are Unclaimed, but Are Already Collecting Money",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html",
-   "en": "Millions of Trump Accounts for Children Are Unclaimed, but Are Already Collecting Money. Also known as 530A accounts, the savings vehicles for children have accumulated a total of $9 billion, according to the Trump administration.",
-   "zh": "數以百萬計的川普兒童帳戶無人認領，但已經在籌集資金。據川普政府稱，兒童儲蓄工具也稱為 530A 帳戶，已累計累積 90 億美元。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "administration",
-     "政府（行政團隊）"
-    ],
-    [
-     "accumulated",
-     "累積"
-    ]
-   ]
-  },
-  {
-   "id": "N20261203-3d720b",
-   "unit": "每日美國新聞",
-   "date": "2026-12-03",
-   "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-   "en": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died. Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
-   "zh": "為什麼華倫．巴菲特 (Warren Buffett) 認為自己過世後，波克夏·海瑟威 (Berkshire Hathaway) 的股價會上漲。巴菲特曾表示，他認為該股在他去世後將會上漲，因為投資者將開始猜測該集團將分拆。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "investors",
-     "投資人"
-    ],
-    [
-     "conglomerate",
-     "聯合企業"
-    ],
-    [
-     "speculating",
-     "推測"
-    ]
-   ]
-  },
-  {
-   "id": "N20261203-dfbf67",
-   "unit": "每日美國新聞",
-   "date": "2026-12-03",
-   "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
-   "en": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’. Buffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.",
-   "zh": "華倫·巴菲特希望最富有的美國人繳更多稅。 “他改變了談話內容，但他沒有改變稅法。”巴菲特的名字仍然出現在一項對百萬富翁增稅的提案上。这还没有发生。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "conversation",
-     "對話"
-    ],
-    [
-     "millionaires",
-     "百萬富翁"
-    ]
-   ]
-  },
-  {
-   "id": "N20261203-11105f",
-   "unit": "每日美國新聞",
-   "date": "2026-12-03",
-   "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-   "en": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules. HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
-   "zh": "川普政府提出了超加工食品的第一個定義和新的學校午餐規則。美國衛生與公眾服務部和美國農業部提出了第一個關於超加工食品的統一聯邦研究定義。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "administration",
-     "政府（行政團隊）"
-    ],
-    [
-     "ultraprocessed",
-     "超加工的"
-    ],
-    [
-     "definition",
-     "定義"
-    ]
-   ]
-  },
-  {
-   "id": "N20261203-76c471",
-   "unit": "每日美國新聞",
-   "date": "2026-12-03",
-   "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
-   "en": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet. Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.",
-   "zh": "Allegiant Air 將安裝 Amazon Leo Wi-Fi，這是最後一家添加機上網路的美國主要航空公司。Allegiant Air 正在增加 Amazon Leo 機上 Wi-Fi，這是最後一家選擇網路供應商的美國主要航空公司。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "in-flight",
-     "飛行中"
     ]
    ]
   }

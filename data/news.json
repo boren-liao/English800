@@ -1,6 +1,209 @@
 {
- "updated": "2026-12-11T11:35:18+00:00",
+ "updated": "2026-12-12T11:50:36+00:00",
  "items": [
+  {
+   "id": "N20261212-97234a",
+   "unit": "每日美國新聞",
+   "date": "2026-12-12",
+   "title": "TIAA Added Random People to a Woman’s Retirement Account. Why?",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html",
+   "en": "TIAA Added Random People to a Woman’s Retirement Account. Why?. TIAA asked a retired professor to name a trusted contact, in case it had concerns about her well-being. Then it added two people she’d never met.",
+   "zh": "TIAA 將隨機人員新增至一名女性的退休帳戶。為什麼？ 。TIAA 要求一位退休教授指定一位值得信賴的聯絡人，以防擔心她的健康。然後又增加了兩個她從未見過的人。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "retirement",
+     "退休"
+    ],
+    [
+     "well-being",
+     "福利"
+    ],
+    [
+     "professor",
+     "教授"
+    ]
+   ]
+  },
+  {
+   "id": "N20261212-060171",
+   "unit": "每日美國新聞",
+   "date": "2026-12-12",
+   "title": "The Electrical Grid That Couldn’t Stay Current",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+   "en": "The Electrical Grid That Couldn’t Stay Current. Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new power sources. The result? Surging prices.",
+   "zh": "無法保持最新​​狀態的電網。該國最大的電力網路 PJM Interconnection 曾經處於領先地位，但現在卻因資料中心的需求和無法添加新電源而承受壓力。結果呢？價格飆升。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "data centers",
+     "資料中心"
+    ],
+    [
+     "surge",
+     "飆升"
+    ]
+   ]
+  },
+  {
+   "id": "N20261212-2dd256",
+   "unit": "每日美國新聞",
+   "date": "2026-12-12",
+   "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+   "en": "Europe is betting on homegrown energy startups to power its AI ambitions. European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+   "zh": "歐洲正押注本土能源新創公司來推動其人工智慧野心。隨著人工智慧電力需求和清潔技術供應風險的增加，歐洲新創公司正在為電池、儲存和合成燃料籌集資金。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "startup",
+     "新創公司"
+    ],
+    [
+     "clean-tech",
+     "清潔技術"
+    ],
+    [
+     "homegrown",
+     "本土的"
+    ],
+    [
+     "ambitions",
+     "野心"
+    ]
+   ]
+  },
+  {
+   "id": "N20261212-6b0ca3",
+   "unit": "每日美國新聞",
+   "date": "2026-12-12",
+   "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+   "en": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you. “He was with a man in a black suit, asking her to sign a document.”",
+   "zh": "我哥哥當著我的面從醫院裡垂死的母親那裡偷了 55 萬美元。不要讓這種事發生在你身上。“他和一個穿黑西裝的男人在一起，要求她簽署一份文件。”",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20261212-720e30",
+   "unit": "每日美國新聞",
+   "date": "2026-12-12",
+   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "en": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?. “I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+   "zh": "「我全職工作」：我每月收入 4,000 美元，負債 146,000 美元。 69岁了，怎样才能把自己从这个坑里挖出来呢？“我的房屋淨值為 164,000 美元，並擁有一塊價值 60,000 美元的土地。”",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "debt",
+     "債務"
+    ]
+   ]
+  },
+  {
+   "id": "N20261212-d2094e",
+   "unit": "每日美國新聞",
+   "date": "2026-12-12",
+   "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+   "en": "For nine days, millions of Americans have been locked out of their retirement accounts. Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
+   "zh": "九天來，數百萬美國人的退休帳戶被鎖定。美國信安金融集團尚未透露這次故障背後的細節，這引發了一些批評。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "retirement",
+     "退休"
+    ],
+    [
+     "outage",
+     "服務中斷"
+    ],
+    [
+     "criticism",
+     "批評"
+    ]
+   ]
+  },
+  {
+   "id": "N20261212-22168f",
+   "unit": "每日美國新聞",
+   "date": "2026-12-12",
+   "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+   "en": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens. Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+   "zh": "隨著輝達危機的加深，川普在黃仁勳回歸中所扮演的角色受到越來越多的關注。輝達推遲提交的季度報告重新引發了對唐納德·川普總統在黃仁勳重新擔任執行長中所扮演角色的審查。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "increased",
+     "增加"
+    ],
+    [
+     "quarterly",
+     "季刊"
+    ]
+   ]
+  },
+  {
+   "id": "N20261212-cd161a",
+   "unit": "每日美國新聞",
+   "date": "2026-12-12",
+   "title": "How insurance quietly reshapes our homes",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6069535/how-insurance-quietly-reshapes-our-homes",
+   "en": "How insurance quietly reshapes our homes. As insurance companies face bigger and bigger financial disaster risks, they're trying to reduce risk by pushing for innovation. It's how insurance becomes a force for a more affordable world.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "reshape",
+     "重塑"
+    ],
+    [
+     "innovation",
+     "創新"
+    ],
+    [
+     "affordable",
+     "負擔得起的"
+    ],
+    [
+     "insurance",
+     "保險"
+    ]
+   ]
+  },
   {
    "id": "N20261211-e311d3",
    "unit": "每日美國新聞",
@@ -1442,218 +1645,6 @@
     [
      "government shutdown",
      "政府停擺"
-    ]
-   ]
-  },
-  {
-   "id": "N20261204-f43eb4",
-   "unit": "每日美國新聞",
-   "date": "2026-12-04",
-   "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-   "en": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'. Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
-   "zh": "人工智慧正在助長網路攻擊的爆發。密碼學的發現是一場「大地震」。由於 Anthropic 的研究增加了後量子遷移的緊迫性，網路安全團隊面臨越來越多的人工智慧輔助攻擊",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "cybersecurity",
-     "資安"
-    ],
-    [
-     "cryptography",
-     "密碼學"
-    ],
-    [
-     "post-quantum",
-     "後量子"
-    ],
-    [
-     "cyberattack",
-     "網路攻擊"
-    ]
-   ]
-  },
-  {
-   "id": "N20261204-b0c0c3",
-   "unit": "每日美國新聞",
-   "date": "2026-12-04",
-   "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
-   "en": "Tesla’s annual meeting covers everything under the sun — except what investors care about most. Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.",
-   "zh": "特斯拉的年會涵蓋了陽光下的一切——除了投資者最關心的事情。馬斯克 (Elon Musk) 討論了機器人手、「魔貓」和 Cyber​​cab，但該公司並未透露有關 SpaceX 合併前景的太多新細節。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "investors",
-     "投資人"
-    ],
-    [
-     "merger",
-     "合併"
-    ],
-    [
-     "discusses",
-     "討論"
-    ],
-    [
-     "prospects",
-     "前景"
-    ]
-   ]
-  },
-  {
-   "id": "N20261204-9cefc5",
-   "unit": "每日美國新聞",
-   "date": "2026-12-04",
-   "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
-   "en": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington. A man who once lectured lawmakers about export controls was reduced to begging for just a few more words.",
-   "zh": "我坐在黃仁勳後面。今天，他是華盛頓最孤獨的人。一個曾經向立法者講授出口管制問題的人現在只能乞求他再多說幾句話。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "export controls",
-     "出口管制"
-    ],
-    [
-     "lawmaker",
-     "議員"
-    ],
-    [
-     "loneliest",
-     "最孤獨的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261204-3010f8",
-   "unit": "每日美國新聞",
-   "date": "2026-12-04",
-   "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
-   "en": "YouTube to pay $415 million to air the Oscars in a multiyear deal. YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the awards show media rights.",
-   "zh": "YouTube 將支付 4.15 億美元，透過多年協議轉播奧斯卡頒獎典禮。YouTube 將向美國電影藝術與科學學院支付的年平均費用低於迪士尼目前為頒獎典禮媒體版權支付的費用。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "multiyear",
-     "多年"
-    ]
-   ]
-  },
-  {
-   "id": "N20261204-80bf89",
-   "unit": "每日美國新聞",
-   "date": "2026-12-04",
-   "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
-   "en": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO. For about three hours, the questioning of the Nvidia chief executive was fierce. “You don’t have credibility here,” one senator told him.",
-   "zh": "輝達執行長黃仁勳在有爭議的參議院聽證會上得出的結論。在大約三個小時的時間裡，輝達執行長的質詢非常激烈。 「你在這裡沒有信譽，」一位參議員告訴他。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "chief executive",
-     "執行長"
-    ],
-    [
-     "questioning",
-     "質疑"
-    ],
-    [
-     "credibility",
-     "可信度"
-    ]
-   ]
-  },
-  {
-   "id": "N20261204-0f90c0",
-   "unit": "每日美國新聞",
-   "date": "2026-12-04",
-   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-   "en": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?. “The paucity of her personal details makes it impossible to stand in judgment.”",
-   "zh": "「我很震驚」：為什麼人們對這位名下只有 500 美元的 66 歲護士如此刻薄？“她的個人資訊很少，因此無法做出判斷。”",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "impossible",
-     "不可能的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261204-d555e1",
-   "unit": "每日美國新聞",
-   "date": "2026-12-04",
-   "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-   "en": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan. Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
-   "zh": "機器人新創公司 Foundation 執行長因 460 萬美元貸款糾紛而解雇了聯合創始人 Mike LeBlanc。消息人士告訴 CNBC，在 LeBlanc 敦促基金會執行長 Sankaet Pathak 償還該新創公司向 Pathak 提供的 460 萬美元貸款後，該基金會執行長 Sankaet Pathak 解雇了聯合創始人 Mike LeBlanc。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "co-founder",
-     "共同創辦人"
-    ],
-    [
-     "startup",
-     "新創公司"
-    ],
-    [
-     "loan",
-     "貸款"
-    ]
-   ]
-  },
-  {
-   "id": "N20261204-b9a9f4",
-   "unit": "每日美國新聞",
-   "date": "2026-12-04",
-   "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
-   "en": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training. The orders are a windfall for sellers, but some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
-   "zh": "不尋常的訂單幫助二手書商維持生計，引發了人工智慧的問題模型訓練。這些訂單對賣家來說是一筆意外之財，但有些人懷疑他們的書被用來訓練人工智慧模型，他們認為這對他們的生計構成了威脅。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "artificial intelligence",
-     "人工智慧"
-    ],
-    [
-     "livelihoods",
-     "生計"
     ]
    ]
   }

@@ -1,6 +1,202 @@
 {
- "updated": "2026-12-12T11:50:36+00:00",
+ "updated": "2026-12-13T09:39:11+00:00",
  "items": [
+  {
+   "id": "N20261213-6e1bd2",
+   "unit": "每日美國新聞",
+   "date": "2026-12-13",
+   "title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
+   "en": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap. U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
+   "zh": "愛爾蘭的經濟快速成長凸顯出經濟適用住宅的缺口。美國企業帶動了經濟和移民的蓬勃發展，導致愛爾蘭領導人忙於填補住房、道路和其他基礎建設方面的缺口。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "infrastructure",
+     "基礎設施"
+    ],
+    [
+     "housing",
+     "住房"
+    ],
+    [
+     "immigration",
+     "移民官"
+    ]
+   ]
+  },
+  {
+   "id": "N20261213-c56e6a",
+   "unit": "每日美國新聞",
+   "date": "2026-12-13",
+   "title": "The Lavish Company Holiday Party Is Back. $20,000 Tuna Anyone?",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
+   "en": "The Lavish Company Holiday Party Is Back. $20,000 Tuna Anyone?. Larger and more expensive parties fit into a wider spending trend.",
+   "zh": "奢華的公司假日派對又回來了。有人要吃 2 萬美元的鮪魚嗎？規模更大、花費更高的派對符合更廣泛的消費趨勢。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "expensive",
+     "貴"
+    ]
+   ]
+  },
+  {
+   "id": "N20261213-5ed88d",
+   "unit": "每日美國新聞",
+   "date": "2026-12-13",
+   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "en": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?. “This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+   "zh": "我今年 55 歲，繼承了一筆 85 萬美元的 IRA，我的房子還有 30 萬美元的貸款，利率為 5.5%。我應該還清房貸嗎？「我知道這是一個幸福的煩惱，但我不想錯過這個機會。」",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "pay off",
+     "還清；有回報"
+    ],
+    [
+     "mortgage",
+     "房貸"
+    ],
+    [
+     "inherit",
+     "繼承"
+    ]
+   ]
+  },
+  {
+   "id": "N20261213-7264a0",
+   "unit": "每日美國新聞",
+   "date": "2026-12-13",
+   "title": "How poetry can help you when you have a beauty emergency",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+   "en": "How poetry can help you when you have a beauty emergency. NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
+   "zh": "當您遇到美容方面的緊急情況時，詩歌能如何幫助您。美國國家公共廣播電台 (NPR) 的 Felix Contreras 與 WBUR 節目《You Could Make This Beautiful》的共同主持人 Maggie Smith 對談，該節目是一檔透過詩歌讓生活更美好的播客。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "emergency",
+     "緊急"
+    ],
+    [
+     "beautiful",
+     "漂亮"
+    ]
+   ]
+  },
+  {
+   "id": "N20261213-310ed5",
+   "unit": "每日美國新聞",
+   "date": "2026-12-13",
+   "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+   "en": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?. “I finally decided on two separate brokerage accounts.”",
+   "zh": "我打算在孫子女滿 25 歲時給他們一筆錢，剩下的錢則在我過世後再給他們。這是一個好計畫嗎？「我最終決定開設兩個獨立的經紀帳戶。」",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "grandkids",
+     "孫子女"
+    ],
+    [
+     "brokerage",
+     "經紀"
+    ]
+   ]
+  },
+  {
+   "id": "N20261213-67d285",
+   "unit": "每日美國新聞",
+   "date": "2026-12-13",
+   "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+   "en": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go. Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+   "zh": "亞馬遜的 Fauna 希望打造「適合每個人的機器人」。其人形機器人仍有待改進。Fauna Robotics 執行長羅伯·柯克倫 (Rob Cochran) 表示，該公司的「北極星」目標是讓每個家庭都擁有一台機器人。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "humanoids",
+     "人形機器人"
+    ]
+   ]
+  },
+  {
+   "id": "N20261213-9d3677",
+   "unit": "每日美國新聞",
+   "date": "2026-12-13",
+   "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+   "en": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres. As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
+   "zh": "「沙丘日」電影票要價 300 美元？在《復仇者聯盟》和《沙丘》首映前，電影轉售票券的數量激增。隨著《復仇者聯盟：末日之戰》和《沙丘：第三部》上映在即，越來越多影迷開始轉向轉售網站尋找座位。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "turn to",
+     "轉向（求助）"
+    ],
+    [
+     "surge",
+     "飆升"
+    ],
+    [
+     "anticipation",
+     "預期"
+    ],
+    [
+     "moviegoers",
+     "電影觀眾"
+    ]
+   ]
+  },
+  {
+   "id": "N20261213-cad222",
+   "unit": "每日美國新聞",
+   "date": "2026-12-13",
+   "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+   "en": "Why the largest used car auction in the U.S. isn't worried about Carvana. Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+   "zh": "為什麼美國最大的中古車拍賣公司不擔心 Carvana？2026 年，將有近 1,200 萬輛中古車透過拍賣會進行交易。業界龍頭 Manheim 正在投資以抵禦競爭對手。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "investing",
+     "投資"
+    ]
+   ]
+  },
   {
    "id": "N20261212-97234a",
    "unit": "每日美國新聞",
@@ -181,7 +377,7 @@
    "source": "NPR Business",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6069535/how-insurance-quietly-reshapes-our-homes",
    "en": "How insurance quietly reshapes our homes. As insurance companies face bigger and bigger financial disaster risks, they're trying to reduce risk by pushing for innovation. It's how insurance becomes a force for a more affordable world.",
-   "zh": "",
+   "zh": "保險如何悄然改變我們的家。隨著保險公司面臨越來越大的金融災難風險，他們正試圖透過推動創新來降低風險。這就是保險如何成為推動更經濟實惠的世界的力量。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
@@ -1449,202 +1645,6 @@
     [
      "confidence",
      "信心"
-    ]
-   ]
-  },
-  {
-   "id": "N20261205-6951c7",
-   "unit": "每日美國新聞",
-   "date": "2026-12-05",
-   "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-   "en": "Jensen Huang testimony shows national security commitment, Nvidia says. Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
-   "zh": "輝達表示，黃仁勳的證詞體現了國家安全承諾。輝達表示，黃仁勳在參議院的證詞強調了該公司對國家安全和美國技術領先地位的承諾。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "national security",
-     "國家安全"
-    ],
-    [
-     "underscored",
-     "底線"
-    ],
-    [
-     "commitment",
-     "承諾"
-    ],
-    [
-     "technology",
-     "科技"
-    ]
-   ]
-  },
-  {
-   "id": "N20261205-3fd0fb",
-   "unit": "每日美國新聞",
-   "date": "2026-12-05",
-   "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-   "en": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer. Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
-   "zh": "Nvidia 延後 10-Q 報告發布時間，並調查前銷售主管與客戶的關係。輝達在一份文件中表示，它將無法按時向美國證券交易委員會提交季度收益報表。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "quarterly earnings",
-     "季度財報"
-    ],
-    [
-     "investigates",
-     "調查"
-    ],
-    [
-     "relationship",
-     "關係"
-    ]
-   ]
-  },
-  {
-   "id": "N20261205-0bdbbe",
-   "unit": "每日美國新聞",
-   "date": "2026-12-05",
-   "title": "U.S. job growth stalls in November with loss of 6,000 jobs",
-   "level": "NPR Business",
-   "source": "NPR Business",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
-   "en": "U.S. job growth stalls in November with loss of 6,000 jobs. The U.S. job market stalled last month. Employers cut 6,000 jobs in November and job gains for September and October were revised down.",
-   "zh": "美國 11 月就業成長停滯，失去 6,000 個工作機會。美國就業市場上個月陷入停滯。 11 月雇主削減了 6,000 個職位，並下調了 9 月和 10 月的就業增量。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "job market",
-     "就業市場"
-    ]
-   ]
-  },
-  {
-   "id": "N20261205-3cb195",
-   "unit": "每日美國新聞",
-   "date": "2026-12-05",
-   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-   "en": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable. The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-   "zh": "華倫巴菲特發現了 3 顆「魔豆」來增加您的財富。我發現它們非常寶貴。「奧馬哈先知」以喜愛速食聞名，但在理財方面卻採取緩慢的態度。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "invaluable",
-     "無價"
-    ]
-   ]
-  },
-  {
-   "id": "N20261205-1df98b",
-   "unit": "每日美國新聞",
-   "date": "2026-12-05",
-   "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-   "en": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols. The company says senior leaders “failed to set an appropriate tone.”",
-   "zh": "由於協議中的“重大缺陷”，輝達的 10 季報告被推遲，其股價進一步下跌。該公司表示，高層領導「未能設定適當的基調」。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "appropriate",
-     "合適的"
-    ],
-    [
-     "weaknesses",
-     "弱點"
-    ],
-    [
-     "protocols",
-     "協定"
-    ]
-   ]
-  },
-  {
-   "id": "N20261205-79aec5",
-   "unit": "每日美國新聞",
-   "date": "2026-12-05",
-   "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
-   "en": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring. Employers shed jobs in November while the unemployment rate sank, showing a tight supply of workers even with anemic job creation.",
-   "zh": "隨著勞動力萎縮和招聘人數減少，就業市場陷入困境。11 月份，雇主裁員，失業率下降，顯示儘管就業創造乏力，但工人供應仍然緊張。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "unemployment rate",
-     "失業率"
-    ],
-    [
-     "job market",
-     "就業市場"
-    ],
-    [
-     "hiring",
-     "招募"
-    ]
-   ]
-  },
-  {
-   "id": "N20261205-c9f409",
-   "unit": "每日美國新聞",
-   "date": "2026-12-05",
-   "title": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
-   "en": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return. The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.",
-   "zh": "你應該買輝達股票嗎？其他股票提供更穩定的回報。我們的專欄作家表示，像輝達這樣的「成長型」公司的吸引力已經減弱，而像寶潔公司這樣的 Steady Eddy 「價值型」股票卻一直在上漲。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "columnist",
-     "專欄作家"
-    ]
-   ]
-  },
-  {
-   "id": "N20261205-f05d60",
-   "unit": "每日美國新聞",
-   "date": "2026-12-05",
-   "title": "Potential government shutdown could derail holiday travel",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
-   "en": "Potential government shutdown could derail holiday travel. Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
-   "zh": "潛在的政府關門可能會破壞假日旅行。根據 Morning Consult 的一項調查，超過一半有假期旅行計畫的美國人表示，如果政府關門，他們將改變或取消這些計畫。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "government shutdown",
-     "政府停擺"
     ]
    ]
   }

@@ -1,6 +1,217 @@
 {
- "updated": "2026-12-14T09:59:05+00:00",
+ "updated": "2026-12-15T16:00:38+00:00",
  "items": [
+  {
+   "id": "N20261216-8e6869",
+   "unit": "每日美國新聞",
+   "date": "2026-12-16",
+   "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
+   "en": "Layoff and buyout packages are shrinking: How workers can negotiate better terms. As companies increase use of buyouts and reduce severance, workers need to know what is realistic to negotiate, and what they probably can't in an exit.",
+   "zh": "裁員和買斷方案正在縮減：工人如何協商更好的條款。隨著公司越來越多地採用買斷方式並減少遣散費，員工需要知道什麼是可以現實地談判的，什麼是他們可能無法退出的。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "layoff",
+     "裁員"
+    ],
+    [
+     "shrinking",
+     "縮小"
+    ],
+    [
+     "negotiate",
+     "談判"
+    ],
+    [
+     "severance",
+     "遣散費"
+    ]
+   ]
+  },
+  {
+   "id": "N20261216-9ca730",
+   "unit": "每日美國新聞",
+   "date": "2026-12-16",
+   "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
+   "en": "Plane Collision at JFK Airport Leaves at Least 3 Injured. The tails of two planes struck each other on a terminal ramp at John F. Kennedy International Airport on Tuesday, officials said. The injuries were not life-threatening.",
+   "zh": "甘迺迪機場發生飛機相撞事故，造成至少 3 人受傷。官員稱，週二，兩架飛機的尾部在約翰甘迺迪國際機場的航站樓坡道上相撞。傷者沒有生命危險。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "life-threatening",
+     "危害生命"
+    ]
+   ]
+  },
+  {
+   "id": "N20261216-df84bb",
+   "unit": "每日美國新聞",
+   "date": "2026-12-16",
+   "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
+   "en": "Principal Financial’s 401(k) plans are back online following cybersecurity outage. Retirement customers are now able to conduct transactions after a cybersecurity incident locked thousands out of their accounts.",
+   "zh": "信安金融的 401(k) 計畫在網路安全中斷後重新上線。在網路安全事件導致數千人的帳戶被鎖定後，退休客戶現在可以進行交易。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "cybersecurity",
+     "資安"
+    ],
+    [
+     "retirement",
+     "退休"
+    ],
+    [
+     "outage",
+     "服務中斷"
+    ]
+   ]
+  },
+  {
+   "id": "N20261216-930df7",
+   "unit": "每日美國新聞",
+   "date": "2026-12-16",
+   "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+   "en": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations. The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
+   "zh": "輝瑞 (Pfizer) 公布 2027 年的保守預測，預計專利到期將造成 50 億美元的損失。該公司特別指出，由於某些舊產品失去獨家經營權，明年的收入將比去年同期減少 50 億美元。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "forecast",
+     "預測"
+    ],
+    [
+     "revenue",
+     "營收"
+    ],
+    [
+     "year-over-year",
+     "同比"
+    ],
+    [
+     "specifically",
+     "具體來說"
+    ]
+   ]
+  },
+  {
+   "id": "N20261216-a18eb9",
+   "unit": "每日美國新聞",
+   "date": "2026-12-16",
+   "title": "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html",
+   "en": "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’. Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.",
+   "zh": "他們在矽谷工作，但會飛回來參加期末考。他們是“Vibeschooling”。一些大學科技天才被人工智慧所吸引。在繁榮時期，人們將就業置於教育之上，但仍感到不安，無法對沖自己的賭注。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "prodigies",
+     "神童"
+    ],
+    [
+     "education",
+     "教育"
+    ]
+   ]
+  },
+  {
+   "id": "N20261216-95d4af",
+   "unit": "每日美國新聞",
+   "date": "2026-12-16",
+   "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
+   "en": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts. Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers",
+   "zh": "由於 Anthropic 和 OpenAI 花費龐大，博通的股票是這位分析師的首選籌碼。投資人擔心未來的人工智慧支出，但一位分析師認為博通將由兩大客戶支撐",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "investors",
+     "投資人"
+    ],
+    [
+     "sustained",
+     "持續"
+    ],
+    [
+     "customers",
+     "顧客"
+    ]
+   ]
+  },
+  {
+   "id": "N20261216-7f6b4a",
+   "unit": "每日美國新聞",
+   "date": "2026-12-16",
+   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+   "en": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system. Tesla said European Union countries had voted in favor of its assisted driving.",
+   "zh": "隨著馬斯克的電動車製造商獲得歐盟批准其輔助駕駛系統，特斯拉股價上漲。特斯拉表示，歐盟國家已投票支援其輔助駕駛。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20261216-9ccb3a",
+   "unit": "每日美國新聞",
+   "date": "2026-12-16",
+   "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+   "en": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation. General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
+   "zh": "在有關巴拉 (Barra) 接班的揣測中，通用汽車升任產品總監安德森 (Anderson) 和總裁羅斯 (Reuss)。通用汽車週二任命斯特林安德森接替馬克羅伊斯擔任總裁。羅伊斯將成為副主席。這兩項措施均於 1 月 11 日生效。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "succession",
+     "接班"
+    ],
+    [
+     "amid",
+     "在……之際"
+    ],
+    [
+     "speculation",
+     "猜測"
+    ],
+    [
+     "effective",
+     "有效的"
+    ]
+   ]
+  },
   {
    "id": "N20261214-fa0c4f",
    "unit": "每日美國新聞",
@@ -1268,394 +1479,6 @@
     [
      "collection",
      "集合"
-    ]
-   ]
-  },
-  {
-   "id": "N20261208-4e951e",
-   "unit": "每日美國新聞",
-   "date": "2026-12-08",
-   "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-   "en": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours. It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
-   "zh": "隨著那斯達克與紐約證券交易所 Arca 推行夜間交易，23/5 股票交易的進展如何。對投資人來說，12 月的開局並不順利。週一，美國股市再次下跌。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "investors",
-     "投資人"
-    ],
-    [
-     "overnight",
-     "隔夜"
-    ]
-   ]
-  },
-  {
-   "id": "N20261208-ddb678",
-   "unit": "每日美國新聞",
-   "date": "2026-12-08",
-   "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
-   "en": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?. The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.",
-   "zh": "比特幣的末日倒數計時又開始了。人工智慧加密恐慌只是小插曲，還是更糟的情況？加密貨幣產業對末日預言並不陌生。每次監管打擊以及一些主要參與者的轟然崩潰，都會引發新一輪的比特幣「訃聞」。然而，每次它都能東山再起。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "bounce back",
-     "回彈"
-    ],
-    [
-     "bitcoin",
-     "比特幣"
-    ],
-    [
-     "crypto",
-     "加密貨幣"
-    ]
-   ]
-  },
-  {
-   "id": "N20261208-03efe1",
-   "unit": "每日美國新聞",
-   "date": "2026-12-08",
-   "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
-   "en": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation. The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
-   "zh": "特斯拉與 SpaceX 因對估值的意見分歧而結束合併談判。根據申報資料，這筆交易本來可以鞏固伊隆·馬斯克 (Elon Musk) 的商業帝國，但雙方公司未能就條款達成共識。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "valuation",
-     "估值"
-    ],
-    [
-     "merger",
-     "合併"
-    ],
-    [
-     "consolidated",
-     "綜合"
-    ]
-   ]
-  },
-  {
-   "id": "N20261208-f054cb",
-   "unit": "每日美國新聞",
-   "date": "2026-12-08",
-   "title": "Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
-   "en": "Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?. Government inefficiency is a culprit in the slow process of home building. Now companies are trying to sell A.I. solutions to clear bureaucratic sludge.",
-   "zh": "房價高昂，繁文縟節讓情況雪上加霜。人工智慧能幫上忙嗎？政府效率低下是導致房屋建造進度緩慢的元兇。現在，各公司正試圖銷售人工智慧解決方案，以消除官僚主義的障礙。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "housing",
-     "住房"
-    ],
-    [
-     "inefficiency",
-     "效率低下"
-    ],
-    [
-     "bureaucratic",
-     "官僚的"
-    ],
-    [
-     "solutions",
-     "解决方案"
-    ]
-   ]
-  },
-  {
-   "id": "N20261208-f73a7e",
-   "unit": "每日美國新聞",
-   "date": "2026-12-08",
-   "title": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
-   "en": "Micron has become a battleground stock. Here's what's dividing bulls and bears. Opposing analyst notes on Micron underscore Wall Street's deep divide over the staying power of the AI-fueled memory boom.",
-   "zh": "美光已成為一檔爭議性股票。以下是多空雙方意見分歧的癥結所在。分析師對美光 (Micron) 的看法分歧，凸顯了華爾街對 AI 推動的記憶體產業榮景的持續力存在深刻分歧。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "battleground",
-     "戰場"
-    ],
-    [
-     "underscore",
-     "底線"
-    ]
-   ]
-  },
-  {
-   "id": "N20261208-ad58c4",
-   "unit": "每日美國新聞",
-   "date": "2026-12-08",
-   "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-   "en": "Vance says Jensen Huang hearing shows Congress should strengthen export controls. The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Huang.",
-   "zh": "文斯表示，黃仁勳的聽證會顯示國會應加強出口管制。隨著國會擴大對輝達 (Nvidia) 和黃仁勳的調查，川普政府對出口管制的處理方式正日益引起國會的關注。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "export controls",
-     "出口管制"
-    ],
-    [
-     "administration",
-     "政府（行政團隊）"
-    ],
-    [
-     "investigation",
-     "調查"
-    ]
-   ]
-  },
-  {
-   "id": "N20261208-f50728",
-   "unit": "每日美國新聞",
-   "date": "2026-12-08",
-   "title": "New York Times to acquire film review platform Letterboxd",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
-   "en": "New York Times to acquire film review platform Letterboxd. The New York Times Co. announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
-   "zh": "《紐約時報》將收購電影評論平台 Letterboxd。紐約時報公司 (The New York Times Co.) 宣布將以 3.3 億美元收購以電影為主的社群平台 Letterboxd，該交易預計於 2027 年初完成。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "acquire",
-     "收購"
-    ],
-    [
-     "film-focused",
-     "以電影為重點"
-    ]
-   ]
-  },
-  {
-   "id": "N20261208-139d34",
-   "unit": "每日美國新聞",
-   "date": "2026-12-08",
-   "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-   "en": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial. Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
-   "zh": "禮來的下一代肥胖症藥物在直接的後期試驗中首次在減重方面勝過 Zepbound。禮來 (Lilly) 計畫在 2027 年第一季向美國食品藥物管理局 (FDA) 申請該肥胖藥物的核准。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "next-generation",
-     "下一代基督徒"
-    ],
-    [
-     "late-stage",
-     "後期"
-    ]
-   ]
-  },
-  {
-   "id": "N20261207-00842d",
-   "unit": "每日美國新聞",
-   "date": "2026-12-07",
-   "title": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executive.html",
-   "en": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter. Michael Bender, the chief executive, has returned the department store to growth by tidying stores and getting back to basics.",
-   "zh": "經歷了混亂的四年後，科爾百貨終於收拾殘局。執行長邁克爾·本德(Michael Bender)透過整理商店和回歸基礎，使百貨公司恢復了成長。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "chief executive",
-     "執行長"
-    ]
-   ]
-  },
-  {
-   "id": "N20261207-e5fa80",
-   "unit": "每日美國新聞",
-   "date": "2026-12-07",
-   "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-   "en": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says. Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
-   "zh": "司法部長托德布蘭奇表示，沒有證據顯示黃英偉犯下犯罪行為，但調查仍在進行中。布蘭奇表示，檢察官正在調查輝達，但迄今為止，這家晶片製造商一直是個良好的企業公民。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "investigation",
-     "調查"
-    ],
-    [
-     "chipmaker",
-     "晶片製造商"
-    ],
-    [
-     "investigating",
-     "調查"
-    ],
-    [
-     "committed",
-     "堅定的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261207-52a5b4",
-   "unit": "每日美國新聞",
-   "date": "2026-12-07",
-   "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-   "en": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine. A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
-   "zh": "一項新的研究表明，適量飲酒的人壽命更長。但它可能與財富的關係比與葡萄酒的關係更大。一項新研究發現，適度飲酒者死亡風險較低，但這並未結束關於酒精所謂健康益處的爭論。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "purported",
-     "據稱"
-    ]
-   ]
-  },
-  {
-   "id": "N20261207-844bcc",
-   "unit": "每日美國新聞",
-   "date": "2026-12-07",
-   "title": "Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html",
-   "en": "Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’. Fans waited more than a decade for the game, only to find that the consoles needed to play it are flying off shelves and selling for exorbitant sums online.",
-   "zh": "《俠盜獵車手 VI》讓 PlayStation 5 「到處都賣光了」。粉絲們為這款遊戲等待了十多年，卻發現玩這款遊戲所需的遊戲機已經被搶購一空，並在網路上以高昂的價格出售。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "exorbitant",
-     "高昂"
-    ]
-   ]
-  },
-  {
-   "id": "N20261207-ba3432",
-   "unit": "每日美國新聞",
-   "date": "2026-12-07",
-   "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-   "en": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda. Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
-   "zh": "美國首次提出了超加工食品的定義。它將大多數全麥麵包與蘇打水歸為同一類別。了解哪些食品經過高度加工可以幫助美國人做出更健康的選擇，但建議的政策還不夠",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "ultraprocessed",
-     "超加工的"
-    ],
-    [
-     "whole-grain",
-     "全麥"
-    ],
-    [
-     "definition",
-     "定義"
-    ],
-    [
-     "processed",
-     "加工過的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261207-ee10a8",
-   "unit": "每日美國新聞",
-   "date": "2026-12-07",
-   "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-   "en": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market. Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
-   "zh": "美國證券交易所開始 23/5 交易，越來越接近連續性股票市場。那斯達克和紐約證券交易所 Arca 週日晚上 9 點開始 23/5 交易。隨著流動性競爭的加劇，增加了隔夜交易時段。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "competition",
-     "競賽"
-    ],
-    [
-     "continuous",
-     "連續的"
-    ],
-    [
-     "exchanges",
-     "交流"
-    ],
-    [
-     "overnight",
-     "過夜"
-    ]
-   ]
-  },
-  {
-   "id": "N20261207-350bc7",
-   "unit": "每日美國新聞",
-   "date": "2026-12-07",
-   "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
-   "level": "NPR Business",
-   "source": "NPR Business",
-   "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
-   "en": "It's called '23/5' -- and it marks a big change for stocks in the US. It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled.",
-   "zh": "這被稱為“23/5”——它標誌著美國股市的巨大變化。它被稱為 23/5——這意味著人們可以從週日晚上到週五晚上每天 23 小時交易股票。這可能會產生重大影響，但華爾街的許多人並不興奮。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "implications",
-     "影響"
     ]
    ]
   }

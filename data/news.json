@@ -1,6 +1,225 @@
 {
- "updated": "2026-12-15T16:00:38+00:00",
+ "updated": "2026-12-16T09:49:52+00:00",
  "items": [
+  {
+   "id": "N20261216-08f026",
+   "unit": "每日美國新聞",
+   "date": "2026-12-16",
+   "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+   "en": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so. The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected two or possibly three more increases next year.",
+   "zh": "紐約聯準會銀行主席約翰威廉斯剛剛向央行伸出了援手嗎？高盛是這麼認為的。在華爾街的競爭對手中，高盛經濟團隊幾乎是唯一堅持聯準會明年只會升息一次的人，儘管聯準會自己的成員預計明年還會升息兩次或三次。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "interest rates",
+     "利率"
+    ],
+    [
+     "economics",
+     "經濟學"
+    ],
+    [
+     "insisting",
+     "堅持"
+    ],
+    [
+     "projected",
+     "預計的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261216-85ab35",
+   "unit": "每日美國新聞",
+   "date": "2026-12-16",
+   "title": "Despite near-record taxpayer subsidies, farmers scrape by",
+   "level": "NPR Economy",
+   "source": "NPR Economy",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
+   "en": "Despite near-record taxpayer subsidies, farmers scrape by. Federal farm subsidies hit near-record levels this year, accounting for more than a third of farm income. Farmers say the payments didn't make up for money lost over President Trump's foreign policy.",
+   "zh": "儘管納稅人的補貼接近創紀錄水平，農民們還是勉強度日。聯邦農業補貼今年達到接近歷史最高水平，佔農業收入的三分之一以上。農民表示，這些款項並不能彌補川普總統外交政策造成的資金損失。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "subsidies",
+     "補貼"
+    ],
+    [
+     "near-record",
+     "接近記錄"
+    ],
+    [
+     "accounting",
+     "會計"
+    ]
+   ]
+  },
+  {
+   "id": "N20261216-854bd8",
+   "unit": "每日美國新聞",
+   "date": "2026-12-16",
+   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+   "en": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say. Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+   "zh": "消息人士稱，輝達的黃承認與更多外國人有染。消息人士稱，輝達執行長黃仁勳披露了與至少兩名女性的性關係，其中一名來自斯洛維尼亞，至少一名來自台灣。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "relationships",
+     "關係"
+    ],
+    [
+     "nationals",
+     "國民"
+    ],
+    [
+     "disclosed",
+     "披露的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261216-705e30",
+   "unit": "每日美國新聞",
+   "date": "2026-12-16",
+   "title": "The U.S. Has the Chips but China Controls the Robots",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+   "en": "The U.S. Has the Chips but China Controls the Robots. In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.",
+   "zh": "美國擁有晶片，但中國控制機器人。在供應鏈武器化的世界中，各國正在尋找下一個他們可以控制的技術瓶頸。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "supply chain",
+     "供應鏈"
+    ],
+    [
+     "chips",
+     "晶片"
+    ],
+    [
+     "technological",
+     "技術性的"
+    ],
+    [
+     "weaponized",
+     "武器化"
+    ]
+   ]
+  },
+  {
+   "id": "N20261216-622edb",
+   "unit": "每日美國新聞",
+   "date": "2026-12-16",
+   "title": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
+   "en": "MacKenzie Scott Gives Record $1 Billion to Feeding America. The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.",
+   "zh": "麥肯齊·斯科特 (MacKenzie Scott) 向 Feeding America 捐贈了創紀錄的 10 億美元。這位慈善家的捐款是飢餓救濟和糧食救援組織有史以來收到的最大一筆捐款，該組織對糧食援助的需求不斷增加。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "philanthropist",
+     "慈善家"
+    ],
+    [
+     "organization",
+     "組織"
+    ],
+    [
+     "assistance",
+     "協助"
+    ]
+   ]
+  },
+  {
+   "id": "N20261216-2ab44e",
+   "unit": "每日美國新聞",
+   "date": "2026-12-16",
+   "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+   "en": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang. Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
+   "zh": "川普表示，他與習近平就針對輝達執行長黃仁勳的指控進行了交談。川普表示，他與習近平討論了針對輝達執行長黃仁勳的指控，並指責這一爭議損害了美國經濟。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "allegations",
+     "指控"
+    ],
+    [
+     "controversy",
+     "爭議"
+    ],
+    [
+     "discussed",
+     "討論過"
+    ]
+   ]
+  },
+  {
+   "id": "N20261216-8bea01",
+   "unit": "每日美國新聞",
+   "date": "2026-12-16",
+   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "en": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?. ‘I left the jewelry box at my father’s house for personal reasons’",
+   "zh": "我已故的母親十年前答應給我她的珠寶。現在我姐姐想要證明它是我的。我能做些什麼？ 。“出於個人原因，我把珠寶盒留在了父親家裡”",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20261216-7e13db",
+   "unit": "每日美國新聞",
+   "date": "2026-12-16",
+   "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+   "en": "UnitedHealth issues mixed 2027 outlook as it works on turnaround. UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
+   "zh": "聯合健康集團在努力轉虧為盈之際，發布了喜憂參半的 2027 年展望。聯合健康保險 (UnitedHealth) 在周三投資者日之前發布了 2027 年指引。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "investor",
+     "投資人"
+    ],
+    [
+     "guidance",
+     "財測"
+    ],
+    [
+     "outlook",
+     "展望"
+    ]
+   ]
+  },
   {
    "id": "N20261216-8e6869",
    "unit": "每日美國新聞",

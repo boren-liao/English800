@@ -1,6 +1,222 @@
 {
- "updated": "2026-12-16T09:49:52+00:00",
+ "updated": "2026-12-17T02:20:14+00:00",
  "items": [
+  {
+   "id": "N20261217-8b2bdf",
+   "unit": "每日美國新聞",
+   "date": "2026-12-17",
+   "title": "Resy Service Is Crippled as Company Fights ‘Suspicious Activity’",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+   "en": "Resy Service Is Crippled as Company Fights ‘Suspicious Activity’. Restaurants and diners with reservations on the online platform were scrambling to deal with the unexpected outage. The cause was not immediately clear.",
+   "zh": "由於公司正對抗「可疑活動」，Resy 服務受到嚴重影響。線上上平台上預訂的餐廳和顧客正忙著應對這起突發的服務中斷事件。原因尚不清楚。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "outage",
+     "服務中斷"
+    ],
+    [
+     "reservations",
+     "預訂"
+    ],
+    [
+     "scrambling",
+     "爭奪"
+    ],
+    [
+     "unexpected",
+     "意料之外"
+    ]
+   ]
+  },
+  {
+   "id": "N20261217-d2a2e3",
+   "unit": "每日美國新聞",
+   "date": "2026-12-17",
+   "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+   "en": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung. U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+   "zh": "美國與南韓官員否認華盛頓有意收購三星股份的說法。美國和南韓官員否認了《金融時報》的報導，該報導稱華盛頓在 2025 年 8 月的峰會前曾尋求取得三星電子 15% 的股份。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "stake",
+     "持股"
+    ]
+   ]
+  },
+  {
+   "id": "N20261217-b5e4fd",
+   "unit": "每日美國新聞",
+   "date": "2026-12-17",
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "en": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?. “I cannot get my head around spending.”",
+   "zh": "我 45 歲退休時有 500 萬美元，且沒有負債。為什麼我只能說服自己花大錢搭乘商務艙？「我無法理解花錢這件事。」",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "debt",
+     "債務"
+    ],
+    [
+     "business-class",
+     "商務課程"
+    ],
+    [
+     "splurging",
+     "揮霍"
+    ]
+   ]
+  },
+  {
+   "id": "N20261217-5bb252",
+   "unit": "每日美國新聞",
+   "date": "2026-12-17",
+   "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+   "en": "Microsoft and Amazon join Trump's voluntary AI safety pact. Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+   "zh": "微軟與亞馬遜加入川普的自願性人工智慧安全協議。亞馬遜 (Amazon) 和微軟 (Microsoft) 與其他六家科技公司一同簽署了一份白宮協議，該協議要求成立內部人工智慧安全團隊、進行獨立稽核並由董事會監督。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "independent",
+     "獨立"
+    ],
+    [
+     "voluntary",
+     "自願的"
+    ],
+    [
+     "oversight",
+     "疏忽"
+    ]
+   ]
+  },
+  {
+   "id": "N20261217-80238a",
+   "unit": "每日美國新聞",
+   "date": "2026-12-17",
+   "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+   "en": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished. The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+   "zh": "有毒氣體與柴油洩漏：在川普執政下，汙染者逍遙法外。政府對被指控違反《清潔空氣法》和《清潔水法》等基本環境法的公司提起訴訟的案件數量要少得多。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "environmental",
+     "環境"
+    ]
+   ]
+  },
+  {
+   "id": "N20261217-06baac",
+   "unit": "每日美國新聞",
+   "date": "2026-12-17",
+   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "en": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?. “He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+   "zh": "我兒子將從一樁訴訟中獲得 30 萬美元的和解金。我們該如何保護這筆款項免受國稅局的徵稅？「他目前租房住，負債 3 萬美元，對他這個年紀的人來說並不罕見。」",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "settlement",
+     "和解（金）"
+    ],
+    [
+     "lawsuit",
+     "訴訟"
+    ],
+    [
+     "debt",
+     "債務"
+    ]
+   ]
+  },
+  {
+   "id": "N20261217-118700",
+   "unit": "每日美國新聞",
+   "date": "2026-12-17",
+   "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "en": "Senate passes bill banning Chinese automakers in U.S. through at least 2042. The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+   "zh": "參議院通過法案，至少在 2042 年前禁止中國汽車製造商進入美國市場。參議院通過了一項法案，限制與中國和其他外國敵對國家有關聯的聯網汽車與技術。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "automakers",
+     "汽車製造商"
+    ],
+    [
+     "restricting",
+     "限制"
+    ],
+    [
+     "adversaries",
+     "對手"
+    ],
+    [
+     "technology",
+     "科技"
+    ]
+   ]
+  },
+  {
+   "id": "N20261217-80f6c9",
+   "unit": "每日美國新聞",
+   "date": "2026-12-17",
+   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "en": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken. U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+   "zh": "皮羅 (Pirro) 抨擊摩根大通 (JPMorgan Chase) 和 Capital One 銀行關閉川普的帳戶，但表示沒有違反任何法律。美國聯邦檢察官珍妮·皮羅 (Jeanine Pirro) 指控摩根大通 (JPMorgan Chase) 和 Capital One 銀行因政治和宗教信仰而將川普和其他客戶的帳戶關閉。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "debanking",
+     "銀行服務終止"
+    ],
+    [
+     "customers",
+     "管理員資訊"
+    ],
+    [
+     "religious",
+     "宗教"
+    ]
+   ]
+  },
   {
    "id": "N20261216-08f026",
    "unit": "每日美國新聞",
@@ -1474,230 +1690,6 @@
     [
      "strike",
      "罷工"
-    ]
-   ]
-  },
-  {
-   "id": "N20261209-546dd5",
-   "unit": "每日美國新聞",
-   "date": "2026-12-09",
-   "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-   "en": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China. An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
-   "zh": "美國指控一名高階主管協助 Megaspeed 將 Nvidia 晶片轉運至中國。自從揭露 Nvidia 執行長與疑似中國情報人員有染以來，這是首起刑事指控，一名高階主管被指控代表 Megaspeed 挪用 Nvidia 晶片。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "chief executive",
-     "執行長"
-    ],
-    [
-     "chips",
-     "晶片"
-    ],
-    [
-     "intelligence",
-     "情報"
-    ],
-    [
-     "revelations",
-     "啟示"
-    ]
-   ]
-  },
-  {
-   "id": "N20261209-07f0ea",
-   "unit": "每日美國新聞",
-   "date": "2026-12-09",
-   "title": "Lululemon says it will exit footwear category, reports declining sales",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-   "en": "Lululemon says it will exit footwear category, reports declining sales. Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
-   "zh": "Lululemon 表示將退出鞋類市場，並報告銷售額下滑。露露樂蒙 (Lululemon) 在週二宣布將退出鞋類市場，並裁撤該業務部門的員工。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "declining",
-     "下降"
-    ],
-    [
-     "employees",
-     "員工"
-    ]
-   ]
-  },
-  {
-   "id": "N20261209-f0b101",
-   "unit": "每日美國新聞",
-   "date": "2026-12-09",
-   "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
-   "en": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says. Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes.",
-   "zh": "分析師表示，美光正準備進行歷史性的股票回購行動，「但沒有人相信」。根據 Melius 分析師 Ben Reitzes 的說法，美光可能達到更高的估值，這可能導致其股價在未來兩年內上漲 80%。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "valuation",
-     "估值"
-    ],
-    [
-     "buyback",
-     "庫藏股"
-    ]
-   ]
-  },
-  {
-   "id": "N20261209-d95cf0",
-   "unit": "每日美國新聞",
-   "date": "2026-12-09",
-   "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
-   "en": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration. Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock’s decline may limit any selling, according to one analyst.",
-   "zh": "一批新的 SpaceX 股票即將上市。以下是關於下一次禁售期屆滿的相關資訊。據一位分析師表示，數億股 SpaceX 股票將於週二解禁並開放交易，但該股的下跌可能會限制賣壓。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "expiration",
-     "屆滿"
-    ]
-   ]
-  },
-  {
-   "id": "N20261209-a8364d",
-   "unit": "每日美國新聞",
-   "date": "2026-12-09",
-   "title": "Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
-   "en": "Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s. The rule clears a path for plan administrators to offer private credit, cryptocurrency and other alternative investments on menus for workplace retirement plans.",
-   "zh": "勞工部最終確定了允許在 401(k) 退休計畫中進行風險較高投資的規定。該規則為計畫管理員在工作場所退休計畫的選項中提供私人信貸、加密貨幣和其他另類投資鋪平了道路。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "retirement",
-     "退休"
-    ],
-    [
-     "administrators",
-     "僅限管理員"
-    ],
-    [
-     "cryptocurrency",
-     "加密貨幣"
-    ],
-    [
-     "alternative",
-     "另類"
-    ]
-   ]
-  },
-  {
-   "id": "N20261209-dedb05",
-   "unit": "每日美國新聞",
-   "date": "2026-12-09",
-   "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-   "en": "Anthropic restricts Claude AI models from being used to break cryptography. The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
-   "zh": "Anthropic 禁止將 Claude AI 模型用於破解加密技術。AI 實驗室與 OpenAI 先前曾透露，他們的模型在保護網路安全的某些加密技術中發現了弱點。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "cryptography",
-     "加密"
-    ],
-    [
-     "weaknesses",
-     "弱點"
-    ],
-    [
-     "restricts",
-     "限制"
-    ],
-    [
-     "disclosed",
-     "披露型"
-    ]
-   ]
-  },
-  {
-   "id": "N20261209-5da136",
-   "unit": "每日美國新聞",
-   "date": "2026-12-09",
-   "title": "Amazon testing four-legged delivery robots in Austin",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
-   "en": "Amazon testing four-legged delivery robots in Austin. Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
-   "zh": "亞馬遜在奧斯汀測試四足送貨機器人。亞馬遜表示，這些機器人旨在與外送司機一同作業，但也可以負責部分工作，例如在司機整理包裹時負責送遞商品。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "four-legged",
-     "四隻腳的"
-    ],
-    [
-     "alongside",
-     "並排"
-    ],
-    [
-     "organizes",
-     "组织"
-    ]
-   ]
-  },
-  {
-   "id": "N20261209-442f96",
-   "unit": "每日美國新聞",
-   "date": "2026-12-09",
-   "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
-   "level": "NPR Business",
-   "source": "NPR Business",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
-   "en": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex. For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
-   "zh": "川普的平等就業機會委員會 (EEOC) 推翻了 1966 年的規定，該規定要求公司報告員工的種族和性別。六十年來，平等就業機會委員會一直使用雇主的人口統計資料來尋找就業歧視的跡象。現在，該委員會以 2 比 1 的票數決定終止資料收集。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "discrimination",
-     "歧視"
-    ],
-    [
-     "demographic",
-     "人口统计学"
-    ],
-    [
-     "commission",
-     "佣金"
-    ],
-    [
-     "collection",
-     "集合"
     ]
    ]
   }

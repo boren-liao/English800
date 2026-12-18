@@ -1,6 +1,226 @@
 {
- "updated": "2026-12-17T02:20:14+00:00",
+ "updated": "2026-12-18T01:28:41+00:00",
  "items": [
+  {
+   "id": "N20261218-053a88",
+   "unit": "每日美國新聞",
+   "date": "2026-12-18",
+   "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+   "en": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest. Revenue drops again, with particular weakness in Greater China.",
+   "zh": "Nike 的獲利表現考驗著華爾街的耐心，因為其業務轉型需要數年時間才能顯現成效。營收再次下滑，大中華地區表現尤為疲軟。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "earnings",
+     "獲利；財報"
+    ],
+    [
+     "revenue",
+     "營收"
+    ],
+    [
+     "turnaround",
+     "轉機"
+    ],
+    [
+     "particular",
+     "限制結果集"
+    ]
+   ]
+  },
+  {
+   "id": "N20261218-c6bc21",
+   "unit": "每日美國新聞",
+   "date": "2026-12-18",
+   "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+   "en": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure. Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+   "zh": "美光 (Micron) 業績預測大漲的時代可能已經過去，其股價正承受壓力。週四，美光 (Micron) 的展望略微超出預期，本圖顯示記憶體晶片巨頭的驚喜因素已逐漸消退。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "earnings",
+     "獲利；財報"
+    ],
+    [
+     "forecast",
+     "預測"
+    ],
+    [
+     "outlook",
+     "展望"
+    ]
+   ]
+  },
+  {
+   "id": "N20261218-c7bad2",
+   "unit": "每日美國新聞",
+   "date": "2026-12-18",
+   "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
+   "en": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up. CNBC’s Jim Cramer said Uber and Lyft face a bumpy road ahead as growing competition from robotaxis threatens their future earnings power.",
+   "zh": "吉姆·克萊默 (Jim Cramer)：隨著自動駕駛計程車競爭加劇，請避開這兩檔共乘服務類股。CNBC 的 Jim Cramer 表示，Uber 和 Lyft 面臨崎嶇的未來，因為來自無人駕駛計程車日益激烈的競爭威脅著他們的未來獲利能力。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "earnings",
+     "獲利；財報"
+    ],
+    [
+     "competition",
+     "競爭者"
+    ],
+    [
+     "rideshare",
+     "共乘"
+    ],
+    [
+     "robotaxis",
+     "無人駕駛計程車"
+    ]
+   ]
+  },
+  {
+   "id": "N20261218-e673c0",
+   "unit": "每日美國新聞",
+   "date": "2026-12-18",
+   "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+   "en": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide. Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+   "zh": "馬里蘭州男子因賭博成癮而自殺，SpaceX 遭伊隆·馬斯克 (Elon Musk) 提告。伊隆·馬斯克 (Elon Musk) 和 xAI 共同創辦人吉米·巴 (Jimmy Ba) 與 SpaceX 一同被列為訴訟當事人。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "co-founder",
+     "共同創辦人"
+    ],
+    [
+     "lawsuit",
+     "訴訟"
+    ],
+    [
+     "addiction",
+     "癮"
+    ]
+   ]
+  },
+  {
+   "id": "N20261218-0446f4",
+   "unit": "每日美國新聞",
+   "date": "2026-12-18",
+   "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+   "en": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang. Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
+   "zh": "霍華德·盧特尼克 (Howard Lutnick) 將在參議院接受有關輝達 (Nvidia) 和黃仁勳 (Jensen Huang) 的質詢。商務部長霍華德·盧特尼克 (Howard Lutnick) 週四在參議院面臨嚴厲質詢，議題涉及他對輝達 (Nvidia) 的處理方式，以及其部門負責監督的技術銷售業務。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "technology",
+     "科技"
+    ],
+    [
+     "treatment",
+     "治療"
+    ]
+   ]
+  },
+  {
+   "id": "N20261218-73be99",
+   "unit": "每日美國新聞",
+   "date": "2026-12-18",
+   "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+   "en": "The EU fines TikTok $2 billion over its 'addictive' design. European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+   "zh": "歐盟因 TikTok 的「成癮性」設計而對其處以 20 億美元的罰款。歐盟數位監管機構對 TikTok 處以創紀錄的 19 億歐元 (20 億美元) 罰款，並要求其進行變革，例如移除無限捲動和自動播放功能。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "regulators",
+     "監管機關"
+    ],
+    [
+     "addictive",
+     "令人上癮"
+    ]
+   ]
+  },
+  {
+   "id": "N20261218-af69e6",
+   "unit": "每日美國新聞",
+   "date": "2026-12-18",
+   "title": "Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html",
+   "en": "Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers. The law would add to a growing list of states seeking to increase transparency into campaign finance practices on social media.",
+   "zh": "密西根州通過法案，要求政治人物必須揭露向網紅支付的款項。該法案將使尋求提高社群媒體競選財務透明度的州份數量進一步增加。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "transparency",
+     "透明度"
+    ],
+    [
+     "practices",
+     "做 法"
+    ]
+   ]
+  },
+  {
+   "id": "N20261218-ffeae9",
+   "unit": "每日美國新聞",
+   "date": "2026-12-18",
+   "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+   "en": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise. Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
+   "zh": "Stellantis 股價反彈，原因是這家汽車製造商「堅決否認」有增資計畫。Stellantis 表示「堅決否認增資的傳言」，且「沒有考慮增資」。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "automaker",
+     "汽車製造商"
+    ],
+    [
+     "rebound",
+     "反彈"
+    ],
+    [
+     "considering",
+     "考慮到"
+    ]
+   ]
+  },
   {
    "id": "N20261217-8b2bdf",
    "unit": "每日美國新聞",
@@ -1498,198 +1718,6 @@
     [
      "allocates",
      "分配"
-    ]
-   ]
-  },
-  {
-   "id": "N20261210-6eb2d7",
-   "unit": "每日美國新聞",
-   "date": "2026-12-10",
-   "title": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "en": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?. “I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-   "zh": "「我全職工作」：我今年 69 歲，每月收入 4,000 美元，負債 146,000 美元。我該如何恢復？“我的房屋淨值為 164,000 美元，並擁有一塊價值 60,000 美元的土地。”",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "debt",
-     "債務"
-    ]
-   ]
-  },
-  {
-   "id": "N20261210-986239",
-   "unit": "每日美國新聞",
-   "date": "2026-12-10",
-   "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
-   "en": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference. Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
-   "zh": "再加息一次，兩次還是三次？在凱文沃什 (Kevin Warsh) 的聯準會新聞發布會後，華爾街經濟學家出現了分歧。週四，在聯準會升息並指出明年還會升息兩次後，華爾街主要經濟學家對於如何應對聯準會主席凱文沃什的新聞發布會存在分歧。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "interest rates",
-     "利率"
-    ],
-    [
-     "wall street",
-     "華爾街"
-    ],
-    [
-     "rate hike",
-     "升息"
-    ],
-    [
-     "economists",
-     "經濟學家"
-    ]
-   ]
-  },
-  {
-   "id": "N20261210-076c73",
-   "unit": "每日美國新聞",
-   "date": "2026-12-10",
-   "title": "Tools to Measure the Economy Are Getting an Upgrade",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html",
-   "en": "Tools to Measure the Economy Are Getting an Upgrade. Most economic data is still produced using methods developed decades ago, but new approaches could make statistics more reliable.",
-   "zh": "衡量經濟的工具正在升級。大多數經濟數據仍然是使用幾十年前開發的方法產生的，但新方法可以使統計數據更加可靠。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "upgrade",
-     "升級"
-    ]
-   ]
-  },
-  {
-   "id": "N20261210-321740",
-   "unit": "每日美國新聞",
-   "date": "2026-12-10",
-   "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
-   "en": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China. Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
-   "zh": "Nvidia Saga 是歐洲與美國和中國關係的「遊戲規則改變者」。歐洲長期以來一直處於爭奪科技霸主地位的超級大國之中。現在，在美國鬆懈的證據加劇了人們的懷疑之際，它正在平衡自己的利益。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "amid",
-     "在……之際"
-    ]
-   ]
-  },
-  {
-   "id": "N20261210-9becf4",
-   "unit": "每日美國新聞",
-   "date": "2026-12-10",
-   "title": "Labor Department to release cost-of-living report",
-   "level": "NPR Economy",
-   "source": "NPR Economy",
-   "link": "https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-to-release-cost-of-living-report",
-   "en": "Labor Department to release cost-of-living report. A cost-of-living report from the Labor Department Thursday is expected to show prices are still climbing faster than most would like, and the Federal Reserve is once again raising interest rates.",
-   "zh": "勞工部將發布生活成本報告。勞工部週四發布的生活成本報告預計將顯示物價上漲速度仍快於大多數人的預期，聯準會將再次升息。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "cost of living",
-     "生活成本"
-    ],
-    [
-     "interest rates",
-     "利率"
-    ]
-   ]
-  },
-  {
-   "id": "N20261210-291992",
-   "unit": "每日美國新聞",
-   "date": "2026-12-10",
-   "title": "How the Fed's interest rate hike could affect consumer prices",
-   "level": "NPR Economy",
-   "source": "NPR Economy",
-   "link": "https://www.npr.org/2026/12/10/nx-s1-6070667/how-the-feds-interest-rate-hike-could-affect-consumer-prices",
-   "en": "How the Fed's interest rate hike could affect consumer prices. NPR's Steve Inskeep asks Claudia Sahm, chief economist at New Century Advisers, about consumer prices and the impact of the Federal Reserve's latest interest rate hike.",
-   "zh": "聯準會升息如何影響消費者價格。NPR 的 Steve Inskeep 向新世紀顧問公司 (New Century Advisers) 首席經濟學家 Claudia Sahm 詢問消費者價格和聯準會最近升息的影響。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "consumer prices",
-     "消費者物價"
-    ],
-    [
-     "interest rate",
-     "利率"
-    ],
-    [
-     "rate hike",
-     "升息"
-    ],
-    [
-     "the fed",
-     "聯準會"
-    ],
-    [
-     "economist",
-     "經濟學家"
-    ]
-   ]
-  },
-  {
-   "id": "N20261210-b65b4c",
-   "unit": "每日美國新聞",
-   "date": "2026-12-10",
-   "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
-   "en": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips. A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
-   "zh": "前超微銷售總監提起訴訟，聲稱他因舉報涉及輝達晶片的中國交易而被解僱。一名前銷售總監起訴了 Supermicro 和執行長梁朝偉，聲稱他在舉報可能涉及 Nvidia 晶片的出口違規行為後被解僱。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "chips",
-     "晶片"
-    ]
-   ]
-  },
-  {
-   "id": "N20261210-5faa94",
-   "unit": "每日美國新聞",
-   "date": "2026-12-10",
-   "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
-   "en": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks. \"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Assistant Director Jason Bilnoski told CNBC.",
-   "zh": "「機器速度」防禦：聯邦調查局警告稱，隨著人工智慧加速攻擊，駭客可以在三小時內發動攻擊。FBI 網路部門助理主任 Jason Bilnoski 告訴 CNBC：“能夠以機器速度進行防禦極其重要。”",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "strike",
-     "罷工"
     ]
    ]
   }

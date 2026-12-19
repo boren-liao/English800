@@ -1,6 +1,209 @@
 {
- "updated": "2026-12-18T01:28:41+00:00",
+ "updated": "2026-12-19T01:14:24+00:00",
  "items": [
+  {
+   "id": "N20261219-8c277d",
+   "unit": "每日美國新聞",
+   "date": "2026-12-19",
+   "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+   "en": "U.S. Adds Dozens of Companies to Trade Blacklist. The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
+   "zh": "美國將數十家公司列入貿易黑名單。川普政府因不監管人工智慧而面臨批評。出口受限對象47個。其中包括與捲入輝達醜聞的 Megaspeed 公司相關的公司。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "administration",
+     "政府（行政團隊）"
+    ],
+    [
+     "exports",
+     "出口"
+    ],
+    [
+     "scandal",
+     "醜聞"
+    ]
+   ]
+  },
+  {
+   "id": "N20261219-8faf35",
+   "unit": "每日美國新聞",
+   "date": "2026-12-19",
+   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "en": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?. “He’s promised to pay me back in full by the end of March.”",
+   "zh": "「我妻子認為我給他錢是愚蠢的」：我哥哥需要 2,000 美元給孩子們買聖誕禮物。我說是嗎？“他答應在三月底前全額還給我。”",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20261219-e5f7ec",
+   "unit": "每日美國新聞",
+   "date": "2026-12-19",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "en": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?. “I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+   "zh": "「這讓我徹夜難眠」：流氓人工智慧代理商會掏空我的銀行帳戶和畢生積蓄嗎？“我指的是銀行和其他機構受到網路攻擊，而不是我個人被騙。”",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "scam",
+     "詐騙"
+    ],
+    [
+     "institutions",
+     "機構"
+    ],
+    [
+     "personally",
+     "親自"
+    ],
+    [
+     "referring",
+     "指稱"
+    ]
+   ]
+  },
+  {
+   "id": "N20261219-a25011",
+   "unit": "每日美國新聞",
+   "date": "2026-12-19",
+   "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+   "en": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened. Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
+   "zh": "Colossal Biosciences 稱其重現了已滅絕的恐狼。這就是真正發生的事情。價值 100 億美元的新創公司 Colossal Biosciences 表示，它可以解決地球的滅絕危機。但它作為證據而設計的動物並不是該公司聲稱的那樣。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "extinction",
+     "滅絕"
+    ],
+    [
+     "engineered",
+     "工程化的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261219-f2748c",
+   "unit": "每日美國新聞",
+   "date": "2026-12-19",
+   "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "en": "Anthropic soars 12% to close above $2 trillion market cap for the first time. Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+   "zh": "Anthropic 股價飆漲 12%，市值首度突破 2 兆美元。Anthropic 在 11 月進行了創紀錄的 IPO，但在那斯達克上市後交易開局不利。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "market cap",
+     "市值"
+    ],
+    [
+     "soar",
+     "飆漲"
+    ]
+   ]
+  },
+  {
+   "id": "N20261219-48eee9",
+   "unit": "每日美國新聞",
+   "date": "2026-12-19",
+   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "en": "Micron offers year-end reassurance on AI buildout. But skepticism remains. Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+   "zh": "美光為人工智慧建設提供年終保證。但怀疑依然存在。美光預測本季的年收入將幾乎增加兩倍，並表示目前看不到放緩的跡象。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "slowdown",
+     "放緩"
+    ],
+    [
+     "revenue",
+     "營收"
+    ],
+    [
+     "year-over-year",
+     "同比"
+    ],
+    [
+     "reassurance",
+     "放心"
+    ]
+   ]
+  },
+  {
+   "id": "N20261219-a8f6f8",
+   "unit": "每日美國新聞",
+   "date": "2026-12-19",
+   "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+   "en": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend. Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+   "zh": "影評人嚴厲批評《復仇者聯盟：世界末日》。真正的考驗在首映週末之後到來。票房分析師表示，迪士尼和漫威的《復仇者聯盟：世界末日》受到了評論家的嚴厲批評，但這不會影響破紀錄的首周末票房。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "record-breaking",
+     "破紀錄的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261219-2d0b39",
+   "unit": "每日美國新聞",
+   "date": "2026-12-19",
+   "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+   "en": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound. Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
+   "zh": "與 Uber Eats 合作、Olive Garden 反彈，達頓餐廳 (Darden Restaurant) 股價上漲。Darden Restaurant 公佈第二財季同店銷售額成長 3%。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "partnership",
+     "合作關係"
+    ],
+    [
+     "rebound",
+     "反彈"
+    ],
+    [
+     "same-store",
+     "同店"
+    ]
+   ]
+  },
   {
    "id": "N20261218-053a88",
    "unit": "每日美國新聞",
@@ -1486,238 +1689,6 @@
     [
      "insurance",
      "保險"
-    ]
-   ]
-  },
-  {
-   "id": "N20261211-e311d3",
-   "unit": "每日美國新聞",
-   "date": "2026-12-11",
-   "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-   "en": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans. Principal Financial has disclosed a security incident that is disrupting access for a 401(k) holders at a growing list of companies.",
-   "zh": "隨著華爾街意識到網路事件導致數千名員工無法參與 401(k) 計劃，信安金融 (Principal Financial) 股價暴跌。信安金融揭露了一起安全事件，該事件正在中斷越來越多公司的 401(k) 持有人的訪問。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "tumble",
-     "下跌"
-    ],
-    [
-     "disrupting",
-     "擾亂"
-    ],
-    [
-     "employees",
-     "僱員"
-    ],
-    [
-     "disclosed",
-     "披露的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261211-0acfe4",
-   "unit": "每日美國新聞",
-   "date": "2026-12-11",
-   "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories",
-   "en": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow. Fundstrat’s Tom Lee says investors are wary of buying stocks due to worries about AI financing, a hawkish Federal Reserve, cyberattacks and parallels with 2018.",
-   "zh": "股票市場因「買家罷工」而下滑，歷史表明，95% 的勝率可能隨之而來。Fundstrat 的 Tom Lee 表示，由於擔心人工智慧融資、鷹派聯準會、網路攻擊以及與 2018 年的相似情況，投資者對購買股票持謹慎態度。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "investors",
-     "投資人"
-    ],
-    [
-     "strike",
-     "罷工"
-    ],
-    [
-     "cyberattacks",
-     "網路攻擊"
-    ],
-    [
-     "financing",
-     "融資"
-    ]
-   ]
-  },
-  {
-   "id": "N20261211-4d9bfa",
-   "unit": "每日美國新聞",
-   "date": "2026-12-11",
-   "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-   "en": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds. Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
-   "zh": "美國研究人員發現，邊境網路安全漏洞揭露了山姆·奧爾特曼、比爾·蓋茲和英國王室成員的護照資料。網路缺陷似乎使駭客能夠獲取數十名知名人士的護照掃描、生物識別數據和旅行記錄。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "cybersecurity",
-     "資安"
-    ],
-    [
-     "shortcomings",
-     "缺點"
-    ],
-    [
-     "high-profile",
-     "高調"
-    ],
-    [
-     "researcher",
-     "研究員"
-    ]
-   ]
-  },
-  {
-   "id": "N20261211-885537",
-   "unit": "每日美國新聞",
-   "date": "2026-12-11",
-   "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
-   "en": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste. There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
-   "zh": "印度和英國在蘇格蘭威士忌問題上陷入僵局。這是一個味道。印度是世界上最大的威士忌市場之一，儘管與英國達成了廣泛的貿易協議，但印度在烈酒關稅方面仍存在頑固的爭議。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "trade deal",
-     "貿易協定"
-    ],
-    [
-     "tariffs",
-     "關稅"
-    ]
-   ]
-  },
-  {
-   "id": "N20261211-45f744",
-   "unit": "每日美國新聞",
-   "date": "2026-12-11",
-   "title": "Since 2009, Even Buffett Didn’t Beat the Stock Market",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/11/business/buffett-stock-market-dividends-index-funds.html",
-   "en": "Since 2009, Even Buffett Didn’t Beat the Stock Market. When you include dividends, Berkshire Hathaway’s returns lagged those of S&P 500 index funds. No wonder the great investor recommended them.",
-   "zh": "自2009年以來，即使是巴菲特也未能戰勝股市。如果算上股息，波克夏海瑟威的報酬率落後標普 500 指數基金。難怪偉大的投資者推薦他們。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "investor",
-     "投資人"
-    ],
-    [
-     "dividend",
-     "股利"
-    ],
-    [
-     "recommended",
-     "受到推崇的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261211-03f81f",
-   "unit": "每日美國新聞",
-   "date": "2026-12-11",
-   "title": "Can the lessons of 1929 help us avert another economic crisis?",
-   "level": "NPR Business",
-   "source": "NPR Business",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
-   "en": "Can the lessons of 1929 help us avert another economic crisis?. The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025.",
-   "zh": "1929 年的經驗教訓能否幫助我們避免再次發生經濟危機？《紐約時報》金融專欄作家安德魯·羅斯·索金 (Andrew Ross Sorkin) 將 1929 年的股市崩盤與當今的經濟不確定性進行了比較。最初於 2025 年 12 月 10 日播出。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "uncertainty",
-     "不確定性"
-    ],
-    [
-     "financial",
-     "金融的"
-    ],
-    [
-     "columnist",
-     "專欄作家"
-    ],
-    [
-     "parallels",
-     "相似之處"
-    ]
-   ]
-  },
-  {
-   "id": "N20261211-b9765c",
-   "unit": "每日美國新聞",
-   "date": "2026-12-11",
-   "title": "Federal THC ban is a buzzkill for customers and businesses",
-   "level": "NPR Business",
-   "source": "NPR Business",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
-   "en": "Federal THC ban is a buzzkill for customers and businesses. A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles.",
-   "zh": "聯邦 THC 禁令對客戶和企業來說是一個打擊。一項針對含有大麻衍生 THC 的產品的新聯邦禁令正在生效，填補了一個漏洞，該漏洞創造了一個蓬勃發展的、多代人的大麻飲料和食品市場。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "generational",
-     "世代的"
-    ],
-    [
-     "hemp-derived",
-     "大麻衍生的"
-    ],
-    [
-     "businesses",
-     "企業"
-    ],
-    [
-     "containing",
-     "含有"
-    ]
-   ]
-  },
-  {
-   "id": "N20261211-cbdfdb",
-   "unit": "每日美國新聞",
-   "date": "2026-12-11",
-   "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
-   "en": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks. The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
-   "zh": "日產汽車將投資 14 億美元在美國工廠生產新型混合動力 SUV 和卡車。該計畫向田納西州的兩家工廠撥款 7 億美元，並向日產位於密西西比州坎頓的組裝廠撥款 7 億美元。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "allocates",
-     "分配"
     ]
    ]
   }

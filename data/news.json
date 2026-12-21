@@ -1,6 +1,209 @@
 {
- "updated": "2026-12-20T00:53:08+00:00",
+ "updated": "2026-12-21T01:13:22+00:00",
  "items": [
+  {
+   "id": "N20261221-89a14e",
+   "unit": "每日美國新聞",
+   "date": "2026-12-21",
+   "title": "SpaceX aborts Starship test flight due to fuel leak",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "en": "SpaceX aborts Starship test flight due to fuel leak. SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+   "zh": "SpaceX 因燃料外洩而中止星艦測試飛行。SpaceX 的一位代表表示，該公司在發現火箭地面推進劑系統有洩漏後，中止了發射嘗試。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "test flight",
+     "試飛"
+    ],
+    [
+     "representative",
+     "代表"
+    ],
+    [
+     "ground-side",
+     "地面側"
+    ],
+    [
+     "propellant",
+     "推進劑"
+    ]
+   ]
+  },
+  {
+   "id": "N20261221-8623b0",
+   "unit": "每日美國新聞",
+   "date": "2026-12-21",
+   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "en": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted. President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+   "zh": "委內瑞拉讓川普掌控他垂涎已久的石油。川普總統與委內瑞拉億萬富豪達成的一項非常規協議，使他更接近實現其長期以來一直追求的目標，即讓美國對外國石油擁有掌控權。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "billionaire",
+     "太子女"
+    ],
+    [
+     "long-sought",
+     "期待已久的"
+    ],
+    [
+     "unorthodox",
+     "非傳統的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261221-57af83",
+   "unit": "每日美國新聞",
+   "date": "2026-12-21",
+   "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
+   "en": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns. Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.",
+   "zh": "霍楚爾 (Hochul) 基於安全考量否決了插電式太陽能法案。紐約州州長凱西·霍楚爾 (Kathy Hochul) 成為第一位阻止一項已在 10 個州和哥倫比亞特區頒布的措施的州長。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20261221-a48c72",
+   "unit": "每日美國新聞",
+   "date": "2026-12-21",
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "en": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House. The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+   "zh": "在輝達醜聞爆發之際，參議院通過了人工智慧晶片出口管制法案，並將其送交眾議院。該法案包含備受關注的《AI 監督法案》、《晶片安全法案》和《MATCH 法案》的條文。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "scandal",
+     "醜聞"
+    ],
+    [
+     "amid",
+     "在……之際"
+    ]
+   ]
+  },
+  {
+   "id": "N20261221-bdf779",
+   "unit": "每日美國新聞",
+   "date": "2026-12-21",
+   "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+   "en": "How Micron morphed into one of America’s biggest moneymakers — in three charts. Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+   "zh": "透過三張圖表，瞭解美光如何轉型成為美國最賺錢的公司之一。在標普 500 指數成分股中，明年只有輝達 (Nvidia) 的營業利潤預計將超過美光 (Micron)。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "profit",
+     "利潤"
+    ],
+    [
+     "moneymakers",
+     "賺錢高手"
+    ],
+    [
+     "operating",
+     "運作"
+    ]
+   ]
+  },
+  {
+   "id": "N20261221-18d6c1",
+   "unit": "每日美國新聞",
+   "date": "2026-12-21",
+   "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+   "en": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?. All investors want for Christmas is to break even in December.",
+   "zh": "股市能否創造出 18 年來未曾見過的聖誕奇蹟？所有投資者在聖誕節的唯一願望就是 12 月能損益兩平。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "investors",
+     "投資人"
+    ]
+   ]
+  },
+  {
+   "id": "N20261221-7f241d",
+   "unit": "每日美國新聞",
+   "date": "2026-12-21",
+   "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+   "en": "Airlines bet on the rich like never before to fuel profits for years to come. Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+   "zh": "航空公司前所未有地將賭注押在富人身上，以期在未來數年內創造利潤。包括聯合航空 (United) 和達美航空 (Delta) 在內的航空公司表示，豪華客艙是未來穩定獲利的關鍵。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "airlines",
+     "航空公司"
+    ],
+    [
+     "profits",
+     "利潤"
+    ]
+   ]
+  },
+  {
+   "id": "N20261221-f98a6c",
+   "unit": "每日美國新聞",
+   "date": "2026-12-21",
+   "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+   "en": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel. Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
+   "zh": "機場航廈比以往任何時候都更漂亮，但延誤和擁擠現象仍持續困擾著航空旅行。從東岸到西岸，各地的機場正在進行數十億美元的改造工程，但延誤、擁擠和壅塞的情況仍持續阻礙著航空旅行。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "multibillion-dollar",
+     "數十億美元"
+    ],
+    [
+     "congestion",
+     "堵塞"
+    ],
+    [
+     "terminals",
+     "終端"
+    ],
+    [
+     "beautiful",
+     "漂亮"
+    ]
+   ]
+  },
   {
    "id": "N20261220-7a559e",
    "unit": "每日美國新聞",
@@ -1498,202 +1701,6 @@
     [
      "crypto",
      "加密貨幣"
-    ]
-   ]
-  },
-  {
-   "id": "N20261213-6e1bd2",
-   "unit": "每日美國新聞",
-   "date": "2026-12-13",
-   "title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
-   "en": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap. U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
-   "zh": "愛爾蘭的經濟快速成長凸顯出經濟適用住宅的缺口。美國企業帶動了經濟和移民的蓬勃發展，導致愛爾蘭領導人忙於填補住房、道路和其他基礎建設方面的缺口。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "infrastructure",
-     "基礎設施"
-    ],
-    [
-     "housing",
-     "住房"
-    ],
-    [
-     "immigration",
-     "移民官"
-    ]
-   ]
-  },
-  {
-   "id": "N20261213-c56e6a",
-   "unit": "每日美國新聞",
-   "date": "2026-12-13",
-   "title": "The Lavish Company Holiday Party Is Back. $20,000 Tuna Anyone?",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
-   "en": "The Lavish Company Holiday Party Is Back. $20,000 Tuna Anyone?. Larger and more expensive parties fit into a wider spending trend.",
-   "zh": "奢華的公司假日派對又回來了。有人要吃 2 萬美元的鮪魚嗎？規模更大、花費更高的派對符合更廣泛的消費趨勢。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "expensive",
-     "貴"
-    ]
-   ]
-  },
-  {
-   "id": "N20261213-5ed88d",
-   "unit": "每日美國新聞",
-   "date": "2026-12-13",
-   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "en": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?. “This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-   "zh": "我今年 55 歲，繼承了一筆 85 萬美元的 IRA，我的房子還有 30 萬美元的貸款，利率為 5.5%。我應該還清房貸嗎？「我知道這是一個幸福的煩惱，但我不想錯過這個機會。」",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "pay off",
-     "還清；有回報"
-    ],
-    [
-     "mortgage",
-     "房貸"
-    ],
-    [
-     "inherit",
-     "繼承"
-    ]
-   ]
-  },
-  {
-   "id": "N20261213-7264a0",
-   "unit": "每日美國新聞",
-   "date": "2026-12-13",
-   "title": "How poetry can help you when you have a beauty emergency",
-   "level": "NPR Business",
-   "source": "NPR Business",
-   "link": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
-   "en": "How poetry can help you when you have a beauty emergency. NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
-   "zh": "當您遇到美容方面的緊急情況時，詩歌能如何幫助您。美國國家公共廣播電台 (NPR) 的 Felix Contreras 與 WBUR 節目《You Could Make This Beautiful》的共同主持人 Maggie Smith 對談，該節目是一檔透過詩歌讓生活更美好的播客。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "emergency",
-     "緊急"
-    ],
-    [
-     "beautiful",
-     "漂亮"
-    ]
-   ]
-  },
-  {
-   "id": "N20261213-310ed5",
-   "unit": "每日美國新聞",
-   "date": "2026-12-13",
-   "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-   "en": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?. “I finally decided on two separate brokerage accounts.”",
-   "zh": "我打算在孫子女滿 25 歲時給他們一筆錢，剩下的錢則在我過世後再給他們。這是一個好計畫嗎？「我最終決定開設兩個獨立的經紀帳戶。」",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "grandkids",
-     "孫子女"
-    ],
-    [
-     "brokerage",
-     "經紀"
-    ]
-   ]
-  },
-  {
-   "id": "N20261213-67d285",
-   "unit": "每日美國新聞",
-   "date": "2026-12-13",
-   "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-   "en": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go. Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
-   "zh": "亞馬遜的 Fauna 希望打造「適合每個人的機器人」。其人形機器人仍有待改進。Fauna Robotics 執行長羅伯·柯克倫 (Rob Cochran) 表示，該公司的「北極星」目標是讓每個家庭都擁有一台機器人。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "humanoids",
-     "人形機器人"
-    ]
-   ]
-  },
-  {
-   "id": "N20261213-9d3677",
-   "unit": "每日美國新聞",
-   "date": "2026-12-13",
-   "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
-   "en": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres. As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
-   "zh": "「沙丘日」電影票要價 300 美元？在《復仇者聯盟》和《沙丘》首映前，電影轉售票券的數量激增。隨著《復仇者聯盟：末日之戰》和《沙丘：第三部》上映在即，越來越多影迷開始轉向轉售網站尋找座位。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "turn to",
-     "轉向（求助）"
-    ],
-    [
-     "surge",
-     "飆升"
-    ],
-    [
-     "anticipation",
-     "預期"
-    ],
-    [
-     "moviegoers",
-     "電影觀眾"
-    ]
-   ]
-  },
-  {
-   "id": "N20261213-cad222",
-   "unit": "每日美國新聞",
-   "date": "2026-12-13",
-   "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
-   "en": "Why the largest used car auction in the U.S. isn't worried about Carvana. Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
-   "zh": "為什麼美國最大的中古車拍賣公司不擔心 Carvana？2026 年，將有近 1,200 萬輛中古車透過拍賣會進行交易。業界龍頭 Manheim 正在投資以抵禦競爭對手。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "investing",
-     "投資"
     ]
    ]
   }

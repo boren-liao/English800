@@ -1,6 +1,222 @@
 {
- "updated": "2026-12-21T01:13:22+00:00",
+ "updated": "2026-12-22T03:18:28+00:00",
  "items": [
+  {
+   "id": "N20261222-e05ea3",
+   "unit": "每日美國新聞",
+   "date": "2026-12-22",
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "en": "Is it fair to ask a family member for a loan right before Christmas?. “I participate in a 12-step program and enabling is something we don’t do.”",
+   "zh": "在聖誕節前夕向家人借錢，這樣合理嗎？「我參加了一個 12 步驟計畫，而縱容是我們不會做的事情。」",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "loan",
+     "貸款"
+    ],
+    [
+     "participate",
+     "參"
+    ]
+   ]
+  },
+  {
+   "id": "N20261222-169822",
+   "unit": "每日美國新聞",
+   "date": "2026-12-22",
+   "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
+   "en": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes. A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
+   "zh": "休息時間減少，值夜班次數增加：住院醫師對擬議的班表變更感到擔憂。一個在全國範圍內制定住院醫師計畫標準的團體提議取消一些排班保障。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "protections",
+     "保障"
+    ],
+    [
+     "nationwide",
+     "全國各地"
+    ],
+    [
+     "scheduling",
+     "調度"
+    ],
+    [
+     "standards",
+     "標準"
+    ]
+   ]
+  },
+  {
+   "id": "N20261222-944e8f",
+   "unit": "每日美國新聞",
+   "date": "2026-12-22",
+   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "en": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents. It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+   "zh": "亞馬遜與 Instinct 達成 AI 購物協議，結束對外部代理商的禁令。這標誌著亞馬遜的一個重大轉變，該公司先前曾封鎖所有外部 AI 代理程式存取其網站。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "strike",
+     "罷工"
+    ],
+    [
+     "accessing",
+     "存取中"
+    ]
+   ]
+  },
+  {
+   "id": "N20261222-5703a1",
+   "unit": "每日美國新聞",
+   "date": "2026-12-22",
+   "title": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html",
+   "en": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays. CNBC’s Jim Cramer said Cisco Systems and Arista Networks are compelling cybersecurity plays.",
+   "zh": "「一石二鳥」——Cramer 表示，這兩檔網路股同時也是網路安全股。CNBC 的 Jim Cramer 表示，思科系統 (Cisco Systems) 和 Arista Networks 是極具吸引力的網路安全股。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "cybersecurity",
+     "資安"
+    ],
+    [
+     "networking",
+     "網路"
+    ],
+    [
+     "compelling",
+     "令人信服的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261222-616d3a",
+   "unit": "每日美國新聞",
+   "date": "2026-12-22",
+   "title": "Merger of two banks creates largest Black-owned bank in the U.S.",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6065224/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s",
+   "en": "Merger of two banks creates largest Black-owned bank in the U.S. A recent merger created the largest Black-owned bank in the country. Officials say it will still serve small businesses and underserved communities.",
+   "zh": "兩家銀行合併，成立美國最大的黑人所有銀行。最近的一起合併案催生了全美最大的黑人所有銀行。官員表示，該銀行仍將為小型企業和服務不足的社區提供服務。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "merger",
+     "合併"
+    ],
+    [
+     "underserved",
+     "服務不足"
+    ],
+    [
+     "communities",
+     "共榮社區"
+    ],
+    [
+     "businesses",
+     "事業"
+    ]
+   ]
+  },
+  {
+   "id": "N20261222-e6d783",
+   "unit": "每日美國新聞",
+   "date": "2026-12-22",
+   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "en": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?. “If they can afford a $1,000 dog, they don’t need my help.”",
+   "zh": "我為姪子存了 5,000 美元到 529 教育儲蓄計畫中，後來他媽媽領養了一隻要價 1,000 美元的狗。我該報復嗎？「如果他們買得起一隻 1,000 美元的狗，就不需要我的幫助。」",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "afford",
+     "負擔得起"
+    ],
+    [
+     "retaliate",
+     "報應"
+    ]
+   ]
+  },
+  {
+   "id": "N20261222-a60a74",
+   "unit": "每日美國新聞",
+   "date": "2026-12-22",
+   "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+   "en": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children. Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.",
+   "zh": "埃隆·馬斯克 (Elon Musk) 和 SpaceX 向川普的兒童基金帳戶捐贈 200 億美元。全球首富伊隆·馬斯克 (Elon Musk) 即將捐出其公司股份，作為對川普兒童基金的鉅額慈善捐款。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "contributing",
+     "貢獻譯文"
+    ],
+    [
+     "charitable",
+     "慈善的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261222-e78fd2",
+   "unit": "每日美國新聞",
+   "date": "2026-12-22",
+   "title": "Capital One to buy Cars.com for about $993 million",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "en": "Capital One to buy Cars.com for about $993 million. The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+   "zh": "Capital One 將以約 9.93 億美元的價格收購 Cars.com。這項收購將使 Capital One Auto 的產品組合擴展至 Auto Navigator 和 Dealer Navigator 之外。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "acquisition",
+     "收購"
+    ],
+    [
+     "portfolio",
+     "投資組合"
+    ],
+    [
+     "expand",
+     "擴張"
+    ]
+   ]
+  },
   {
    "id": "N20261221-89a14e",
    "unit": "每日美國新聞",
@@ -1478,229 +1694,6 @@
     [
      "effective",
      "有效的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261214-fa0c4f",
-   "unit": "每日美國新聞",
-   "date": "2026-12-14",
-   "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
-   "en": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise. All five principal-bearing classes of the $430 million commercial property bond backed by the Destiny USA mall in Syracuse were wiped out by its developer, Pyramid Management Group.",
-   "zh": "債券的 AAA 級部分理應是華爾街最安全的投資。一家經營不善的雪城購物中心卻證明了事實並非如此。由雪城 Destiny USA 購物中心擔保的 4.3 億美元商業不動產債券，其所有五個本金擔保類別均被開發商 Pyramid Management Group 清算。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "backed by",
-     "由……支持"
-    ],
-    [
-     "bond",
-     "債券"
-    ],
-    [
-     "principal-bearing",
-     "本金計息"
-    ],
-    [
-     "struggling",
-     "苦苦掙扎"
-    ]
-   ]
-  },
-  {
-   "id": "N20261214-e9a799",
-   "unit": "每日美國新聞",
-   "date": "2026-12-14",
-   "title": "Microsoft president warns lack of public trust could hold back AI innovation",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
-   "en": "Microsoft president warns lack of public trust could hold back AI innovation. Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
-   "zh": "微軟總裁警告，缺乏公眾信任可能會阻礙人工智慧的創新。微軟的布萊德·史密斯 (Brad Smith) 敦促國會加快制定人工智慧保障措施，並警告安全風險可能會損害公眾信任，阻礙創新。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "innovation",
-     "創新"
-    ],
-    [
-     "undermine",
-     "影響"
-    ]
-   ]
-  },
-  {
-   "id": "N20261214-29ec41",
-   "unit": "每日美國新聞",
-   "date": "2026-12-14",
-   "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-   "en": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates. Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
-   "zh": "分析師表示，隨著同業下調獲利預測，Nvidia 應該為晶片產業著想，下調其財測。Nvidia 將 2027 年營收成長預測從 75% 下調至 55% 至 60% 之間，可能會重塑投資者的預期，並有助於晶片類股觸底。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "earnings",
-     "獲利；財報"
-    ],
-    [
-     "forecast",
-     "預測"
-    ],
-    [
-     "investor",
-     "投資人"
-    ],
-    [
-     "guidance",
-     "財測"
-    ],
-    [
-     "revenue",
-     "營收"
-    ]
-   ]
-  },
-  {
-   "id": "N20261214-ce3c39",
-   "unit": "每日美國新聞",
-   "date": "2026-12-14",
-   "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-   "en": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi. Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
-   "zh": "稀土短缺使川普與習近平的會晤更具風險。在中國，部分金屬的價格飆升至原先的 100 倍以上，供應中斷可能會威脅到輝達 (Nvidia) 先進晶片的生產。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "shortage",
-     "短缺"
-    ],
-    [
-     "chips",
-     "晶片"
-    ],
-    [
-     "stake",
-     "持股"
-    ],
-    [
-     "soar",
-     "飆漲"
-    ]
-   ]
-  },
-  {
-   "id": "N20261214-6580a2",
-   "unit": "每日美國新聞",
-   "date": "2026-12-14",
-   "title": "31.5 Million Nutribullet Blenders Are Recalled After Reports of Cuts and Burns",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/13/business/nutribullet-blender-recall.html",
-   "en": "31.5 Million Nutribullet Blenders Are Recalled After Reports of Cuts and Burns. Capital Brands is recalling Nutribullet 600 and 900 series blenders after more than 300 reports of consumers being injured, officials said on Thursday.",
-   "zh": "在接獲割傷和灼傷的報告後，3,150 萬台 Nutribullet 攪拌機被召回。官員週四表示，在接獲超過 300 起消費者受傷的報告後，Capital Brands 正召回 Nutribullet 600 和 900 系列的果汁機。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "recalling",
-     "召回"
-    ],
-    [
-     "consumers",
-     "進行銷售"
-    ]
-   ]
-  },
-  {
-   "id": "N20261214-9fa6bc",
-   "unit": "每日美國新聞",
-   "date": "2026-12-14",
-   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-   "en": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it. “My wife loves it and calls it her happy place.”",
-   "zh": "15 年前，我和妻子在橘郡買了一棟海邊房屋。以下是我後悔的原因。「我太太很喜歡這裡，說這裡是她的快樂天堂。」",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": []
-  },
-  {
-   "id": "N20261214-480ef2",
-   "unit": "每日美國新聞",
-   "date": "2026-12-14",
-   "title": "AI is changing how shoppers find gifts this holiday season",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
-   "en": "AI is changing how shoppers find gifts this holiday season. As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.",
-   "zh": "在今年的節慶假期，AI 正在改變購物者尋找禮物的方式。隨著越來越多消費者使用人工智慧購物，他們與零售商及其產品的互動方式正在發生變化。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "artificial intelligence",
-     "人工智慧"
-    ],
-    [
-     "holiday season",
-     "假期購物季"
-    ],
-    [
-     "retailers",
-     "零售商"
-    ],
-    [
-     "shopper",
-     "購物者"
-    ]
-   ]
-  },
-  {
-   "id": "N20261214-fa9b91",
-   "unit": "每日美國新聞",
-   "date": "2026-12-14",
-   "title": "Crypto and private equity could come to your 401(k) under new Labor Department rule",
-   "level": "NPR Economy",
-   "source": "NPR Economy",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6069511/crypto-and-private-equity-could-come-to-your-401k-under-new-labor-department-rule",
-   "en": "Crypto and private equity could come to your 401(k) under new Labor Department rule. The Department of Labor has lowered the guardrails that have kept riskier private assets out of employees' retirement accounts.",
-   "zh": "根據美國勞工部的最新規定，加密貨幣與私募股權可能納入您的 401(k) 退休計畫。美國勞工部已放寬先前為防止風險較高的私人資產進入員工退休帳戶而設的防護措施。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "private equity",
-     "私募股權"
-    ],
-    [
-     "retirement",
-     "退休"
-    ],
-    [
-     "crypto",
-     "加密貨幣"
     ]
    ]
   }

@@ -1,6 +1,214 @@
 {
- "updated": "2026-12-22T03:18:28+00:00",
+ "updated": "2026-12-23T02:15:07+00:00",
  "items": [
+  {
+   "id": "N20261223-6525bf",
+   "unit": "每日美國新聞",
+   "date": "2026-12-23",
+   "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+   "en": "Chip Export Bills Could Reorder Trade and Risk Retaliation. Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
+   "zh": "晶片出口票據可能會重新排序貿易和風險報復。國會批准人工智慧晶片管制導致全球半導體股票下滑，並招致中國和一些盟友的批評。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "semiconductor",
+     "半導體"
+    ],
+    [
+     "criticism",
+     "批評"
+    ]
+   ]
+  },
+  {
+   "id": "N20261223-4edb1f",
+   "unit": "每日美國新聞",
+   "date": "2026-12-23",
+   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "en": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?. “We’re both married, and over the decades we’ve raised children.”",
+   "zh": "我 35 年的朋友非常關心別人的房貸和房子。我該結束這段友誼嗎？“我們都結婚了，幾十年來我們養育了孩子。”",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "mortgage",
+     "房貸"
+    ],
+    [
+     "friendship",
+     "友誼"
+    ]
+   ]
+  },
+  {
+   "id": "N20261223-d50fb8",
+   "unit": "每日美國新聞",
+   "date": "2026-12-23",
+   "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+   "en": "Bitcoin rallies after Anthropic research appears to temper quantum jitters. Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+   "zh": "人類研究似乎緩解了量子恐慌後，比特幣上漲。克勞德背後的公司的調查結果似乎緩解了投資者的擔憂，即人工智慧的進步可能會使比特幣網路容易受到駭客攻擊。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "investor",
+     "投資人"
+    ],
+    [
+     "bitcoin",
+     "比特幣"
+    ],
+    [
+     "rally",
+     "大漲；反彈"
+    ]
+   ]
+  },
+  {
+   "id": "N20261223-754f00",
+   "unit": "每日美國新聞",
+   "date": "2026-12-23",
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "en": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?. “Her employer does not offer any retirement plan.”",
+   "zh": "我的女兒 39 歲，收入 115,000 美元，免租金居住，並有 30,000 美元用於退休。追趕還來得及嗎？“她的雇主不提供任何退休計劃。”",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "retirement",
+     "退休"
+    ],
+    [
+     "rent-free",
+     "免租"
+    ]
+   ]
+  },
+  {
+   "id": "N20261223-a9f709",
+   "unit": "每日美國新聞",
+   "date": "2026-12-23",
+   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+   "en": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids. CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+   "zh": "吉姆·克萊默 (Jim Cramer) 表示，這 5 隻股票可以成為送給孩子的精美聖誕禮物。CNBC 的 Jim Cramer 推薦了五隻股票，讓您的孩子在今年聖誕節購買並持有多年：SpaceX、Anthropic、禮來公司、亞馬遜和蘋果。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "recommended",
+     "受到推崇的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261223-e50729",
+   "unit": "每日美國新聞",
+   "date": "2026-12-23",
+   "title": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html",
+   "en": "Paul McGuinness Has Died. He Made U2 a Rock Colossus. As the band’s manager, he negotiated unusual, artist-friendly deals that helped turn the stadium-rattling group into a global enterprise.",
+   "zh": "保羅·麥吉尼斯去世。他讓 U2 成為搖滾巨星。作為樂團的經理，他談判了一些不尋常的、對藝術家友好的交易，幫助將這個在體育場引起轟動的樂團變成了一家全球性企業。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "rattle",
+     "使不安"
+    ],
+    [
+     "artist-friendly",
+     "藝術家友善的"
+    ],
+    [
+     "negotiated",
+     "協商的"
+    ],
+    [
+     "enterprise",
+     "企業"
+    ]
+   ]
+  },
+  {
+   "id": "N20261223-8d5ddc",
+   "unit": "每日美國新聞",
+   "date": "2026-12-23",
+   "title": "Nvidia to hire first-ever compliance officer after scandal",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
+   "en": "Nvidia to hire first-ever compliance officer after scandal. Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's {hwahngz} leadership into question?",
+   "zh": "醜聞發生後，輝達將聘請首位合規官。輝達表示正在招募首位合規官。新進員工是否有助於防止黃仁勳 (Jensen Huang) 的領導力受到質疑的問題？",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "scandal",
+     "醜聞"
+    ],
+    [
+     "hiring",
+     "招募"
+    ],
+    [
+     "first-ever",
+     "有史以來第一次"
+    ],
+    [
+     "compliance",
+     "遵守"
+    ]
+   ]
+  },
+  {
+   "id": "N20261223-8bb967",
+   "unit": "每日美國新聞",
+   "date": "2026-12-23",
+   "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+   "en": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik. Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
+   "zh": "康卡斯特聯合執行長 Brian Roberts 將把 Versant 股份出售給投資者 Len Blavatnik。Len Blavatnik 的 AI Media Investments 將擁有該媒體公司 33.3% 的投票權。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "investor",
+     "投資人"
+    ],
+    [
+     "stake",
+     "持股"
+    ]
+   ]
+  },
   {
    "id": "N20261222-e05ea3",
    "unit": "每日美國新聞",

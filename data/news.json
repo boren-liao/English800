@@ -1,6 +1,209 @@
 {
- "updated": "2026-12-23T02:15:07+00:00",
+ "updated": "2026-12-24T02:36:13+00:00",
  "items": [
+  {
+   "id": "N20261224-29ecdc",
+   "unit": "每日美國新聞",
+   "date": "2026-12-24",
+   "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+   "en": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China. Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.",
+   "zh": "在與中國的貿易摩擦中，美國企業正尋求新的稀土資源。礦業公司和製造商正競相開發國內關鍵礦產資源，以避免捲入中美貿易爭端。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "amid",
+     "在……之際"
+    ],
+    [
+     "manufacturers",
+     "製造商"
+    ],
+    [
+     "entangled",
+     "糾纏不清"
+    ]
+   ]
+  },
+  {
+   "id": "N20261224-bbb76e",
+   "unit": "每日美國新聞",
+   "date": "2026-12-24",
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "en": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?. “I have no other income beyond Social Security, which I started receiving at 62.”",
+   "zh": "「我不是華倫．巴菲特」：我剛剛以 250 萬美元的價格賣掉了一棟房產。我該如何取代每年 15 萬美元的租金收入？「除了 62 歲開始領取的社會保險金之外，我沒有其他收入。」",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "receiving",
+     "接收:"
+    ]
+   ]
+  },
+  {
+   "id": "N20261224-7e0a40",
+   "unit": "每日美國新聞",
+   "date": "2026-12-24",
+   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+   "en": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses. Bitmine is down about 51% this year, while ether is down 48%.",
+   "zh": "在股價與以太幣大幅下跌之際，Tom Lee 為 Bitmine 的 1.88 億美元薪酬方案辯護。今年比特幣下跌約 51%，以太幣則下跌 48%。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20261224-6e8316",
+   "unit": "每日美國新聞",
+   "date": "2026-12-24",
+   "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+   "en": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children. Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
+   "zh": "Inside India 新聞通訊：全球最大的數位市場之一正採取行動，以限制兒童使用社群媒體和人工智慧。專家警告，擬議的準則可能與《數位個人資料保護法》對兒童資料的處罰相一致。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "newsletter",
+     "電子報"
+    ],
+    [
+     "guidelines",
+     "指南"
+    ],
+    [
+     "penalties",
+     "處罰"
+    ]
+   ]
+  },
+  {
+   "id": "N20261224-3a37e2",
+   "unit": "每日美國新聞",
+   "date": "2026-12-24",
+   "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
+   "level": "NPR Economy",
+   "source": "NPR Economy",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
+   "en": "Despite higher inflation than expected, experts say economy is growing at healthy clip. A new report shows inflation in November was somewhat hotter than forecasters had expected. The Federal Reserve is expected to respond by raising interest rates again next month.",
+   "zh": "儘管通貨膨脹高於預期，但專家表示經濟正在穩健成長。一份新報告顯示，11 月的通貨膨脹率略高於預測者的預期。預計聯準會將在下個月再次升息以因應此情況。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "interest rates",
+     "利率"
+    ],
+    [
+     "inflation",
+     "通貨膨脹"
+    ],
+    [
+     "forecasters",
+     "預測人員"
+    ]
+   ]
+  },
+  {
+   "id": "N20261224-bdfec1",
+   "unit": "每日美國新聞",
+   "date": "2026-12-24",
+   "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+   "en": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks. A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.",
+   "zh": "隨著川普簽署農業法案成為法律，該法案對食品雜貨類股構成利多。川普總統簽署成為法律的五年期農業法案似乎有助於連鎖超市和其他食品零售商，因為該法案延遲了將更多補充營養援助計畫 (SNAP) 的成本轉嫁給各州的計畫。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "retailers",
+     "零售商"
+    ],
+    [
+     "five-year",
+     "五年"
+    ]
+   ]
+  },
+  {
+   "id": "N20261224-1478b2",
+   "unit": "每日美國新聞",
+   "date": "2026-12-24",
+   "title": "What to know about the affiliate link economy behind gift guide revenue and shop slop",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6085763/what-to-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop",
+   "en": "What to know about the affiliate link economy behind gift guide revenue and shop slop. If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
+   "zh": "關於禮物指南收入和購物狂潮背後的聯盟行銷連結經濟，有哪些需要知道的事。如果禮物指南似乎越來越多，而且越來越昂貴，我們想向您介紹禮物指南收入和購物狂潮背後的聯盟行銷連結經濟。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "revenue",
+     "營收"
+    ],
+    [
+     "proliferating",
+     "激增"
+    ],
+    [
+     "affiliate",
+     "關聯公司"
+    ],
+    [
+     "expensive",
+     "貴"
+    ]
+   ]
+  },
+  {
+   "id": "N20261224-0ed7df",
+   "unit": "每日美國新聞",
+   "date": "2026-12-24",
+   "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+   "en": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use. Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
+   "zh": "SpaceX 表示，由於烏克蘭使用無人機，因此限制了 Starlink 的服務。伊隆·馬斯克 (Elon Musk) 的火箭公司承認，在發現其衛星網路服務被用於部署軍用無人機後，該公司對烏克蘭使用該服務設定了限制。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "acknowledged",
+     "已確認"
+    ],
+    [
+     "discovering",
+     "探索"
+    ],
+    [
+     "satellite",
+     "衛星地圖"
+    ]
+   ]
+  },
   {
    "id": "N20261223-6525bf",
    "unit": "每日美國新聞",
@@ -1472,436 +1675,6 @@
     [
      "religious",
      "宗教"
-    ]
-   ]
-  },
-  {
-   "id": "N20261216-08f026",
-   "unit": "每日美國新聞",
-   "date": "2026-12-16",
-   "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
-   "en": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so. The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected two or possibly three more increases next year.",
-   "zh": "紐約聯準會銀行主席約翰威廉斯剛剛向央行伸出了援手嗎？高盛是這麼認為的。在華爾街的競爭對手中，高盛經濟團隊幾乎是唯一堅持聯準會明年只會升息一次的人，儘管聯準會自己的成員預計明年還會升息兩次或三次。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "interest rates",
-     "利率"
-    ],
-    [
-     "economics",
-     "經濟學"
-    ],
-    [
-     "insisting",
-     "堅持"
-    ],
-    [
-     "projected",
-     "預計的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261216-85ab35",
-   "unit": "每日美國新聞",
-   "date": "2026-12-16",
-   "title": "Despite near-record taxpayer subsidies, farmers scrape by",
-   "level": "NPR Economy",
-   "source": "NPR Economy",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
-   "en": "Despite near-record taxpayer subsidies, farmers scrape by. Federal farm subsidies hit near-record levels this year, accounting for more than a third of farm income. Farmers say the payments didn't make up for money lost over President Trump's foreign policy.",
-   "zh": "儘管納稅人的補貼接近創紀錄水平，農民們還是勉強度日。聯邦農業補貼今年達到接近歷史最高水平，佔農業收入的三分之一以上。農民表示，這些款項並不能彌補川普總統外交政策造成的資金損失。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "subsidies",
-     "補貼"
-    ],
-    [
-     "near-record",
-     "接近記錄"
-    ],
-    [
-     "accounting",
-     "會計"
-    ]
-   ]
-  },
-  {
-   "id": "N20261216-854bd8",
-   "unit": "每日美國新聞",
-   "date": "2026-12-16",
-   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-   "en": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say. Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-   "zh": "消息人士稱，輝達的黃承認與更多外國人有染。消息人士稱，輝達執行長黃仁勳披露了與至少兩名女性的性關係，其中一名來自斯洛維尼亞，至少一名來自台灣。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "relationships",
-     "關係"
-    ],
-    [
-     "nationals",
-     "國民"
-    ],
-    [
-     "disclosed",
-     "披露的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261216-705e30",
-   "unit": "每日美國新聞",
-   "date": "2026-12-16",
-   "title": "The U.S. Has the Chips but China Controls the Robots",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
-   "en": "The U.S. Has the Chips but China Controls the Robots. In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.",
-   "zh": "美國擁有晶片，但中國控制機器人。在供應鏈武器化的世界中，各國正在尋找下一個他們可以控制的技術瓶頸。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "supply chain",
-     "供應鏈"
-    ],
-    [
-     "chips",
-     "晶片"
-    ],
-    [
-     "technological",
-     "技術性的"
-    ],
-    [
-     "weaponized",
-     "武器化"
-    ]
-   ]
-  },
-  {
-   "id": "N20261216-622edb",
-   "unit": "每日美國新聞",
-   "date": "2026-12-16",
-   "title": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
-   "en": "MacKenzie Scott Gives Record $1 Billion to Feeding America. The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.",
-   "zh": "麥肯齊·斯科特 (MacKenzie Scott) 向 Feeding America 捐贈了創紀錄的 10 億美元。這位慈善家的捐款是飢餓救濟和糧食救援組織有史以來收到的最大一筆捐款，該組織對糧食援助的需求不斷增加。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "philanthropist",
-     "慈善家"
-    ],
-    [
-     "organization",
-     "組織"
-    ],
-    [
-     "assistance",
-     "協助"
-    ]
-   ]
-  },
-  {
-   "id": "N20261216-2ab44e",
-   "unit": "每日美國新聞",
-   "date": "2026-12-16",
-   "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-   "en": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang. Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-   "zh": "川普表示，他與習近平就針對輝達執行長黃仁勳的指控進行了交談。川普表示，他與習近平討論了針對輝達執行長黃仁勳的指控，並指責這一爭議損害了美國經濟。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "allegations",
-     "指控"
-    ],
-    [
-     "controversy",
-     "爭議"
-    ],
-    [
-     "discussed",
-     "討論過"
-    ]
-   ]
-  },
-  {
-   "id": "N20261216-8bea01",
-   "unit": "每日美國新聞",
-   "date": "2026-12-16",
-   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "en": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?. ‘I left the jewelry box at my father’s house for personal reasons’",
-   "zh": "我已故的母親十年前答應給我她的珠寶。現在我姐姐想要證明它是我的。我能做些什麼？ 。“出於個人原因，我把珠寶盒留在了父親家裡”",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": []
-  },
-  {
-   "id": "N20261216-7e13db",
-   "unit": "每日美國新聞",
-   "date": "2026-12-16",
-   "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-   "en": "UnitedHealth issues mixed 2027 outlook as it works on turnaround. UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
-   "zh": "聯合健康集團在努力轉虧為盈之際，發布了喜憂參半的 2027 年展望。聯合健康保險 (UnitedHealth) 在周三投資者日之前發布了 2027 年指引。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "investor",
-     "投資人"
-    ],
-    [
-     "guidance",
-     "財測"
-    ],
-    [
-     "outlook",
-     "展望"
-    ]
-   ]
-  },
-  {
-   "id": "N20261216-8e6869",
-   "unit": "每日美國新聞",
-   "date": "2026-12-16",
-   "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
-   "en": "Layoff and buyout packages are shrinking: How workers can negotiate better terms. As companies increase use of buyouts and reduce severance, workers need to know what is realistic to negotiate, and what they probably can't in an exit.",
-   "zh": "裁員和買斷方案正在縮減：工人如何協商更好的條款。隨著公司越來越多地採用買斷方式並減少遣散費，員工需要知道什麼是可以現實地談判的，什麼是他們可能無法退出的。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "layoff",
-     "裁員"
-    ],
-    [
-     "shrinking",
-     "縮小"
-    ],
-    [
-     "negotiate",
-     "談判"
-    ],
-    [
-     "severance",
-     "遣散費"
-    ]
-   ]
-  },
-  {
-   "id": "N20261216-9ca730",
-   "unit": "每日美國新聞",
-   "date": "2026-12-16",
-   "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
-   "en": "Plane Collision at JFK Airport Leaves at Least 3 Injured. The tails of two planes struck each other on a terminal ramp at John F. Kennedy International Airport on Tuesday, officials said. The injuries were not life-threatening.",
-   "zh": "甘迺迪機場發生飛機相撞事故，造成至少 3 人受傷。官員稱，週二，兩架飛機的尾部在約翰甘迺迪國際機場的航站樓坡道上相撞。傷者沒有生命危險。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "life-threatening",
-     "危害生命"
-    ]
-   ]
-  },
-  {
-   "id": "N20261216-df84bb",
-   "unit": "每日美國新聞",
-   "date": "2026-12-16",
-   "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
-   "en": "Principal Financial’s 401(k) plans are back online following cybersecurity outage. Retirement customers are now able to conduct transactions after a cybersecurity incident locked thousands out of their accounts.",
-   "zh": "信安金融的 401(k) 計畫在網路安全中斷後重新上線。在網路安全事件導致數千人的帳戶被鎖定後，退休客戶現在可以進行交易。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "cybersecurity",
-     "資安"
-    ],
-    [
-     "retirement",
-     "退休"
-    ],
-    [
-     "outage",
-     "服務中斷"
-    ]
-   ]
-  },
-  {
-   "id": "N20261216-930df7",
-   "unit": "每日美國新聞",
-   "date": "2026-12-16",
-   "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-   "en": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations. The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
-   "zh": "輝瑞 (Pfizer) 公布 2027 年的保守預測，預計專利到期將造成 50 億美元的損失。該公司特別指出，由於某些舊產品失去獨家經營權，明年的收入將比去年同期減少 50 億美元。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "forecast",
-     "預測"
-    ],
-    [
-     "revenue",
-     "營收"
-    ],
-    [
-     "year-over-year",
-     "同比"
-    ],
-    [
-     "specifically",
-     "具體來說"
-    ]
-   ]
-  },
-  {
-   "id": "N20261216-a18eb9",
-   "unit": "每日美國新聞",
-   "date": "2026-12-16",
-   "title": "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html",
-   "en": "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’. Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.",
-   "zh": "他們在矽谷工作，但會飛回來參加期末考。他們是“Vibeschooling”。一些大學科技天才被人工智慧所吸引。在繁榮時期，人們將就業置於教育之上，但仍感到不安，無法對沖自己的賭注。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "prodigies",
-     "神童"
-    ],
-    [
-     "education",
-     "教育"
-    ]
-   ]
-  },
-  {
-   "id": "N20261216-95d4af",
-   "unit": "每日美國新聞",
-   "date": "2026-12-16",
-   "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
-   "en": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts. Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers",
-   "zh": "由於 Anthropic 和 OpenAI 花費龐大，博通的股票是這位分析師的首選籌碼。投資人擔心未來的人工智慧支出，但一位分析師認為博通將由兩大客戶支撐",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "investors",
-     "投資人"
-    ],
-    [
-     "sustained",
-     "持續"
-    ],
-    [
-     "customers",
-     "顧客"
-    ]
-   ]
-  },
-  {
-   "id": "N20261216-7f6b4a",
-   "unit": "每日美國新聞",
-   "date": "2026-12-16",
-   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-   "en": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system. Tesla said European Union countries had voted in favor of its assisted driving.",
-   "zh": "隨著馬斯克的電動車製造商獲得歐盟批准其輔助駕駛系統，特斯拉股價上漲。特斯拉表示，歐盟國家已投票支援其輔助駕駛。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": []
-  },
-  {
-   "id": "N20261216-9ccb3a",
-   "unit": "每日美國新聞",
-   "date": "2026-12-16",
-   "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-   "en": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation. General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
-   "zh": "在有關巴拉 (Barra) 接班的揣測中，通用汽車升任產品總監安德森 (Anderson) 和總裁羅斯 (Reuss)。通用汽車週二任命斯特林安德森接替馬克羅伊斯擔任總裁。羅伊斯將成為副主席。這兩項措施均於 1 月 11 日生效。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "succession",
-     "接班"
-    ],
-    [
-     "amid",
-     "在……之際"
-    ],
-    [
-     "speculation",
-     "猜測"
-    ],
-    [
-     "effective",
-     "有效的"
     ]
    ]
   }

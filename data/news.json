@@ -1,6 +1,222 @@
 {
- "updated": "2026-12-24T02:36:13+00:00",
+ "updated": "2026-12-25T02:29:51+00:00",
  "items": [
+  {
+   "id": "N20261225-b26f38",
+   "unit": "每日美國新聞",
+   "date": "2026-12-25",
+   "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+   "en": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes. Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+   "zh": "科技公司執行長的最佳面試建議：準備好說明您如何發現 AI 的錯誤。招聘主管表示，發現 AI 的錯誤、處理模糊不清的情況以及持續學習將使求職者脫穎而出。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "hiring",
+     "招募"
+    ],
+    [
+     "continuous",
+     "持續"
+    ],
+    [
+     "candidates",
+     "候選人"
+    ],
+    [
+     "ambiguity",
+     "模稜兩可"
+    ]
+   ]
+  },
+  {
+   "id": "N20261225-e3b140",
+   "unit": "每日美國新聞",
+   "date": "2026-12-25",
+   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+   "en": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says. The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+   "zh": "消息人士透露，阿拉伯聯合大公國的「間諜酋長」放棄了川普家族擬成立的加密貨幣銀行 49% 的股份。此次撤資正值民主黨準備調查阿拉伯聯合大公國對川普的 World Liberty Financial 的投資，以及後續的美國政策決策之際。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "crypto",
+     "加密貨幣"
+    ],
+    [
+     "stake",
+     "持股"
+    ],
+    [
+     "investigate",
+     "調查"
+    ],
+    [
+     "divestment",
+     "撤資"
+    ]
+   ]
+  },
+  {
+   "id": "N20261225-3a073d",
+   "unit": "每日美國新聞",
+   "date": "2026-12-25",
+   "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+   "en": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?. “All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+   "zh": "我是一個不受歡迎的同事的「秘密聖誕老人」。我該不該買一本 25 美元的《人性的弱點》送給他？「他只會咕嚕咕嚕地哼哼唧唧，對人斜眼看人，然後不說話。」",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "unpopular",
+     "不得人心的"
+    ],
+    [
+     "co-worker",
+     "同事"
+    ],
+    [
+     "treatment",
+     "治療"
+    ]
+   ]
+  },
+  {
+   "id": "N20261225-8af702",
+   "unit": "每日美國新聞",
+   "date": "2026-12-25",
+   "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+   "en": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’. OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+   "zh": "深入瞭解 OpenAI 人工智慧代理人的爆紅婚禮：「這些是外星人的思維。」OpenAI 公布了近期一則事件的完整詳情與相關插圖，內容描述進階 AI 代理人締結連理，並配有 71 枚戒指與「永遠」相守的誓言。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "featuring",
+     "客串"
+    ]
+   ]
+  },
+  {
+   "id": "N20261225-049d4d",
+   "unit": "每日美國新聞",
+   "date": "2026-12-25",
+   "title": "U.S. and China Extend Trade Truce to July",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+   "en": "U.S. and China Extend Trade Truce to July. Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
+   "zh": "美國與中國將貿易休戰延長至 7 月。兩國同意將期限延長六個月，緩解了人們對中國可能因美國對晶片實施新限制而採取報復行動的擔憂。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "chips",
+     "晶片"
+    ],
+    [
+     "retaliation",
+     "報復"
+    ],
+    [
+     "potential",
+     "潜在"
+    ]
+   ]
+  },
+  {
+   "id": "N20261225-2d6b80",
+   "unit": "每日美國新聞",
+   "date": "2026-12-25",
+   "title": "Diesel Prices Dip Below $5 for First Time in Months",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+   "en": "Diesel Prices Dip Below $5 for First Time in Months. Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.",
+   "zh": "柴油價格數月來首次跌破 5 美元。比往常更溫暖的天氣和煉油廠產量的增加正在抑制價格，但價格仍比伊朗戰爭開始時高出 33%。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "suppressing",
+     "抑制"
+    ],
+    [
+     "production",
+     "生產"
+    ]
+   ]
+  },
+  {
+   "id": "N20261225-5f2903",
+   "unit": "每日美國新聞",
+   "date": "2026-12-25",
+   "title": "How this year's spending compares to previous years and predictions for the future",
+   "level": "NPR Economy",
+   "source": "NPR Economy",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+   "en": "How this year's spending compares to previous years and predictions for the future. As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
+   "zh": "今年支出與往年相比的情況，以及對未來的預測。隨著節日消費的結束，今年的消費情況與近年相比如何？這對未來幾個月有何啟示？",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "predictions",
+     "預測"
+    ]
+   ]
+  },
+  {
+   "id": "N20261225-78d560",
+   "unit": "每日美國新聞",
+   "date": "2026-12-25",
+   "title": "Economist discusses the record spending expected this holiday season",
+   "level": "NPR Economy",
+   "source": "NPR Economy",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
+   "en": "Economist discusses the record spending expected this holiday season. NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low.",
+   "zh": "《經濟學人》探討了這個假期季節預計將創下的支出紀錄。美國國家公共廣播電台 (NPR) 的萊拉·法德爾 (Leila Fadel) 與商務委員會 (The Conference Board) 的經濟學家弗格斯·麥科米克 (Fergus McCormick) 探討了在消費者信心低迷之際，節日零售支出增加的情況。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "consumer confidence",
+     "消費者信心"
+    ],
+    [
+     "holiday season",
+     "假期購物季"
+    ],
+    [
+     "economist",
+     "經濟學家"
+    ],
+    [
+     "retail",
+     "零售"
+    ]
+   ]
+  },
   {
    "id": "N20261224-29ecdc",
    "unit": "每日美國新聞",
@@ -1459,222 +1675,6 @@
     [
      "considering",
      "考慮到"
-    ]
-   ]
-  },
-  {
-   "id": "N20261217-8b2bdf",
-   "unit": "每日美國新聞",
-   "date": "2026-12-17",
-   "title": "Resy Service Is Crippled as Company Fights ‘Suspicious Activity’",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-   "en": "Resy Service Is Crippled as Company Fights ‘Suspicious Activity’. Restaurants and diners with reservations on the online platform were scrambling to deal with the unexpected outage. The cause was not immediately clear.",
-   "zh": "由於公司正對抗「可疑活動」，Resy 服務受到嚴重影響。線上上平台上預訂的餐廳和顧客正忙著應對這起突發的服務中斷事件。原因尚不清楚。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "outage",
-     "服務中斷"
-    ],
-    [
-     "reservations",
-     "預訂"
-    ],
-    [
-     "scrambling",
-     "爭奪"
-    ],
-    [
-     "unexpected",
-     "意料之外"
-    ]
-   ]
-  },
-  {
-   "id": "N20261217-d2a2e3",
-   "unit": "每日美國新聞",
-   "date": "2026-12-17",
-   "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-   "en": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung. U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
-   "zh": "美國與南韓官員否認華盛頓有意收購三星股份的說法。美國和南韓官員否認了《金融時報》的報導，該報導稱華盛頓在 2025 年 8 月的峰會前曾尋求取得三星電子 15% 的股份。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "stake",
-     "持股"
-    ]
-   ]
-  },
-  {
-   "id": "N20261217-b5e4fd",
-   "unit": "每日美國新聞",
-   "date": "2026-12-17",
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "en": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?. “I cannot get my head around spending.”",
-   "zh": "我 45 歲退休時有 500 萬美元，且沒有負債。為什麼我只能說服自己花大錢搭乘商務艙？「我無法理解花錢這件事。」",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "debt",
-     "債務"
-    ],
-    [
-     "business-class",
-     "商務課程"
-    ],
-    [
-     "splurging",
-     "揮霍"
-    ]
-   ]
-  },
-  {
-   "id": "N20261217-5bb252",
-   "unit": "每日美國新聞",
-   "date": "2026-12-17",
-   "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-   "en": "Microsoft and Amazon join Trump's voluntary AI safety pact. Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-   "zh": "微軟與亞馬遜加入川普的自願性人工智慧安全協議。亞馬遜 (Amazon) 和微軟 (Microsoft) 與其他六家科技公司一同簽署了一份白宮協議，該協議要求成立內部人工智慧安全團隊、進行獨立稽核並由董事會監督。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "independent",
-     "獨立"
-    ],
-    [
-     "voluntary",
-     "自願的"
-    ],
-    [
-     "oversight",
-     "疏忽"
-    ]
-   ]
-  },
-  {
-   "id": "N20261217-80238a",
-   "unit": "每日美國新聞",
-   "date": "2026-12-17",
-   "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-   "en": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished. The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
-   "zh": "有毒氣體與柴油洩漏：在川普執政下，汙染者逍遙法外。政府對被指控違反《清潔空氣法》和《清潔水法》等基本環境法的公司提起訴訟的案件數量要少得多。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "environmental",
-     "環境"
-    ]
-   ]
-  },
-  {
-   "id": "N20261217-06baac",
-   "unit": "每日美國新聞",
-   "date": "2026-12-17",
-   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "en": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?. “He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-   "zh": "我兒子將從一樁訴訟中獲得 30 萬美元的和解金。我們該如何保護這筆款項免受國稅局的徵稅？「他目前租房住，負債 3 萬美元，對他這個年紀的人來說並不罕見。」",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "settlement",
-     "和解（金）"
-    ],
-    [
-     "lawsuit",
-     "訴訟"
-    ],
-    [
-     "debt",
-     "債務"
-    ]
-   ]
-  },
-  {
-   "id": "N20261217-118700",
-   "unit": "每日美國新聞",
-   "date": "2026-12-17",
-   "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-   "en": "Senate passes bill banning Chinese automakers in U.S. through at least 2042. The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-   "zh": "參議院通過法案，至少在 2042 年前禁止中國汽車製造商進入美國市場。參議院通過了一項法案，限制與中國和其他外國敵對國家有關聯的聯網汽車與技術。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "automakers",
-     "汽車製造商"
-    ],
-    [
-     "restricting",
-     "限制"
-    ],
-    [
-     "adversaries",
-     "對手"
-    ],
-    [
-     "technology",
-     "科技"
-    ]
-   ]
-  },
-  {
-   "id": "N20261217-80f6c9",
-   "unit": "每日美國新聞",
-   "date": "2026-12-17",
-   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-   "en": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken. U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-   "zh": "皮羅 (Pirro) 抨擊摩根大通 (JPMorgan Chase) 和 Capital One 銀行關閉川普的帳戶，但表示沒有違反任何法律。美國聯邦檢察官珍妮·皮羅 (Jeanine Pirro) 指控摩根大通 (JPMorgan Chase) 和 Capital One 銀行因政治和宗教信仰而將川普和其他客戶的帳戶關閉。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "debanking",
-     "銀行服務終止"
-    ],
-    [
-     "customers",
-     "管理員資訊"
-    ],
-    [
-     "religious",
-     "宗教"
     ]
    ]
   }

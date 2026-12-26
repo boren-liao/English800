@@ -1,6 +1,206 @@
 {
- "updated": "2026-12-25T02:29:51+00:00",
+ "updated": "2026-12-26T02:17:26+00:00",
  "items": [
+  {
+   "id": "N20261226-48b3b5",
+   "unit": "每日美國新聞",
+   "date": "2026-12-26",
+   "title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+   "en": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction. Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
+   "zh": "自從 Meta 資料中心興建以來，路易斯安那州道路上的車禍事故增加了 3,000%。自從兩年前科技公司 Meta 開始在路易斯安那州北部建造耗資 500 億美元的資料中心以來，該地區週邊道路的車禍數量激增。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "data center",
+     "資料中心"
+    ],
+    [
+     "surge",
+     "飆升"
+    ],
+    [
+     "construction",
+     "建造"
+    ],
+    [
+     "surrounding",
+     "周圍"
+    ]
+   ]
+  },
+  {
+   "id": "N20261226-bcd7cf",
+   "unit": "每日美國新聞",
+   "date": "2026-12-26",
+   "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+   "en": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America. Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
+   "zh": "卡達坐擁龐大的天然氣儲量，正向美國購買天然氣。戰前，卡達幾乎所有海運天然氣都透過霍爾木茲海峽運輸。它被迫採取不同的策略。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "virtually",
+     "幾乎"
+    ]
+   ]
+  },
+  {
+   "id": "N20261226-d2db2f",
+   "unit": "每日美國新聞",
+   "date": "2026-12-26",
+   "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+   "en": "High Housing Costs Are Giving Rise to Multigenerational Living. Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
+   "zh": "高昂的住房成本正導致多代同堂的居住方式興起。無論是父母為成年子女創造空間，或是成年子女收養年長的父母，高昂的住房成本正在加劇多代同堂的生活。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "housing",
+     "住房"
+    ],
+    [
+     "multigenerational",
+     "多代的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261226-eec66c",
+   "unit": "每日美國新聞",
+   "date": "2026-12-26",
+   "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "en": "AI is accelerating cyberattacks. The playbook looks familiar. Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+   "zh": "人工智慧正在加速網路攻擊。這本劇本看起來很熟悉。人工智慧正在改變網路安全專家的遊戲規則，但駭客仍在使用熟悉的闖入策略。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "artificial intelligence",
+     "人工智慧"
+    ],
+    [
+     "cybersecurity",
+     "資安"
+    ],
+    [
+     "accelerating",
+     "加速"
+    ],
+    [
+     "cyberattacks",
+     "網路攻擊"
+    ]
+   ]
+  },
+  {
+   "id": "N20261226-730a82",
+   "unit": "每日美國新聞",
+   "date": "2026-12-26",
+   "title": "How AI companies can avoid paying their fair share",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+   "en": "How AI companies can avoid paying their fair share. The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+   "zh": "人工智慧公司如何避免支付應繳的稅款。人工智慧產業處於獨特的地位，可以避免繳納其應得的美國稅​​款。一篇新論文概述了企業利用稅收制度發揮自身優勢的九種方式。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "advantage",
+     "優勢"
+    ]
+   ]
+  },
+  {
+   "id": "N20261226-6154c7",
+   "unit": "每日美國新聞",
+   "date": "2026-12-26",
+   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "en": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart. Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "zh": "2026 年最受歡迎的金錢主義專欄來自一位在沃爾瑪工作的 70 多歲男子。其他受歡迎的信件涉及社會安全的未來以及關於 8,000 美元意大利旅行的婚姻糾紛。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "concerned",
+     "擔心的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261226-49a773",
+   "unit": "每日美國新聞",
+   "date": "2026-12-26",
+   "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+   "en": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate. Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
+   "zh": "強尼·戴普的房地產組合：從洛杉磯和巴哈馬到法國莊園。強尼戴普是最新一位邀請攝影機進入家中拍攝探索紀錄片的一線明星。這些是他的一些財產。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "portfolio",
+     "投資組合"
+    ],
+    [
+     "estate",
+     "遺產；房地產"
+    ],
+    [
+     "probe",
+     "調查"
+    ]
+   ]
+  },
+  {
+   "id": "N20261226-2e07f1",
+   "unit": "每日美國新聞",
+   "date": "2026-12-26",
+   "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+   "en": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback. Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "zh": "平安夜的漲勢提振了我們的股票，以及我們為何對 Meta 眼鏡的挫敗處之泰然。每個工作日，投資俱樂部都會發布最後衝刺；下午交易最後一小時的可行更新。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "rally",
+     "大漲；反彈"
+    ],
+    [
+     "actionable",
+     "可執行的"
+    ]
+   ]
+  },
   {
    "id": "N20261225-b26f38",
    "unit": "每日美國新聞",
@@ -1455,226 +1655,6 @@
     [
      "same-store",
      "同店"
-    ]
-   ]
-  },
-  {
-   "id": "N20261218-053a88",
-   "unit": "每日美國新聞",
-   "date": "2026-12-18",
-   "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-   "en": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest. Revenue drops again, with particular weakness in Greater China.",
-   "zh": "Nike 的獲利表現考驗著華爾街的耐心，因為其業務轉型需要數年時間才能顯現成效。營收再次下滑，大中華地區表現尤為疲軟。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "earnings",
-     "獲利；財報"
-    ],
-    [
-     "revenue",
-     "營收"
-    ],
-    [
-     "turnaround",
-     "轉機"
-    ],
-    [
-     "particular",
-     "限制結果集"
-    ]
-   ]
-  },
-  {
-   "id": "N20261218-c6bc21",
-   "unit": "每日美國新聞",
-   "date": "2026-12-18",
-   "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-   "en": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure. Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
-   "zh": "美光 (Micron) 業績預測大漲的時代可能已經過去，其股價正承受壓力。週四，美光 (Micron) 的展望略微超出預期，本圖顯示記憶體晶片巨頭的驚喜因素已逐漸消退。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "earnings",
-     "獲利；財報"
-    ],
-    [
-     "forecast",
-     "預測"
-    ],
-    [
-     "outlook",
-     "展望"
-    ]
-   ]
-  },
-  {
-   "id": "N20261218-c7bad2",
-   "unit": "每日美國新聞",
-   "date": "2026-12-18",
-   "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
-   "en": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up. CNBC’s Jim Cramer said Uber and Lyft face a bumpy road ahead as growing competition from robotaxis threatens their future earnings power.",
-   "zh": "吉姆·克萊默 (Jim Cramer)：隨著自動駕駛計程車競爭加劇，請避開這兩檔共乘服務類股。CNBC 的 Jim Cramer 表示，Uber 和 Lyft 面臨崎嶇的未來，因為來自無人駕駛計程車日益激烈的競爭威脅著他們的未來獲利能力。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "earnings",
-     "獲利；財報"
-    ],
-    [
-     "competition",
-     "競爭者"
-    ],
-    [
-     "rideshare",
-     "共乘"
-    ],
-    [
-     "robotaxis",
-     "無人駕駛計程車"
-    ]
-   ]
-  },
-  {
-   "id": "N20261218-e673c0",
-   "unit": "每日美國新聞",
-   "date": "2026-12-18",
-   "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
-   "en": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide. Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
-   "zh": "馬里蘭州男子因賭博成癮而自殺，SpaceX 遭伊隆·馬斯克 (Elon Musk) 提告。伊隆·馬斯克 (Elon Musk) 和 xAI 共同創辦人吉米·巴 (Jimmy Ba) 與 SpaceX 一同被列為訴訟當事人。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "co-founder",
-     "共同創辦人"
-    ],
-    [
-     "lawsuit",
-     "訴訟"
-    ],
-    [
-     "addiction",
-     "癮"
-    ]
-   ]
-  },
-  {
-   "id": "N20261218-0446f4",
-   "unit": "每日美國新聞",
-   "date": "2026-12-18",
-   "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-   "en": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang. Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
-   "zh": "霍華德·盧特尼克 (Howard Lutnick) 將在參議院接受有關輝達 (Nvidia) 和黃仁勳 (Jensen Huang) 的質詢。商務部長霍華德·盧特尼克 (Howard Lutnick) 週四在參議院面臨嚴厲質詢，議題涉及他對輝達 (Nvidia) 的處理方式，以及其部門負責監督的技術銷售業務。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "technology",
-     "科技"
-    ],
-    [
-     "treatment",
-     "治療"
-    ]
-   ]
-  },
-  {
-   "id": "N20261218-73be99",
-   "unit": "每日美國新聞",
-   "date": "2026-12-18",
-   "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-   "level": "NPR Business",
-   "source": "NPR Business",
-   "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-   "en": "The EU fines TikTok $2 billion over its 'addictive' design. European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
-   "zh": "歐盟因 TikTok 的「成癮性」設計而對其處以 20 億美元的罰款。歐盟數位監管機構對 TikTok 處以創紀錄的 19 億歐元 (20 億美元) 罰款，並要求其進行變革，例如移除無限捲動和自動播放功能。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "regulators",
-     "監管機關"
-    ],
-    [
-     "addictive",
-     "令人上癮"
-    ]
-   ]
-  },
-  {
-   "id": "N20261218-af69e6",
-   "unit": "每日美國新聞",
-   "date": "2026-12-18",
-   "title": "Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html",
-   "en": "Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers. The law would add to a growing list of states seeking to increase transparency into campaign finance practices on social media.",
-   "zh": "密西根州通過法案，要求政治人物必須揭露向網紅支付的款項。該法案將使尋求提高社群媒體競選財務透明度的州份數量進一步增加。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "transparency",
-     "透明度"
-    ],
-    [
-     "practices",
-     "做 法"
-    ]
-   ]
-  },
-  {
-   "id": "N20261218-ffeae9",
-   "unit": "每日美國新聞",
-   "date": "2026-12-18",
-   "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-   "en": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise. Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
-   "zh": "Stellantis 股價反彈，原因是這家汽車製造商「堅決否認」有增資計畫。Stellantis 表示「堅決否認增資的傳言」，且「沒有考慮增資」。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "automaker",
-     "汽車製造商"
-    ],
-    [
-     "rebound",
-     "反彈"
-    ],
-    [
-     "considering",
-     "考慮到"
     ]
    ]
   }

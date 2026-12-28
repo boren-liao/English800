@@ -1,6 +1,134 @@
 {
- "updated": "2026-12-27T01:27:13+00:00",
+ "updated": "2026-12-28T02:06:03+00:00",
  "items": [
+  {
+   "id": "N20261228-e5f7ec",
+   "unit": "每日美國新聞",
+   "date": "2026-12-28",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "en": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?. The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20261228-990139",
+   "unit": "每日美國新聞",
+   "date": "2026-12-28",
+   "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+   "en": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?. “We have been under a rate lock with a major car-insurance company for a couple of years.”",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20261228-fb97a0",
+   "unit": "每日美國新聞",
+   "date": "2026-12-28",
+   "title": "Trump says he will let export-control bill become law without his signature",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+   "en": "Trump says he will let export-control bill become law without his signature. If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "legislation",
+     "立法"
+    ]
+   ]
+  },
+  {
+   "id": "N20261228-8e659a",
+   "unit": "每日美國新聞",
+   "date": "2026-12-28",
+   "title": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
+   "en": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship. The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20261228-70ec0e",
+   "unit": "每日美國新聞",
+   "date": "2026-12-28",
+   "title": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
+   "en": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her. The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud conviction.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "fraud",
+     "詐欺"
+    ]
+   ]
+  },
+  {
+   "id": "N20261228-6d3796",
+   "unit": "每日美國新聞",
+   "date": "2026-12-28",
+   "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+   "en": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio. Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "wall street",
+     "華爾街"
+    ],
+    [
+     "portfolio",
+     "投資組合"
+    ],
+    [
+     "rally",
+     "大漲；反彈"
+    ]
+   ]
+  },
+  {
+   "id": "N20261228-e2144e",
+   "unit": "每日美國新聞",
+   "date": "2026-12-28",
+   "title": "The price of oil and gas saw wild fluctuations in 2026",
+   "level": "NPR Economy",
+   "source": "NPR Economy",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
+   "en": "The price of oil and gas saw wild fluctuations in 2026. The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and economic.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
   {
    "id": "N20261227-4e15f6",
    "unit": "每日美國新聞",
@@ -1360,214 +1488,6 @@
     [
      "beautiful",
      "漂亮"
-    ]
-   ]
-  },
-  {
-   "id": "N20261220-7a559e",
-   "unit": "每日美國新聞",
-   "date": "2026-12-20",
-   "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-   "level": "NPR Business",
-   "source": "NPR Business",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
-   "en": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know. Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
-   "zh": "一名美國士兵因馬杜羅襲擊賭注而被判犯有欺詐罪。以下是需要了解的內容。Gannon Van Dyke 在利用機密資訊從預測市場平台上的投注中獲利後，因一項電匯詐欺罪名，將面臨最高 20 年的聯邦監禁。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "profit",
-     "利潤"
-    ],
-    [
-     "fraud",
-     "詐欺"
-    ],
-    [
-     "classified",
-     "分類"
-    ],
-    [
-     "prediction",
-     "預言"
-    ]
-   ]
-  },
-  {
-   "id": "N20261220-508b37",
-   "unit": "每日美國新聞",
-   "date": "2026-12-20",
-   "title": "Buy now, pay later loans being used more and more for groceries",
-   "level": "NPR Economy",
-   "source": "NPR Economy",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
-   "en": "Buy now, pay later loans being used more and more for groceries. With high food prices and the availability of \"buy now, pay later\" loans, more U.S. consumers are paying their grocery bills in installments.",
-   "zh": "「先買後付」貸款越來越常被用於購買生鮮雜貨。由於食品價格高漲以及「先買後付」貸款的出現，越來越多的美國消費者開始分期支付食品雜貨帳單。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "loan",
-     "貸款"
-    ],
-    [
-     "availability",
-     "可用性"
-    ],
-    [
-     "installments",
-     "分期付款"
-    ],
-    [
-     "groceries",
-     "雜貨"
-    ]
-   ]
-  },
-  {
-   "id": "N20261220-cd531f",
-   "unit": "每日美國新聞",
-   "date": "2026-12-20",
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "en": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?. “My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-   "zh": "我的兄弟破產了。我父母正以折扣價賣給他價值 85 萬美元的房子。我反對是自私嗎？“我父親患有糖尿病，我母親患有關節炎，兩人都沒有長期護理保險。”",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "discount",
-     "折扣"
-    ],
-    [
-     "long-term-care",
-     "長期照護"
-    ],
-    [
-     "arthritis",
-     "關節炎"
-    ],
-    [
-     "insurance",
-     "保險"
-    ]
-   ]
-  },
-  {
-   "id": "N20261220-0f0ede",
-   "unit": "每日美國新聞",
-   "date": "2026-12-20",
-   "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
-   "en": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations. Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances live up to the fantasy? A reporter went to find out.",
-   "zh": "遊覽康乃狄克州的「標誌性鄉村」聖誕電影拍攝地。自 2014 年以來，已有近兩打聖誕電影（一種流行類型）在康乃狄克州拍攝。這些在愛情故事中用作電影拍攝地的城鎮能否實現幻想？記者前往一探究竟。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "locations",
-     "地點"
-    ]
-   ]
-  },
-  {
-   "id": "N20261220-0d0fce",
-   "unit": "每日美國新聞",
-   "date": "2026-12-20",
-   "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
-   "en": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews. The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
-   "zh": "儘管評價不佳，《復仇者聯盟：末日之戰》仍有望締造票房紀錄。這部漫威電影預計在北美收穫 3.8 億美元票房。 《沙丘：第三部》首次亮相就有望獲得 8,000 萬美元的票房大片。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "blockbuster",
-     "重磅炸彈"
-    ]
-   ]
-  },
-  {
-   "id": "N20261220-b1c62c",
-   "unit": "每日美國新聞",
-   "date": "2026-12-20",
-   "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "en": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine. ‘I left the jewelry box at my father’s house for personal reasons’",
-   "zh": "我已故的母親 10 年前向我承諾價值 20,000 美元的珠寶收藏。現在我姐姐想要證明它是我的。“出於個人原因，我把珠寶盒留在了父親家裡”",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "collection",
-     "收藏"
-    ]
-   ]
-  },
-  {
-   "id": "N20261220-54a61c",
-   "unit": "每日美國新聞",
-   "date": "2026-12-20",
-   "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-   "en": "From market rout to rally: How we navigated Wall Street's wild week in stocks. Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
-   "zh": "從市場暴跌到反彈：我們如何度過華爾街股市瘋狂的一週。上週的波動強化了保持充足現金並在其他人拋售時有紀律地部署現金的價值。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "volatility",
-     "波動"
-    ],
-    [
-     "rally",
-     "大漲；反彈"
-    ],
-    [
-     "maintaining",
-     "維持"
-    ],
-    [
-     "reinforced",
-     "強化的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261220-f0ddfa",
-   "unit": "每日美國新聞",
-   "date": "2026-12-20",
-   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-   "en": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI. Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-   "zh": "《GTA VI》的盜版主機專用版本是如何在 PC 上運行的，這部分要歸功於 AI。在沒有正式發布的情況下，粉絲們正在使用人工智慧讓 GTA VI 在 PC 上運行，但分析師預計對該平台未來的銷售影響不大。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "console-only",
-     "僅控制台"
     ]
    ]
   }

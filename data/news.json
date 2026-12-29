@@ -1,6 +1,210 @@
 {
- "updated": "2026-12-28T02:06:03+00:00",
+ "updated": "2026-12-29T04:12:45+00:00",
  "items": [
+  {
+   "id": "N20261229-f8975f",
+   "unit": "每日美國新聞",
+   "date": "2026-12-29",
+   "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "en": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test. The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+   "zh": "美國更嚴格的晶片限制讓華盛頓和北京的貿易休戰面臨考驗。這項出口管制立法是在華盛頓和北京之間的貿易休戰延長六個月後出台的。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "export controls",
+     "出口管制"
+    ],
+    [
+     "legislation",
+     "立法"
+    ],
+    [
+     "six-month",
+     "六個月"
+    ],
+    [
+     "extension",
+     "擴大"
+    ]
+   ]
+  },
+  {
+   "id": "N20261229-8a5b95",
+   "unit": "每日美國新聞",
+   "date": "2026-12-29",
+   "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+   "en": "The Iran war tested crypto. Here's how Dubai and bitcoin fared. The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+   "zh": "伊朗戰爭考驗了加密貨幣。以下是杜拜和比特幣的表現。伊朗戰爭擾亂了杜拜的加密貨幣產業，但交易流量在幾週內恢復了。油價和美國制裁可能會影響 2027 年的情況。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "oil price",
+     "油價"
+    ],
+    [
+     "sanctions",
+     "制裁"
+    ],
+    [
+     "bitcoin",
+     "比特幣"
+    ],
+    [
+     "crypto",
+     "加密貨幣"
+    ]
+   ]
+  },
+  {
+   "id": "N20261229-8b577d",
+   "unit": "每日美國新聞",
+   "date": "2026-12-29",
+   "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "en": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?. “It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+   "zh": "我們擔心我們的 401(k) 計劃會用完——那為什麼我們要把我們的薪水視為無限的呢？「靠一大筆錢過活比懷疑自己是否能賺到那筆錢要容易得多。」",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "paychecks",
+     "薪水"
+    ]
+   ]
+  },
+  {
+   "id": "N20261229-fddb82",
+   "unit": "每日美國新聞",
+   "date": "2026-12-29",
+   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "en": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s. Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "zh": "今年最受歡迎的金錢主義信件來自一位 70 多歲的沃爾瑪員工。其他受歡迎的信件涉及社會安全的未來以及關於 8,000 美元意大利旅行的婚姻糾紛。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "concerned",
+     "擔心的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261229-fc6337",
+   "unit": "每日美國新聞",
+   "date": "2026-12-29",
+   "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "en": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA. American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+   "zh": "在聯邦航空局 (FAA) 實施襲擊後禁令後，美國航空 (American Airlines) 暫停飛往古巴的航班至少到 1 月 2 日。美國航空在美國和古巴之間營運的航班比任何美國航空公司都多。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "airline",
+     "航空公司"
+    ],
+    [
+     "post-attack",
+     "攻擊後"
+    ]
+   ]
+  },
+  {
+   "id": "N20261229-4fe894",
+   "unit": "每日美國新聞",
+   "date": "2026-12-29",
+   "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
+   "en": "Kansas City’s Taylor Swift Era Has Been Good for Business. The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
+   "zh": "堪薩斯城的泰勒絲時代對商業有利。這位流行天后宣誓效忠 Travis Kelce 的團隊和氛圍。他們的愛情故事創造了一個精品店、美髮沙龍甚至模仿者的迷你產業。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "look-alike",
+     "長得很像"
+    ],
+    [
+     "boutiques",
+     "精品店"
+    ]
+   ]
+  },
+  {
+   "id": "N20261229-92c4f7",
+   "unit": "每日美國新聞",
+   "date": "2026-12-29",
+   "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+   "en": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case. The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.",
+   "zh": "新加坡在 Nvidia 晶片轉移案中向 Megaspeed 收取費用。這個城邦國家面臨越來越大的壓力，需要證明它不是華盛頓試圖阻止中國掌握的美國先進技術的管道。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "demonstrate",
+     "證明"
+    ],
+    [
+     "city-state",
+     "城邦"
+    ],
+    [
+     "technology",
+     "科技"
+    ]
+   ]
+  },
+  {
+   "id": "N20261229-05ea8e",
+   "unit": "每日美國新聞",
+   "date": "2026-12-29",
+   "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+   "en": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1. President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+   "zh": "川普可能會在 1 月 1 日將加拿大汽車和汽車零件的關稅提高至 50%。由於兩國之間的貿易談判缺乏進展，唐納德·川普總統在 8 月的《真相社會》貼文中宣布了 1 月 1 日的最後期限。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "tariffs",
+     "關稅"
+    ],
+    [
+     "amid",
+     "在……之際"
+    ]
+   ]
+  },
   {
    "id": "N20261228-e5f7ec",
    "unit": "每日美國新聞",
@@ -10,7 +214,7 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
    "en": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?. The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "zh": "",
+   "zh": "「這讓我徹夜難眠」：流氓人工智慧代理商會掏空我的銀行帳戶和畢生積蓄嗎？美國國家安全局警告稱，人工智慧的自我改進能力可能會壓倒當前的安全防禦。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
@@ -25,7 +229,7 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
    "en": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?. “We have been under a rate lock with a major car-insurance company for a couple of years.”",
-   "zh": "",
+   "zh": "「我厭倦了被騙」：購買 SUV 可以打破我的“費率鎖定”，並使我 1,700 美元的汽車保險翻倍。我能做些什麼？ 。“幾年來，我們一直與一家大型汽車保險公司處於利率鎖定狀態。”",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
@@ -40,7 +244,7 @@
    "source": "CNBC Tech",
    "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
    "en": "Trump says he will let export-control bill become law without his signature. If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-   "zh": "",
+   "zh": "川普表示，他將讓出口管制法案在沒有他簽署的情況下成為法律。如果川普在收到該法案後10天內既沒有簽署晶片出口法案也沒有否決該法案，那麼該法案將自動成為法律。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
@@ -60,7 +264,7 @@
    "source": "NYT Business",
    "link": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
    "en": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship. The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
-   "zh": "",
+   "zh": "一位父親、一位兒子和一輛手排車，融化了他們之間冰冷的關係。在這個國家，售出的新車中只有一小部分配備了手排變速箱，而手排變速箱的擁護者則以多種形式出現——數量如此之少，以至於它們被稱為防盜裝置。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
@@ -75,7 +279,7 @@
    "source": "NYT Business",
    "link": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
    "en": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her. The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud conviction.",
-   "zh": "",
+   "zh": "伊麗莎白·霍姆斯的長期律師將不再代表她。就在希拉洛斯創始人聲稱政府在她的欺詐定罪中隱瞞證據的指控舉行聽證會的幾天前，法律團隊撤回了她的律師。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
@@ -95,7 +299,7 @@
    "source": "CNBC Tech",
    "link": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
    "en": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio. Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
-   "zh": "",
+   "zh": "聖誕老人集會的希望與晶片出口的擔憂相衝突。我們如何定位我們的投資組合。華爾街希望聖誕老人能帶來年終集會，因為我們將繼續尋找科技以外的機會。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
@@ -123,7 +327,7 @@
    "source": "NPR Economy",
    "link": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
    "en": "The price of oil and gas saw wild fluctuations in 2026. The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and economic.",
-   "zh": "",
+   "zh": "2026 年，石油和天然氣價格波動劇烈。石油價格是今年最大的事件之一，美國和以色列襲擊伊朗後天然氣價格飆升。我們將在 2026 年回顧這事件的政治和經濟後果。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
@@ -1285,209 +1489,6 @@
     [
      "expand",
      "擴張"
-    ]
-   ]
-  },
-  {
-   "id": "N20261221-89a14e",
-   "unit": "每日美國新聞",
-   "date": "2026-12-21",
-   "title": "SpaceX aborts Starship test flight due to fuel leak",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-   "en": "SpaceX aborts Starship test flight due to fuel leak. SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
-   "zh": "SpaceX 因燃料外洩而中止星艦測試飛行。SpaceX 的一位代表表示，該公司在發現火箭地面推進劑系統有洩漏後，中止了發射嘗試。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "test flight",
-     "試飛"
-    ],
-    [
-     "representative",
-     "代表"
-    ],
-    [
-     "ground-side",
-     "地面側"
-    ],
-    [
-     "propellant",
-     "推進劑"
-    ]
-   ]
-  },
-  {
-   "id": "N20261221-8623b0",
-   "unit": "每日美國新聞",
-   "date": "2026-12-21",
-   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-   "en": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted. President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
-   "zh": "委內瑞拉讓川普掌控他垂涎已久的石油。川普總統與委內瑞拉億萬富豪達成的一項非常規協議，使他更接近實現其長期以來一直追求的目標，即讓美國對外國石油擁有掌控權。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "billionaire",
-     "太子女"
-    ],
-    [
-     "long-sought",
-     "期待已久的"
-    ],
-    [
-     "unorthodox",
-     "非傳統的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261221-57af83",
-   "unit": "每日美國新聞",
-   "date": "2026-12-21",
-   "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
-   "en": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns. Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.",
-   "zh": "霍楚爾 (Hochul) 基於安全考量否決了插電式太陽能法案。紐約州州長凱西·霍楚爾 (Kathy Hochul) 成為第一位阻止一項已在 10 個州和哥倫比亞特區頒布的措施的州長。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": []
-  },
-  {
-   "id": "N20261221-a48c72",
-   "unit": "每日美國新聞",
-   "date": "2026-12-21",
-   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "en": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House. The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-   "zh": "在輝達醜聞爆發之際，參議院通過了人工智慧晶片出口管制法案，並將其送交眾議院。該法案包含備受關注的《AI 監督法案》、《晶片安全法案》和《MATCH 法案》的條文。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "scandal",
-     "醜聞"
-    ],
-    [
-     "amid",
-     "在……之際"
-    ]
-   ]
-  },
-  {
-   "id": "N20261221-bdf779",
-   "unit": "每日美國新聞",
-   "date": "2026-12-21",
-   "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-   "en": "How Micron morphed into one of America’s biggest moneymakers — in three charts. Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
-   "zh": "透過三張圖表，瞭解美光如何轉型成為美國最賺錢的公司之一。在標普 500 指數成分股中，明年只有輝達 (Nvidia) 的營業利潤預計將超過美光 (Micron)。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "profit",
-     "利潤"
-    ],
-    [
-     "moneymakers",
-     "賺錢高手"
-    ],
-    [
-     "operating",
-     "運作"
-    ]
-   ]
-  },
-  {
-   "id": "N20261221-18d6c1",
-   "unit": "每日美國新聞",
-   "date": "2026-12-21",
-   "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-   "en": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?. All investors want for Christmas is to break even in December.",
-   "zh": "股市能否創造出 18 年來未曾見過的聖誕奇蹟？所有投資者在聖誕節的唯一願望就是 12 月能損益兩平。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "investors",
-     "投資人"
-    ]
-   ]
-  },
-  {
-   "id": "N20261221-7f241d",
-   "unit": "每日美國新聞",
-   "date": "2026-12-21",
-   "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "en": "Airlines bet on the rich like never before to fuel profits for years to come. Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-   "zh": "航空公司前所未有地將賭注押在富人身上，以期在未來數年內創造利潤。包括聯合航空 (United) 和達美航空 (Delta) 在內的航空公司表示，豪華客艙是未來穩定獲利的關鍵。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "airlines",
-     "航空公司"
-    ],
-    [
-     "profits",
-     "利潤"
-    ]
-   ]
-  },
-  {
-   "id": "N20261221-f98a6c",
-   "unit": "每日美國新聞",
-   "date": "2026-12-21",
-   "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-   "en": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel. Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
-   "zh": "機場航廈比以往任何時候都更漂亮，但延誤和擁擠現象仍持續困擾著航空旅行。從東岸到西岸，各地的機場正在進行數十億美元的改造工程，但延誤、擁擠和壅塞的情況仍持續阻礙著航空旅行。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "multibillion-dollar",
-     "數十億美元"
-    ],
-    [
-     "congestion",
-     "堵塞"
-    ],
-    [
-     "terminals",
-     "終端"
-    ],
-    [
-     "beautiful",
-     "漂亮"
     ]
    ]
   }

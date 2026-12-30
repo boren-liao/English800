@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-29T04:12:45+00:00",
+ "updated": "2026-12-30T02:40:37+00:00",
  "items": [
+  {
+   "id": "N20261230-f349f8",
+   "unit": "每日美國新聞",
+   "date": "2026-12-30",
+   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "en": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027. Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20261230-e2be26",
+   "unit": "每日美國新聞",
+   "date": "2026-12-30",
+   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "en": "My late brother left 70% of his estate to his favorite charities. How can I undo this?. “Both of my brothers have struggled with mental illness throughout their lives.”",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "estate",
+     "遺產；房地產"
+    ]
+   ]
+  },
+  {
+   "id": "N20261230-672896",
+   "unit": "每日美國新聞",
+   "date": "2026-12-30",
+   "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+   "en": "Dow and S&P 500 see their first ‘death crosses’ since April 2025. The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20261230-48002e",
+   "unit": "每日美國新聞",
+   "date": "2026-12-30",
+   "title": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
+   "en": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not. The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "amid",
+     "在……之際"
+    ]
+   ]
+  },
+  {
+   "id": "N20261230-381414",
+   "unit": "每日美國新聞",
+   "date": "2026-12-30",
+   "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+   "en": "Anthropic ends Claude data collection test from desktops after privacy backlash. Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "privacy",
+     "隱私"
+    ],
+    [
+     "fraud",
+     "詐欺"
+    ]
+   ]
+  },
+  {
+   "id": "N20261230-916b3e",
+   "unit": "每日美國新聞",
+   "date": "2026-12-30",
+   "title": "Why are there so many Yemeni coffeeshops popping up?",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6078533/why-are-there-so-many-yemeni-coffeeshops-popping-up",
+   "en": "Why are there so many Yemeni coffeeshops popping up?. Yemeni coffee shops are spreading fast around the country. Behind the trend is the story of how niche business knowledge transfers through generations and through diaspora connections.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20261230-781021",
+   "unit": "每日美國新聞",
+   "date": "2026-12-30",
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "en": "How Megaspeed Became a Conduit for Nvidia Chips to China. Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "chips",
+     "晶片"
+    ]
+   ]
+  },
+  {
+   "id": "N20261230-95766d",
+   "unit": "每日美國新聞",
+   "date": "2026-12-30",
+   "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+   "en": "Starbucks to test new food items in 2027 as turnaround gains steam. Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+   "zh": "",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
   {
    "id": "N20261229-f8975f",
    "unit": "每日美國新聞",
@@ -1273,222 +1417,6 @@
     [
      "stake",
      "持股"
-    ]
-   ]
-  },
-  {
-   "id": "N20261222-e05ea3",
-   "unit": "每日美國新聞",
-   "date": "2026-12-22",
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "en": "Is it fair to ask a family member for a loan right before Christmas?. “I participate in a 12-step program and enabling is something we don’t do.”",
-   "zh": "在聖誕節前夕向家人借錢，這樣合理嗎？「我參加了一個 12 步驟計畫，而縱容是我們不會做的事情。」",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "loan",
-     "貸款"
-    ],
-    [
-     "participate",
-     "參"
-    ]
-   ]
-  },
-  {
-   "id": "N20261222-169822",
-   "unit": "每日美國新聞",
-   "date": "2026-12-22",
-   "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
-   "en": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes. A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
-   "zh": "休息時間減少，值夜班次數增加：住院醫師對擬議的班表變更感到擔憂。一個在全國範圍內制定住院醫師計畫標準的團體提議取消一些排班保障。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "protections",
-     "保障"
-    ],
-    [
-     "nationwide",
-     "全國各地"
-    ],
-    [
-     "scheduling",
-     "調度"
-    ],
-    [
-     "standards",
-     "標準"
-    ]
-   ]
-  },
-  {
-   "id": "N20261222-944e8f",
-   "unit": "每日美國新聞",
-   "date": "2026-12-22",
-   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "en": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents. It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
-   "zh": "亞馬遜與 Instinct 達成 AI 購物協議，結束對外部代理商的禁令。這標誌著亞馬遜的一個重大轉變，該公司先前曾封鎖所有外部 AI 代理程式存取其網站。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "strike",
-     "罷工"
-    ],
-    [
-     "accessing",
-     "存取中"
-    ]
-   ]
-  },
-  {
-   "id": "N20261222-5703a1",
-   "unit": "每日美國新聞",
-   "date": "2026-12-22",
-   "title": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html",
-   "en": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays. CNBC’s Jim Cramer said Cisco Systems and Arista Networks are compelling cybersecurity plays.",
-   "zh": "「一石二鳥」——Cramer 表示，這兩檔網路股同時也是網路安全股。CNBC 的 Jim Cramer 表示，思科系統 (Cisco Systems) 和 Arista Networks 是極具吸引力的網路安全股。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "cybersecurity",
-     "資安"
-    ],
-    [
-     "networking",
-     "網路"
-    ],
-    [
-     "compelling",
-     "令人信服的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261222-616d3a",
-   "unit": "每日美國新聞",
-   "date": "2026-12-22",
-   "title": "Merger of two banks creates largest Black-owned bank in the U.S.",
-   "level": "NPR Business",
-   "source": "NPR Business",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6065224/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s",
-   "en": "Merger of two banks creates largest Black-owned bank in the U.S. A recent merger created the largest Black-owned bank in the country. Officials say it will still serve small businesses and underserved communities.",
-   "zh": "兩家銀行合併，成立美國最大的黑人所有銀行。最近的一起合併案催生了全美最大的黑人所有銀行。官員表示，該銀行仍將為小型企業和服務不足的社區提供服務。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "merger",
-     "合併"
-    ],
-    [
-     "underserved",
-     "服務不足"
-    ],
-    [
-     "communities",
-     "共榮社區"
-    ],
-    [
-     "businesses",
-     "事業"
-    ]
-   ]
-  },
-  {
-   "id": "N20261222-e6d783",
-   "unit": "每日美國新聞",
-   "date": "2026-12-22",
-   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "en": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?. “If they can afford a $1,000 dog, they don’t need my help.”",
-   "zh": "我為姪子存了 5,000 美元到 529 教育儲蓄計畫中，後來他媽媽領養了一隻要價 1,000 美元的狗。我該報復嗎？「如果他們買得起一隻 1,000 美元的狗，就不需要我的幫助。」",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "afford",
-     "負擔得起"
-    ],
-    [
-     "retaliate",
-     "報應"
-    ]
-   ]
-  },
-  {
-   "id": "N20261222-a60a74",
-   "unit": "每日美國新聞",
-   "date": "2026-12-22",
-   "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
-   "en": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children. Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.",
-   "zh": "埃隆·馬斯克 (Elon Musk) 和 SpaceX 向川普的兒童基金帳戶捐贈 200 億美元。全球首富伊隆·馬斯克 (Elon Musk) 即將捐出其公司股份，作為對川普兒童基金的鉅額慈善捐款。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "contributing",
-     "貢獻譯文"
-    ],
-    [
-     "charitable",
-     "慈善的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261222-e78fd2",
-   "unit": "每日美國新聞",
-   "date": "2026-12-22",
-   "title": "Capital One to buy Cars.com for about $993 million",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "en": "Capital One to buy Cars.com for about $993 million. The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-   "zh": "Capital One 將以約 9.93 億美元的價格收購 Cars.com。這項收購將使 Capital One Auto 的產品組合擴展至 Auto Navigator 和 Dealer Navigator 之外。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "acquisition",
-     "收購"
-    ],
-    [
-     "portfolio",
-     "投資組合"
-    ],
-    [
-     "expand",
-     "擴張"
     ]
    ]
   }

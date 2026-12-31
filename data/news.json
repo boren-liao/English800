@@ -1,6 +1,220 @@
 {
- "updated": "2026-12-30T02:40:37+00:00",
+ "updated": "2026-12-31T02:35:27+00:00",
  "items": [
+  {
+   "id": "N20261231-76e21e",
+   "unit": "每日美國新聞",
+   "date": "2026-12-31",
+   "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+   "en": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang. Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
+   "zh": "間諜警告、川普的沉默以及輝達執行長黃仁勳的失敗。調查人員鎖定了 Megaspeed 高層 Alice Huang，她與 Nvidia 執行長有染，引發了一場驚人的後果。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "fallout",
+     "後果；餘波"
+    ],
+    [
+     "ceo",
+     "執行長"
+    ],
+    [
+     "spectacular",
+     "壯觀的"
+    ],
+    [
+     "executive",
+     "管理人員"
+    ]
+   ]
+  },
+  {
+   "id": "N20261231-635f0d",
+   "unit": "每日美國新聞",
+   "date": "2026-12-31",
+   "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "en": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?. “He has given them until March 2027 to move out.”",
+   "zh": "我哥哥收留了我們的父親，但現在他要把我的兩個姊妹趕出我們家。我能做些什麼？ 。“他要求他們在 2027 年 3 月之前搬出去。”",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20261231-81f19e",
+   "unit": "每日美國新聞",
+   "date": "2026-12-31",
+   "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+   "en": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?. “I don’t like the idea of him being retired while I’m still working.”",
+   "zh": "我的先生 62 歲，想要退休後去日本旅遊。讓他等是不是很自私？“我不喜歡他在我還在工作的時候退休的想法。”",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20261231-e5e328",
+   "unit": "每日美國新聞",
+   "date": "2026-12-31",
+   "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
+   "en": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines. A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.",
+   "zh": "現代和起亞就易起火的引擎支付 8000 萬美元和解金。一項針對 50 個州的調查發現，這些公司知道有缺陷，但他們等了幾年才召回 250 萬輛汽車。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "investigation",
+     "調查"
+    ],
+    [
+     "settlement",
+     "和解（金）"
+    ],
+    [
+     "recalling",
+     "回憶"
+    ]
+   ]
+  },
+  {
+   "id": "N20261231-4e085c",
+   "unit": "每日美國新聞",
+   "date": "2026-12-31",
+   "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+   "en": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk. Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+   "zh": "印度內部通訊：金價自 2013 年以來最嚴重的跌幅使印度蓬勃發展的貸款產業面臨風險。貝恩資本、黑石集團和日本金融巨頭三菱日聯金融集團今年稍早投資了印度影子銀行，以從不斷增長的黃金貸款需求中分得一杯羹。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "lender",
+     "放款機構"
+    ],
+    [
+     "loan",
+     "貸款"
+    ],
+    [
+     "newsletter",
+     "通訊"
+    ],
+    [
+     "financial",
+     "金融的"
+    ]
+   ]
+  },
+  {
+   "id": "N20261231-bd4848",
+   "unit": "每日美國新聞",
+   "date": "2026-12-31",
+   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+   "en": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use. Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+   "zh": "Snap 同意就兒童社群媒體使用問題與州 AG 支付高達 5 億美元的和解金。在 Meta 與州總檢察長成為具有里程碑意義的協議四個月後，Snap 與 38 名 AG 組成的聯盟解決了該案。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "settlement",
+     "和解（金）"
+    ],
+    [
+     "agreement",
+     "協定"
+    ],
+    [
+     "attorneys",
+     "律師"
+    ],
+    [
+     "coalition",
+     "聯盟"
+    ]
+   ]
+  },
+  {
+   "id": "N20261231-0fb379",
+   "unit": "每日美國新聞",
+   "date": "2026-12-31",
+   "title": "Restaurant bankruptcies hit record high in 2026",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+   "en": "Restaurant bankruptcies hit record high in 2026. Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+   "zh": "2026 年餐廳破產數量創歷史新高。BankruptcyData 的數據顯示，2026 年餐廳破產數量創下新高，至少有 790 起申請破產。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "record high",
+     "歷史新高"
+    ],
+    [
+     "bankruptcy",
+     "破產"
+    ],
+    [
+     "bankruptcies",
+     "破產"
+    ]
+   ]
+  },
+  {
+   "id": "N20261231-c33d22",
+   "unit": "每日美國新聞",
+   "date": "2026-12-31",
+   "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
+   "en": "2026 was a roller-coaster year for fuel prices. What's next for 2027?. 2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.",
+   "zh": "2026 年對於燃油價格來說是過山車般的一年。 2027 年下一步是什麼？2026 年對駕駛者來說是一段坎坷的旅程，因為他們必須應對高位且快速變化的燃油價格。他們在中期選舉中表達了自己的不滿。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "midterm election",
+     "期中選舉"
+    ],
+    [
+     "roller-coaster",
+     "雲霄飛車"
+    ],
+    [
+     "fast-changing",
+     "快速變化的"
+    ],
+    [
+     "displeasure",
+     "不高興"
+    ]
+   ]
+  },
   {
    "id": "N20261230-f349f8",
    "unit": "每日美國新聞",
@@ -10,7 +224,7 @@
    "source": "CNBC Tech",
    "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
    "en": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027. Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-   "zh": "",
+   "zh": "亞洲銀行網路攻擊導致 2000 萬美元未經授權的轉帳。 2027 年可能會發生什麼變化。針對亞洲銀行的四次攻擊導致約 2000 萬美元的未經授權轉帳。 2027 年，客戶可能會面臨更嚴格的限制和更長的等待時間。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
@@ -25,7 +239,7 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
    "en": "My late brother left 70% of his estate to his favorite charities. How can I undo this?. “Both of my brothers have struggled with mental illness throughout their lives.”",
-   "zh": "",
+   "zh": "我已故的兄弟將 70% 的遺產留給了他最喜歡的慈善機構。我怎麼才能撤銷這個操作？“我的兩個兄弟一生都在與精神疾病作鬥爭。”",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
@@ -45,7 +259,7 @@
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
    "en": "Dow and S&P 500 see their first ‘death crosses’ since April 2025. The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-   "zh": "",
+   "zh": "道瓊指數和標普 500 指數自 2025 年 4 月以來首次出現「死亡交叉」。「死亡交叉」往往是落後指標。但分析師表示，它仍然值得關注。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
@@ -60,7 +274,7 @@
    "source": "NYT Business",
    "link": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
    "en": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not. The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.",
-   "zh": "",
+   "zh": "HBO 的《哈利波特》大受歡迎。 J.K.羅琳抵制不是。該劇首播三天內吸引了 4680 萬觀眾，凸顯了這位男巫師在羅琳對變性人權利觀點的爭論中的持久吸引力。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
@@ -80,7 +294,7 @@
    "source": "CNBC Tech",
    "link": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
    "en": "Anthropic ends Claude data collection test from desktops after privacy backlash. Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
-   "zh": "",
+   "zh": "在隱私強烈反對後，Anthropic 終止了克勞德從桌面收集資料的測試。該公司表示，Anthropic 結束了一項 Claude Desktop 詐欺測試，該測試從符合條件的計劃中不到 10% 的使用者收集了設備數據。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
@@ -104,7 +318,7 @@
    "source": "NPR Business",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6078533/why-are-there-so-many-yemeni-coffeeshops-popping-up",
    "en": "Why are there so many Yemeni coffeeshops popping up?. Yemeni coffee shops are spreading fast around the country. Behind the trend is the story of how niche business knowledge transfers through generations and through diaspora connections.",
-   "zh": "",
+   "zh": "為什麼也門咖啡店如雨後春筍般出現？也門咖啡店正在全國各地迅速蔓延。這一趨勢的背後講述了利基商業知識如何透過世代和僑民聯繫進行傳承的故事。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
@@ -119,7 +333,7 @@
    "source": "NYT Business",
    "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
    "en": "How Megaspeed Became a Conduit for Nvidia Chips to China. Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
-   "zh": "",
+   "zh": "Megaspeed 如何成為輝達 (Nvidia) 晶片進入中國的管道。內部文件顯示，Megaspeed 高層 Alice Huang 在黃先生和其他人的幫助下，如何將她不起眼的新加坡公司變成美國人工智慧的管道。晶片運往中國。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
@@ -139,7 +353,7 @@
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
    "en": "Starbucks to test new food items in 2027 as turnaround gains steam. Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
-   "zh": "",
+   "zh": "隨著扭虧為盈，星巴克將於 2027 年測試新食品。星巴克計劃在 2027 年測試新食品，其中包括以披薩為靈感的小吃、烘焙食品和早餐三明治。",
    "zh_v": 2,
    "ph_v": 4,
    "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
@@ -1209,214 +1423,6 @@
     [
      "satellite",
      "衛星地圖"
-    ]
-   ]
-  },
-  {
-   "id": "N20261223-6525bf",
-   "unit": "每日美國新聞",
-   "date": "2026-12-23",
-   "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-   "en": "Chip Export Bills Could Reorder Trade and Risk Retaliation. Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
-   "zh": "晶片出口票據可能會重新排序貿易和風險報復。國會批准人工智慧晶片管制導致全球半導體股票下滑，並招致中國和一些盟友的批評。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "semiconductor",
-     "半導體"
-    ],
-    [
-     "criticism",
-     "批評"
-    ]
-   ]
-  },
-  {
-   "id": "N20261223-4edb1f",
-   "unit": "每日美國新聞",
-   "date": "2026-12-23",
-   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-   "en": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?. “We’re both married, and over the decades we’ve raised children.”",
-   "zh": "我 35 年的朋友非常關心別人的房貸和房子。我該結束這段友誼嗎？“我們都結婚了，幾十年來我們養育了孩子。”",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "mortgage",
-     "房貸"
-    ],
-    [
-     "friendship",
-     "友誼"
-    ]
-   ]
-  },
-  {
-   "id": "N20261223-d50fb8",
-   "unit": "每日美國新聞",
-   "date": "2026-12-23",
-   "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-   "en": "Bitcoin rallies after Anthropic research appears to temper quantum jitters. Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
-   "zh": "人類研究似乎緩解了量子恐慌後，比特幣上漲。克勞德背後的公司的調查結果似乎緩解了投資者的擔憂，即人工智慧的進步可能會使比特幣網路容易受到駭客攻擊。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "investor",
-     "投資人"
-    ],
-    [
-     "bitcoin",
-     "比特幣"
-    ],
-    [
-     "rally",
-     "大漲；反彈"
-    ]
-   ]
-  },
-  {
-   "id": "N20261223-754f00",
-   "unit": "每日美國新聞",
-   "date": "2026-12-23",
-   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "en": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?. “Her employer does not offer any retirement plan.”",
-   "zh": "我的女兒 39 歲，收入 115,000 美元，免租金居住，並有 30,000 美元用於退休。追趕還來得及嗎？“她的雇主不提供任何退休計劃。”",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "retirement",
-     "退休"
-    ],
-    [
-     "rent-free",
-     "免租"
-    ]
-   ]
-  },
-  {
-   "id": "N20261223-a9f709",
-   "unit": "每日美國新聞",
-   "date": "2026-12-23",
-   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-   "en": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids. CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
-   "zh": "吉姆·克萊默 (Jim Cramer) 表示，這 5 隻股票可以成為送給孩子的精美聖誕禮物。CNBC 的 Jim Cramer 推薦了五隻股票，讓您的孩子在今年聖誕節購買並持有多年：SpaceX、Anthropic、禮來公司、亞馬遜和蘋果。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "recommended",
-     "受到推崇的"
-    ]
-   ]
-  },
-  {
-   "id": "N20261223-e50729",
-   "unit": "每日美國新聞",
-   "date": "2026-12-23",
-   "title": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html",
-   "en": "Paul McGuinness Has Died. He Made U2 a Rock Colossus. As the band’s manager, he negotiated unusual, artist-friendly deals that helped turn the stadium-rattling group into a global enterprise.",
-   "zh": "保羅·麥吉尼斯去世。他讓 U2 成為搖滾巨星。作為樂團的經理，他談判了一些不尋常的、對藝術家友好的交易，幫助將這個在體育場引起轟動的樂團變成了一家全球性企業。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "rattle",
-     "使不安"
-    ],
-    [
-     "artist-friendly",
-     "藝術家友善的"
-    ],
-    [
-     "negotiated",
-     "協商的"
-    ],
-    [
-     "enterprise",
-     "企業"
-    ]
-   ]
-  },
-  {
-   "id": "N20261223-8d5ddc",
-   "unit": "每日美國新聞",
-   "date": "2026-12-23",
-   "title": "Nvidia to hire first-ever compliance officer after scandal",
-   "level": "NPR Business",
-   "source": "NPR Business",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
-   "en": "Nvidia to hire first-ever compliance officer after scandal. Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's {hwahngz} leadership into question?",
-   "zh": "醜聞發生後，輝達將聘請首位合規官。輝達表示正在招募首位合規官。新進員工是否有助於防止黃仁勳 (Jensen Huang) 的領導力受到質疑的問題？",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "scandal",
-     "醜聞"
-    ],
-    [
-     "hiring",
-     "招募"
-    ],
-    [
-     "first-ever",
-     "有史以來第一次"
-    ],
-    [
-     "compliance",
-     "遵守"
-    ]
-   ]
-  },
-  {
-   "id": "N20261223-8bb967",
-   "unit": "每日美國新聞",
-   "date": "2026-12-23",
-   "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-   "level": "CNBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-   "en": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik. Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
-   "zh": "康卡斯特聯合執行長 Brian Roberts 將把 Versant 股份出售給投資者 Len Blavatnik。Len Blavatnik 的 AI Media Investments 將擁有該媒體公司 33.3% 的投票權。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "investor",
-     "投資人"
-    ],
-    [
-     "stake",
-     "持股"
     ]
    ]
   }

@@ -1,6 +1,209 @@
 {
- "updated": "2026-12-31T02:35:27+00:00",
+ "updated": "2027-01-01T02:41:49+00:00",
  "items": [
+  {
+   "id": "N20270101-5ba41c",
+   "unit": "每日美國新聞",
+   "date": "2027-01-01",
+   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+   "en": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War. The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
+   "zh": "川普將提高對加拿大汽車的關稅，重新引發貿易戰。此舉引發了加拿大的挑釁反應，增加了另一次破壞性的針鋒相對升級的可能性。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "trade war",
+     "貿易戰"
+    ],
+    [
+     "tariffs",
+     "關稅"
+    ],
+    [
+     "tit-for-tat",
+     "針鋒相對"
+    ],
+    [
+     "escalation",
+     "升級"
+    ]
+   ]
+  },
+  {
+   "id": "N20270101-814103",
+   "unit": "每日美國新聞",
+   "date": "2027-01-01",
+   "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+   "level": "NYT Business",
+   "source": "NYT Business",
+   "link": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+   "en": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers. At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+   "zh": "元人工智慧執行長就人工智慧的評論向同事道歉和人類工人。在今年夏天的一次私人靜修中，亞歷山大·王在預測人工智慧將取代人類勞動力時使用了毫不留情的措辭和誹謗。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "artificial intelligence",
+     "人工智慧"
+    ],
+    [
+     "predicting",
+     "預測"
+    ],
+    [
+     "unsparing",
+     "不留情面"
+    ]
+   ]
+  },
+  {
+   "id": "N20270101-914f02",
+   "unit": "每日美國新聞",
+   "date": "2027-01-01",
+   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "en": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?. “It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+   "zh": "退休人員擔心他們的 401(k) 計劃會耗盡。那麼為什麼我們其他人會將我們的薪水視為無限呢？「靠一大筆錢過活比懷疑自己是否能賺到那筆錢要容易得多。」",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "paychecks",
+     "薪水"
+    ]
+   ]
+  },
+  {
+   "id": "N20270101-267500",
+   "unit": "每日美國新聞",
+   "date": "2027-01-01",
+   "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+   "level": "MarketWatch",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+   "en": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?. “He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+   "zh": "我的財務顧問的目標是在我 60 多歲時實現兩位數的回報。我該懷疑嗎？“他根據客戶投資組合的規模收取 0.75% 到 1% 的費用。”",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "portfolio",
+     "投資組合"
+    ],
+    [
+     "double-digit",
+     "兩位數"
+    ],
+    [
+     "suspicious",
+     "可疑的"
+    ],
+    [
+     "financial",
+     "金融的"
+    ]
+   ]
+  },
+  {
+   "id": "N20270101-1a9754",
+   "unit": "每日美國新聞",
+   "date": "2027-01-01",
+   "title": "Stocks had a volatile ride in 2026. Will things change in the new year?",
+   "level": "NPR Economy",
+   "source": "NPR Economy",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6095477/stocks-had-a-volatile-ride-in-2026-will-things-change-in-the-new-year",
+   "en": "Stocks had a volatile ride in 2026. Will things change in the new year?. Stocks eked out modest gains for 2026, but it was a volatile -- and difficult -- year amid fears about AI, the Iran war with Iran and the Federal Reserve's rate hikes. So what's in store for 2027?",
+   "zh": "2026年股市波動較大。新的一年情況會改變嗎？2026 年股市小幅上漲，但由於對人工智慧、伊朗戰爭和聯準會升息的擔憂，這是動盪且困難的一年。那麼 2027 年會發生什麼事？",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "rate hike",
+     "升息"
+    ],
+    [
+     "amid",
+     "在……之際"
+    ],
+    [
+     "difficult",
+     "難的"
+    ]
+   ]
+  },
+  {
+   "id": "N20270101-bbc76b",
+   "unit": "每日美國新聞",
+   "date": "2027-01-01",
+   "title": "A Pennsylvania butcher shop gets creative to deal with high costs",
+   "level": "NPR Business",
+   "source": "NPR Business",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6092694/a-pennsylvania-butcher-shop-gets-creative-to-deal-with-high-costs",
+   "en": "A Pennsylvania butcher shop gets creative to deal with high costs. NPR makes a visit to Urbaniak Brothers Meats in Erie, Penn., to talk about the costs of feeding a family in 2026.",
+   "zh": "賓夕法尼亞州的一家肉舖發揮創意，以因應高昂的成本。NPR 造訪賓州伊利市的 Urbaniak Brothers Meats，討論 2026 年養活一個家庭的成本。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
+   "phrases": []
+  },
+  {
+   "id": "N20270101-1d54ee",
+   "unit": "每日美國新聞",
+   "date": "2027-01-01",
+   "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+   "level": "CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+   "en": "FAA strikes deal for potential stake in AI firm Air Space Intelligence. The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+   "zh": "美國聯邦航空總署（FAA） (FAA) 就人工智慧公司 Air Space Intelligence 的潛在股權達成交易。美國聯邦航空總署（FAA）週四宣布，它已與一家航空人工智慧公司達成協議，以改善航空旅行並使現有基礎設施現代化。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "infrastructure",
+     "基礎設施"
+    ],
+    [
+     "strike",
+     "罷工"
+    ],
+    [
+     "stake",
+     "持股"
+    ]
+   ]
+  },
+  {
+   "id": "N20270101-b8eec6",
+   "unit": "每日美國新聞",
+   "date": "2027-01-01",
+   "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+   "level": "CNBC Tech",
+   "source": "CNBC Tech",
+   "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+   "en": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades. Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+   "zh": "哈塞特表示，儘管美國國家安全局敦促加快安全升級，但網路風險已經下降。在美國國家安全局 (NSA) 發出關於企業需要升級安全系統的警告後，NEC 總監表示，近期風險有所下降。",
+   "zh_v": 2,
+   "ph_v": 4,
+   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
+   "phrases": [
+    [
+     "upgrade",
+     "升級"
+    ]
+   ]
+  },
   {
    "id": "N20261231-76e21e",
    "unit": "每日美國新聞",
@@ -1220,209 +1423,6 @@
     [
      "retail",
      "零售"
-    ]
-   ]
-  },
-  {
-   "id": "N20261224-29ecdc",
-   "unit": "每日美國新聞",
-   "date": "2026-12-24",
-   "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
-   "en": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China. Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.",
-   "zh": "在與中國的貿易摩擦中，美國企業正尋求新的稀土資源。礦業公司和製造商正競相開發國內關鍵礦產資源，以避免捲入中美貿易爭端。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "amid",
-     "在……之際"
-    ],
-    [
-     "manufacturers",
-     "製造商"
-    ],
-    [
-     "entangled",
-     "糾纏不清"
-    ]
-   ]
-  },
-  {
-   "id": "N20261224-bbb76e",
-   "unit": "每日美國新聞",
-   "date": "2026-12-24",
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "en": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?. “I have no other income beyond Social Security, which I started receiving at 62.”",
-   "zh": "「我不是華倫．巴菲特」：我剛剛以 250 萬美元的價格賣掉了一棟房產。我該如何取代每年 15 萬美元的租金收入？「除了 62 歲開始領取的社會保險金之外，我沒有其他收入。」",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "receiving",
-     "接收:"
-    ]
-   ]
-  },
-  {
-   "id": "N20261224-7e0a40",
-   "unit": "每日美國新聞",
-   "date": "2026-12-24",
-   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-   "en": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses. Bitmine is down about 51% this year, while ether is down 48%.",
-   "zh": "在股價與以太幣大幅下跌之際，Tom Lee 為 Bitmine 的 1.88 億美元薪酬方案辯護。今年比特幣下跌約 51%，以太幣則下跌 48%。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": []
-  },
-  {
-   "id": "N20261224-6e8316",
-   "unit": "每日美國新聞",
-   "date": "2026-12-24",
-   "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-   "level": "CNBC Tech",
-   "source": "CNBC Tech",
-   "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-   "en": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children. Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
-   "zh": "Inside India 新聞通訊：全球最大的數位市場之一正採取行動，以限制兒童使用社群媒體和人工智慧。專家警告，擬議的準則可能與《數位個人資料保護法》對兒童資料的處罰相一致。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 CNBC Tech RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "newsletter",
-     "電子報"
-    ],
-    [
-     "guidelines",
-     "指南"
-    ],
-    [
-     "penalties",
-     "處罰"
-    ]
-   ]
-  },
-  {
-   "id": "N20261224-3a37e2",
-   "unit": "每日美國新聞",
-   "date": "2026-12-24",
-   "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
-   "level": "NPR Economy",
-   "source": "NPR Economy",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
-   "en": "Despite higher inflation than expected, experts say economy is growing at healthy clip. A new report shows inflation in November was somewhat hotter than forecasters had expected. The Federal Reserve is expected to respond by raising interest rates again next month.",
-   "zh": "儘管通貨膨脹高於預期，但專家表示經濟正在穩健成長。一份新報告顯示，11 月的通貨膨脹率略高於預測者的預期。預計聯準會將在下個月再次升息以因應此情況。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Economy RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "interest rates",
-     "利率"
-    ],
-    [
-     "inflation",
-     "通貨膨脹"
-    ],
-    [
-     "forecasters",
-     "預測人員"
-    ]
-   ]
-  },
-  {
-   "id": "N20261224-bdfec1",
-   "unit": "每日美國新聞",
-   "date": "2026-12-24",
-   "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-   "level": "MarketWatch",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-   "en": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks. A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.",
-   "zh": "隨著川普簽署農業法案成為法律，該法案對食品雜貨類股構成利多。川普總統簽署成為法律的五年期農業法案似乎有助於連鎖超市和其他食品零售商，因為該法案延遲了將更多補充營養援助計畫 (SNAP) 的成本轉嫁給各州的計畫。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 MarketWatch RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "retailers",
-     "零售商"
-    ],
-    [
-     "five-year",
-     "五年"
-    ]
-   ]
-  },
-  {
-   "id": "N20261224-1478b2",
-   "unit": "每日美國新聞",
-   "date": "2026-12-24",
-   "title": "What to know about the affiliate link economy behind gift guide revenue and shop slop",
-   "level": "NPR Business",
-   "source": "NPR Business",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6085763/what-to-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop",
-   "en": "What to know about the affiliate link economy behind gift guide revenue and shop slop. If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
-   "zh": "關於禮物指南收入和購物狂潮背後的聯盟行銷連結經濟，有哪些需要知道的事。如果禮物指南似乎越來越多，而且越來越昂貴，我們想向您介紹禮物指南收入和購物狂潮背後的聯盟行銷連結經濟。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NPR Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "revenue",
-     "營收"
-    ],
-    [
-     "proliferating",
-     "激增"
-    ],
-    [
-     "affiliate",
-     "關聯公司"
-    ],
-    [
-     "expensive",
-     "貴"
-    ]
-   ]
-  },
-  {
-   "id": "N20261224-0ed7df",
-   "unit": "每日美國新聞",
-   "date": "2026-12-24",
-   "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
-   "level": "NYT Business",
-   "source": "NYT Business",
-   "link": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
-   "en": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use. Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
-   "zh": "SpaceX 表示，由於烏克蘭使用無人機，因此限制了 Starlink 的服務。伊隆·馬斯克 (Elon Musk) 的火箭公司承認，在發現其衛星網路服務被用於部署軍用無人機後，該公司對烏克蘭使用該服務設定了限制。",
-   "zh_v": 2,
-   "ph_v": 4,
-   "notes": "新聞英文：先聽一次抓大意（誰、做了什麼、數字），再慢速聽細節，最後看關鍵片語。內容摘自 NYT Business RSS，完整報導請點原文連結。",
-   "phrases": [
-    [
-     "acknowledged",
-     "已確認"
-    ],
-    [
-     "discovering",
-     "探索"
-    ],
-    [
-     "satellite",
-     "衛星地圖"
     ]
    ]
   }
